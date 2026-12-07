@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T09:14:30.391625+00:00",
+  "checked_at": "2026-12-07T22:51:01.878973+00:00",
   "pdfs": [
     {
       "municipality": "水戸市",
@@ -32,9 +32,13 @@
     {
       "municipality": "龍ケ崎市",
       "page_url": "https://www.city.ryugasaki.ibaraki.jp/kurashi/kankyo/gomi/oshirase/gomisyuusyuukarennda.html",
-      "sha256": "d8dd103356e83a5227821715bf0b0939a08d27fe1d7d9fdb6701ed920309affc",
+      "sha256": "9edef324d8a810dfd4a1577363d7322a827b263c3f998cd04431634d93def7a8",
       "asset_count": 8,
-      "status": "processed_unchanged"
+      "status": "processed",
+      "date_events": 0,
+      "rule_events": 0,
+      "review_items": 0,
+      "processed_at": "2026-12-07T22:49:56.862717+00:00"
     },
     {
       "municipality": "牛久市",
