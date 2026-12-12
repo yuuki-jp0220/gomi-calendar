@@ -2,8 +2,8 @@
   "prefecture": "茨城県",
   "count": 44,
   "official_directory": "https://www.pref.ibaraki.jp/towns/",
-  "checked_against": "2026-11-20",
-  "note": "自治体公式サイトの入口一覧。収集日程の取得・検証が完了したことを意味しません。",
+  "checked_against": "2026-12-12",
+  "note": "自治体公式サイトで収集カレンダー・地区別日程の掲載を確認した入口一覧。掲載確認は、日付データの抽出・検証完了を意味しません。",
   "municipalities": [
     {
       "name": "水戸市",
@@ -32,14 +32,18 @@
     {
       "name": "古河市",
       "official_site": "https://www.city.ibaraki-koga.lg.jp/",
-      "calendar_status": "未確認",
-      "calendar_source": null
+      "calendar_status": "公式カレンダー掲載確認（地区別PDF）",
+      "calendar_source": null,
+      "calendar_page": "https://www.city.ibaraki-koga.lg.jp/bunrui/kurashitetuduki/garvege_environment_pet/4/4186.html",
+      "verified_on": "2026-12-12"
     },
     {
       "name": "石岡市",
       "official_site": "https://www.city.ishioka.lg.jp/",
-      "calendar_status": "未確認",
-      "calendar_source": null
+      "calendar_status": "公式カレンダー掲載確認（地区別コース）",
+      "calendar_source": null,
+      "calendar_page": "https://www.city.ishioka.lg.jp/kurashi_tetsuzuki/gomi_recycle/gomi/page012606.html",
+      "verified_on": "2026-12-12"
     },
     {
       "name": "結城市",
@@ -132,8 +136,10 @@
     {
       "name": "ひたちなか市",
       "official_site": "https://www.city.hitachinaka.lg.jp/",
-      "calendar_status": "未確認",
-      "calendar_source": null
+      "calendar_status": "公式収集曜日・地区別日程確認",
+      "calendar_source": null,
+      "calendar_page": "https://www.city.hitachinaka.lg.jp/kurashi/gomi/1002983/1002987.html",
+      "verified_on": "2026-12-12"
     },
     {
       "name": "鹿嶋市",
@@ -160,14 +166,18 @@
     {
       "name": "常陸大宮市",
       "official_site": "https://www.city.hitachiomiya.lg.jp/",
-      "calendar_status": "未確認",
-      "calendar_source": null
+      "calendar_status": "公式カレンダー掲載確認（地域別PDF）",
+      "calendar_source": null,
+      "calendar_page": "https://www.city.hitachiomiya.lg.jp/page/page000080.html",
+      "verified_on": "2026-12-12"
     },
     {
       "name": "那珂市",
       "official_site": "https://www.city.naka.lg.jp/",
-      "calendar_status": "未確認",
-      "calendar_source": null
+      "calendar_status": "公式カレンダー掲載確認（地区別PDF）",
+      "calendar_source": null,
+      "calendar_page": "https://www.city.naka.lg.jp/page/page006206.html",
+      "verified_on": "2026-12-12"
     },
     {
       "name": "筑西市",
@@ -190,8 +200,10 @@
     {
       "name": "かすみがうら市",
       "official_site": "https://www.city.kasumigaura.lg.jp/",
-      "calendar_status": "未確認",
-      "calendar_source": null
+      "calendar_status": "公式カレンダー掲載確認（A〜D地区）",
+      "calendar_source": null,
+      "calendar_page": "https://www.city.kasumigaura.lg.jp/page/page010047.html",
+      "verified_on": "2026-12-12"
     },
     {
       "name": "桜川市",
@@ -202,14 +214,18 @@
     {
       "name": "神栖市",
       "official_site": "https://www.city.kamisu.ibaraki.jp/",
-      "calendar_status": "未確認",
-      "calendar_source": null
+      "calendar_status": "公式収集日・地区別カレンダー確認",
+      "calendar_source": null,
+      "calendar_page": "https://www.city.kamisu.ibaraki.jp/living/gomi/1000956/1000957/index.html",
+      "verified_on": "2026-12-12"
     },
     {
       "name": "行方市",
       "official_site": "https://www.city.namegata.ibaraki.jp/",
-      "calendar_status": "未確認",
-      "calendar_source": null
+      "calendar_status": "公式カレンダー掲載確認（麻生・北浦・玉造）",
+      "calendar_source": null,
+      "calendar_page": "https://www.city.namegata.ibaraki.jp/purpose/ippan/gomi-recycling/page014097.html",
+      "verified_on": "2026-12-12"
     },
     {
       "name": "鉾田市",
@@ -258,8 +274,10 @@
     {
       "name": "大子町",
       "official_site": "https://www.town.daigo.ibaraki.jp/",
-      "calendar_status": "未確認",
-      "calendar_source": null
+      "calendar_status": "令和8年度公式収集日割り表PDF確認",
+      "calendar_source": null,
+      "calendar_page": "https://www.town.daigo.ibaraki.jp/data/doc/1772602314_doc_39_0.pdf",
+      "verified_on": "2026-12-12"
     },
     {
       "name": "美浦村",
