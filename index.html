@@ -74,10 +74,10 @@ async function loadIbarakiMunicipalities(){
  try{const res=await fetch("./data/ibaraki-municipalities.json?v=20261212-2",{cache:"no-store"});if(!res.ok)throw Error("HTTP "+res.status);const data=await res.json();ibarakiMunicipalities=data.municipalities||[];
   try{const ir=await fetch("./data/imported-collection-dates.json?v=20261212-2",{cache:"no-store"});if(!ir.ok)throw Error("収集日JSON HTTP "+ir.status);const imported=await ir.json();importedCollectionEvents=imported.events||[];importedCollectionRules=imported.rules||[];}catch(e){console.warn("抽出済み日程を読み込めません",e)}
   try{
-   const nr=await fetch("https://code4fukui.github.io/localgovjp/localgovjp.json",{cache:"no-store"});
+   const nr=await fetch("./data/national-municipalities.json?v=20261212-1",{cache:"no-store"});
    if(!nr.ok)throw Error("全国市区町村一覧 HTTP "+nr.status);
    const national=await nr.json();
-   nationalMunicipalities=national.map(x=>({pref:x.pref,name:String(x.city||"").replace(/　/g," ").trim(),official_site:x.url||""})).filter(x=>x.pref&&x.name);
+   nationalMunicipalities=(national.municipalities||[]).map(x=>({pref:x.pref,name:String(x.name||"").replace(/　/g," ").trim(),kana:x.kana||"",official_site:x.official_site||""})).filter(x=>x.pref&&x.name);
   }catch(nationalError){
    console.warn("全国市区町村一覧を読み込めません",nationalError);
    nationalMunicipalities=ibarakiMunicipalities.map(x=>({pref:"茨城県",name:x.name,official_site:x.official_site||""}));
@@ -94,7 +94,7 @@ function hasCalendarData(municipality,district=""){
 }
 function renderResults(){
  const q=$("query").value.trim().toLocaleLowerCase("ja"),p=$("pref").value;
- const local=nationalMunicipalities.filter(x=>(!p||x.pref===p)&&(!q||(x.pref+" "+x.name).toLocaleLowerCase("ja").includes(q)));
+ const local=nationalMunicipalities.filter(x=>(!p||x.pref===p)&&(!q||(x.pref+" "+x.name+" "+(x.kana||"")).toLocaleLowerCase("ja").includes(q)));
  if(!local.length){
   $("results").innerHTML='<p class="muted">'+(nationalMunicipalities.length?'該当する市区町村が見つかりません。':'市区町村一覧を読み込めませんでした。')+'</p>';
   return;
