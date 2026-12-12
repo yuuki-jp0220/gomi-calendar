@@ -139,10 +139,21 @@ $("loadFavorites").onclick=()=>{
  panel.classList.toggle("hidden");
  const list=$("calendarFavorites");
  if(!favorites.length){list.innerHTML='<p class="muted">お気に入りはまだありません。地域を探す画面で☆を押して登録してください。</p>';return;}
- list.innerHTML=favorites.map(f=>'<button class="result" type="button" data-fav-calendar-pref="'+escapeHtml(f.pref)+'" data-fav-calendar-name="'+escapeHtml(f.name)+'"><b>'+escapeHtml(f.pref)+'　'+escapeHtml(f.name)+'</b><small>この地域のカレンダーを表示</small></button>').join("");
- list.querySelectorAll("[data-fav-calendar-name]").forEach(el=>el.onclick=()=>{
-  const name=el.dataset.favCalendarName;
-  chooseImported(name);
+ list.innerHTML=favorites.map(f=>{
+  const municipality=ibarakiMunicipalities.find(x=>x.name===f.name);
+  const count=municipality?importedCollectionEvents.filter(e=>e.municipality===f.name&&/^\\d{4}-\\d{2}-\\d{2}$/.test(e.date||"")&&!!e.type).length:0;
+  const ruleCount=municipality?importedCollectionRules.filter(e=>e.municipality===f.name&&!!e.rule&&!!e.type).length:0;
+  let buttons="";
+  if(f.pref==="茨城県"&&f.name==="取手市"){
+   const a=hasCalendarData(f.name,"A面地区"),b=hasCalendarData(f.name,"B面地区");
+   buttons=(a?'<button class="tab" type="button" data-fav-open="'+escapeHtml(f.name)+'" data-fav-district="A面地区">A面</button>':"")+(b?' <button class="tab" type="button" data-fav-open="'+escapeHtml(f.name)+'" data-fav-district="B面地区">B面</button>':"");
+  }else if(count||ruleCount){
+   buttons='<button class="tab" type="button" data-fav-open="'+escapeHtml(f.name)+'">カレンダー表示</button>';
+  }
+  return '<div class="result"><b>'+escapeHtml(f.pref)+'　'+escapeHtml(f.name)+'</b><small>'+(count||ruleCount?'日付 '+count+' 件・収集ルール '+ruleCount+' 件':'収集日データ未登録')+'</small>'+(buttons?'<div style="margin-top:8px">'+buttons+'</div>':'')+'</div>';
+ }).join("");
+ list.querySelectorAll("[data-fav-open]").forEach(el=>el.onclick=()=>{
+  chooseImported(el.dataset.favOpen,el.dataset.favDistrict||"");
   panel.classList.add("hidden");
  });
 };
