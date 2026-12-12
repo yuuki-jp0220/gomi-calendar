@@ -129,7 +129,7 @@ function renderResults(){
   }
   const status=hasData?("日付 "+count+" 件・収集ルール "+ruleCount+" 件"):(x?escapeHtml(x.calendar_status||"収集日データ未登録"):"収集日データ未登録");
   const officialLink=x?(x.calendar_page||x.official_site):m.official_site;
-  return '<div class="result"><div class="result-head"><b>'+escapeHtml(m.pref)+'　'+escapeHtml(m.name)+'</b><button class="fav-star" type="button" aria-label="お気に入り" data-fav-pref="'+escapeHtml(m.pref)+'" data-fav-name="'+escapeHtml(m.name)+'">'+(isFavorite(m.pref,m.name)?'★':'☆')+'</button></div><small>'+status+'</small>'+(calButtons?'<div style="margin-top:8px">'+calButtons+'</div>':"")+(pdfs?'<div class="official-calendars"><b>令和8年度 公式カレンダー</b><br>'+pdfs+'</div>':"")+(officialLink?'<a href="'+escapeHtml(officialLink)+'" target="_blank" rel="noopener">自治体公式サイト</a>':"")+'</div>';
+  return '<div class="result"><div class="result-head"><b>'+escapeHtml(m.pref)+'　'+escapeHtml(m.name)+'</b><button class="fav-star" type="button" aria-label="お気に入り" data-fav-pref="'+escapeHtml(m.pref)+'" data-fav-name="'+escapeHtml(m.name)+'">'+(isFavorite(m.pref,m.name)?'★':'☆')+'</button></div><small>'+status+'</small>'+(calButtons?'<div style="margin-top:8px">'+calButtons+'</div>':"")+(pdfs?'<div class="official-calendars"><b>令和8年度 公式カレンダー</b><br>'+pdfs+'</div>':"")+(officialLink?'<a href="'+escapeHtml(officialLink)+'" target="_blank" rel="noopener">'+(x&&x.calendar_page?"公式ごみ案内":"自治体公式サイト")+"</a>":"")+'</div>';
  }).join("");
  $("results").querySelectorAll(".fav-star").forEach(el=>el.onclick=()=>toggleFavorite(el.dataset.favPref,el.dataset.favName));
  $("results").querySelectorAll("[data-import]").forEach(el=>el.onclick=()=>chooseImported(el.dataset.import,el.dataset.district||""));
