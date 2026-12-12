@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T08:43:20.971Z",
-  "count": 164,
+  "updated_at": "2026-12-12T10:13:00.000Z",
+  "count": 296,
   "events": [
     {
       "municipality": "取手市",
@@ -14,816 +14,6 @@
     },
     {
       "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2026-12-02",
-      "type": "プラ容器",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2026-12-03",
-      "type": "可燃",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2026-12-04",
-      "type": "不燃（プ）",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2026-12-07",
-      "type": "可燃",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2026-12-08",
-      "type": "缶／ペット",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2026-12-09",
-      "type": "古紙・古布",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2026-12-10",
-      "type": "可燃",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2026-12-11",
-      "type": "不燃（プ）",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2026-12-14",
-      "type": "可燃",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2026-12-15",
-      "type": "ビン",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2026-12-16",
-      "type": "プラ容器",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2026-12-17",
-      "type": "可燃",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2026-12-18",
-      "type": "不燃（金）",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2026-12-21",
-      "type": "可燃",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2026-12-22",
-      "type": "缶／ペット",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2026-12-23",
-      "type": "古紙・古布",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2026-12-24",
-      "type": "可燃",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2026-12-25",
-      "type": "不燃（プ）",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2026-12-28",
-      "type": "可燃",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-01-04",
-      "type": "可燃",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-01-05",
-      "type": "ビン",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-01-06",
-      "type": "プラ容器",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-01-07",
-      "type": "可燃",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-01-08",
-      "type": "不燃（プ）",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-01-11",
-      "type": "可燃",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-01-12",
-      "type": "缶／ペット",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-01-13",
-      "type": "古紙・古布",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-01-14",
-      "type": "可燃",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-01-15",
-      "type": "不燃（プ）",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-01-18",
-      "type": "可燃",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-01-19",
-      "type": "ビン",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-01-20",
-      "type": "プラ容器",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-01-21",
-      "type": "可燃",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-01-22",
-      "type": "不燃（金）",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-01-25",
-      "type": "可燃",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-01-26",
-      "type": "缶／ペット",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-01-27",
-      "type": "古紙・古布",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-01-28",
-      "type": "可燃",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-01-29",
-      "type": "不燃（プ）",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-02-01",
-      "type": "可燃",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-02-02",
-      "type": "ビン",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-02-03",
-      "type": "プラ容器",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-02-04",
-      "type": "可燃",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-02-05",
-      "type": "不燃（プ）",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-02-08",
-      "type": "可燃",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-02-09",
-      "type": "缶／ペット",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-02-10",
-      "type": "古紙・古布",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-02-11",
-      "type": "可燃",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-02-12",
-      "type": "不燃（プ）",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-02-15",
-      "type": "可燃",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-02-16",
-      "type": "ビン",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-02-17",
-      "type": "プラ容器",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-02-18",
-      "type": "可燃",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-02-19",
-      "type": "不燃（金）",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-02-22",
-      "type": "可燃",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-02-23",
-      "type": "缶／ペット",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-02-24",
-      "type": "古紙・古布",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-02-25",
-      "type": "可燃",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-02-26",
-      "type": "不燃（プ）",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-03-01",
-      "type": "可燃",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-03-02",
-      "type": "ビン",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-03-03",
-      "type": "プラ容器",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-03-04",
-      "type": "可燃",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-03-05",
-      "type": "不燃（プ）",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-03-08",
-      "type": "可燃",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-03-09",
-      "type": "缶／ペット",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-03-10",
-      "type": "古紙・古布",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-03-11",
-      "type": "可燃",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-03-12",
-      "type": "不燃（プ）",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-03-15",
-      "type": "可燃",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-03-16",
-      "type": "ビン",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-03-17",
-      "type": "プラ容器",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-03-18",
-      "type": "可燃",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-03-19",
-      "type": "不燃（金）",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-03-22",
-      "type": "可燃",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-03-23",
-      "type": "缶／ペット",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-03-24",
-      "type": "古紙・古布",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-03-25",
-      "type": "可燃",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-03-26",
-      "type": "不燃（プ）",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-03-29",
-      "type": "可燃",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
-      "district": "A面地区",
-      "date": "2027-03-31",
-      "type": "プラ容器",
-      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
-      "verification": "公式PDF照合済み",
-      "note": "令和8年度公式カレンダーから登録"
-    },
-    {
-      "municipality": "取手市",
       "district": "B面地区",
       "date": "2026-12-01",
       "type": "缶／ペット",
@@ -834,11 +24,31 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2026-12-02",
+      "type": "プラ容器",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2026-12-02",
       "type": "プラ容器",
       "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
       "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8ab.pdf#page=2",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2026-12-03",
+      "type": "可燃",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
       "verification": "公式PDF照合済み",
       "note": "令和8年度公式カレンダーから登録"
     },
@@ -854,11 +64,31 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2026-12-04",
+      "type": "不燃（プ）",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2026-12-04",
       "type": "不燃（プ）",
       "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
       "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8ab.pdf#page=2",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2026-12-07",
+      "type": "可燃",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
       "verification": "公式PDF照合済み",
       "note": "令和8年度公式カレンダーから登録"
     },
@@ -874,11 +104,31 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2026-12-08",
+      "type": "缶／ペット",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2026-12-08",
       "type": "ビン",
       "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
       "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8ab.pdf#page=2",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2026-12-09",
+      "type": "古紙・古布",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
       "verification": "公式PDF照合済み",
       "note": "令和8年度公式カレンダーから登録"
     },
@@ -894,11 +144,31 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2026-12-10",
+      "type": "可燃",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2026-12-10",
       "type": "可燃",
       "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
       "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8ab.pdf#page=2",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2026-12-11",
+      "type": "不燃（プ）",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
       "verification": "公式PDF照合済み",
       "note": "令和8年度公式カレンダーから登録"
     },
@@ -914,11 +184,31 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2026-12-14",
+      "type": "可燃",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2026-12-14",
       "type": "可燃",
       "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
       "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8ab.pdf#page=2",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2026-12-15",
+      "type": "ビン",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
       "verification": "公式PDF照合済み",
       "note": "令和8年度公式カレンダーから登録"
     },
@@ -934,11 +224,151 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2026-12-16",
+      "type": "プラ容器",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2026-12-16",
       "type": "プラ容器",
       "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
       "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8ab.pdf#page=2",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "結城市",
+      "district": "山川・江川地区",
+      "date": "2026-12-16",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_5.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "山川・江川地区",
+      "date": "2026-12-16",
+      "type": "もやせないごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_5.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北東地区",
+      "date": "2026-12-16",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_1.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北東地区",
+      "date": "2026-12-16",
+      "type": "もやせないごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_1.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北西地区",
+      "date": "2026-12-16",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_2.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北西地区",
+      "date": "2026-12-16",
+      "type": "もやせないごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_2.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南東地区",
+      "date": "2026-12-16",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_3.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南東地区",
+      "date": "2026-12-16",
+      "type": "もやせないごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_3.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南西地区",
+      "date": "2026-12-16",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_4.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南西地区",
+      "date": "2026-12-16",
+      "type": "もやせないごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_4.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "絹川・上山川地区",
+      "date": "2026-12-16",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_6.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "絹川・上山川地区",
+      "date": "2026-12-16",
+      "type": "もやせないごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_6.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2026-12-17",
+      "type": "可燃",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
       "verification": "公式PDF照合済み",
       "note": "令和8年度公式カレンダーから登録"
     },
@@ -954,11 +384,31 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2026-12-18",
+      "type": "不燃（金）",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2026-12-18",
       "type": "不燃（金）",
       "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
       "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8ab.pdf#page=2",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2026-12-21",
+      "type": "可燃",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
       "verification": "公式PDF照合済み",
       "note": "令和8年度公式カレンダーから登録"
     },
@@ -974,6 +424,16 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2026-12-22",
+      "type": "缶／ペット",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2026-12-22",
       "type": "ビン",
@@ -984,11 +444,91 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2026-12-23",
+      "type": "古紙・古布",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2026-12-23",
       "type": "古紙・古布",
       "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
       "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8ab.pdf#page=2",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "結城市",
+      "district": "山川・江川地区",
+      "date": "2026-12-23",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_5.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北東地区",
+      "date": "2026-12-23",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_1.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北西地区",
+      "date": "2026-12-23",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_2.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南東地区",
+      "date": "2026-12-23",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_3.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南西地区",
+      "date": "2026-12-23",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_4.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "絹川・上山川地区",
+      "date": "2026-12-23",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_6.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2026-12-24",
+      "type": "可燃",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
       "verification": "公式PDF照合済み",
       "note": "令和8年度公式カレンダーから登録"
     },
@@ -1004,11 +544,31 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2026-12-25",
+      "type": "不燃（プ）",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2026-12-25",
       "type": "不燃（プ）",
       "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
       "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8ab.pdf#page=2",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2026-12-28",
+      "type": "可燃",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
       "verification": "公式PDF照合済み",
       "note": "令和8年度公式カレンダーから登録"
     },
@@ -1024,11 +584,31 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-01-04",
+      "type": "可燃",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2027-01-04",
       "type": "可燃",
       "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
       "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8ab.pdf#page=2",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-01-05",
+      "type": "ビン",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
       "verification": "公式PDF照合済み",
       "note": "令和8年度公式カレンダーから登録"
     },
@@ -1044,11 +624,151 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-01-06",
+      "type": "プラ容器",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2027-01-06",
       "type": "プラ容器",
       "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
       "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8ab.pdf#page=2",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "結城市",
+      "district": "山川・江川地区",
+      "date": "2027-01-06",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_5.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "山川・江川地区",
+      "date": "2027-01-06",
+      "type": "もやせないごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_5.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北東地区",
+      "date": "2027-01-06",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_1.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北東地区",
+      "date": "2027-01-06",
+      "type": "もやせないごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_1.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北西地区",
+      "date": "2027-01-06",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_2.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北西地区",
+      "date": "2027-01-06",
+      "type": "もやせないごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_2.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南東地区",
+      "date": "2027-01-06",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_3.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南東地区",
+      "date": "2027-01-06",
+      "type": "もやせないごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_3.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南西地区",
+      "date": "2027-01-06",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_4.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南西地区",
+      "date": "2027-01-06",
+      "type": "もやせないごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_4.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "絹川・上山川地区",
+      "date": "2027-01-06",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_6.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "絹川・上山川地区",
+      "date": "2027-01-06",
+      "type": "もやせないごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_6.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-01-07",
+      "type": "可燃",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
       "verification": "公式PDF照合済み",
       "note": "令和8年度公式カレンダーから登録"
     },
@@ -1064,11 +784,31 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-01-08",
+      "type": "不燃（プ）",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2027-01-08",
       "type": "不燃（プ）",
       "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
       "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8ab.pdf#page=2",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-01-11",
+      "type": "可燃",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
       "verification": "公式PDF照合済み",
       "note": "令和8年度公式カレンダーから登録"
     },
@@ -1084,6 +824,16 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-01-12",
+      "type": "缶／ペット",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2027-01-12",
       "type": "ビン",
@@ -1094,11 +844,91 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-01-13",
+      "type": "古紙・古布",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2027-01-13",
       "type": "古紙・古布",
       "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
       "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8ab.pdf#page=2",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "結城市",
+      "district": "山川・江川地区",
+      "date": "2027-01-13",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_5.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北東地区",
+      "date": "2027-01-13",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_1.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北西地区",
+      "date": "2027-01-13",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_2.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南東地区",
+      "date": "2027-01-13",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_3.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南西地区",
+      "date": "2027-01-13",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_4.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "絹川・上山川地区",
+      "date": "2027-01-13",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_6.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-01-14",
+      "type": "可燃",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
       "verification": "公式PDF照合済み",
       "note": "令和8年度公式カレンダーから登録"
     },
@@ -1114,11 +944,31 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-01-15",
+      "type": "不燃（プ）",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2027-01-15",
       "type": "不燃（プ）",
       "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
       "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8ab.pdf#page=2",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-01-18",
+      "type": "可燃",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
       "verification": "公式PDF照合済み",
       "note": "令和8年度公式カレンダーから登録"
     },
@@ -1134,6 +984,16 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-01-19",
+      "type": "ビン",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2027-01-19",
       "type": "缶／ペット",
@@ -1144,11 +1004,151 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-01-20",
+      "type": "プラ容器",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2027-01-20",
       "type": "プラ容器",
       "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
       "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8ab.pdf#page=2",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "結城市",
+      "district": "山川・江川地区",
+      "date": "2027-01-20",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_5.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "山川・江川地区",
+      "date": "2027-01-20",
+      "type": "もやせないごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_5.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北東地区",
+      "date": "2027-01-20",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_1.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北東地区",
+      "date": "2027-01-20",
+      "type": "もやせないごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_1.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北西地区",
+      "date": "2027-01-20",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_2.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北西地区",
+      "date": "2027-01-20",
+      "type": "もやせないごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_2.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南東地区",
+      "date": "2027-01-20",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_3.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南東地区",
+      "date": "2027-01-20",
+      "type": "もやせないごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_3.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南西地区",
+      "date": "2027-01-20",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_4.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南西地区",
+      "date": "2027-01-20",
+      "type": "もやせないごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_4.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "絹川・上山川地区",
+      "date": "2027-01-20",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_6.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "絹川・上山川地区",
+      "date": "2027-01-20",
+      "type": "もやせないごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_6.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-01-21",
+      "type": "可燃",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
       "verification": "公式PDF照合済み",
       "note": "令和8年度公式カレンダーから登録"
     },
@@ -1164,11 +1164,31 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-01-22",
+      "type": "不燃（金）",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2027-01-22",
       "type": "不燃（金）",
       "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
       "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8ab.pdf#page=2",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-01-25",
+      "type": "可燃",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
       "verification": "公式PDF照合済み",
       "note": "令和8年度公式カレンダーから登録"
     },
@@ -1184,6 +1204,16 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-01-26",
+      "type": "缶／ペット",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2027-01-26",
       "type": "ビン",
@@ -1194,11 +1224,91 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-01-27",
+      "type": "古紙・古布",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2027-01-27",
       "type": "古紙・古布",
       "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
       "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8ab.pdf#page=2",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "結城市",
+      "district": "山川・江川地区",
+      "date": "2027-01-27",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_5.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北東地区",
+      "date": "2027-01-27",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_1.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北西地区",
+      "date": "2027-01-27",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_2.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南東地区",
+      "date": "2027-01-27",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_3.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南西地区",
+      "date": "2027-01-27",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_4.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "絹川・上山川地区",
+      "date": "2027-01-27",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_6.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-01-28",
+      "type": "可燃",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
       "verification": "公式PDF照合済み",
       "note": "令和8年度公式カレンダーから登録"
     },
@@ -1214,11 +1324,31 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-01-29",
+      "type": "不燃（プ）",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2027-01-29",
       "type": "不燃（プ）",
       "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
       "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8ab.pdf#page=2",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-02-01",
+      "type": "可燃",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
       "verification": "公式PDF照合済み",
       "note": "令和8年度公式カレンダーから登録"
     },
@@ -1234,6 +1364,16 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-02-02",
+      "type": "ビン",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2027-02-02",
       "type": "缶／ペット",
@@ -1244,11 +1384,151 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-02-03",
+      "type": "プラ容器",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2027-02-03",
       "type": "プラ容器",
       "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
       "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8ab.pdf#page=2",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "結城市",
+      "district": "山川・江川地区",
+      "date": "2027-02-03",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_5.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "山川・江川地区",
+      "date": "2027-02-03",
+      "type": "もやせないごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_5.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北東地区",
+      "date": "2027-02-03",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_1.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北東地区",
+      "date": "2027-02-03",
+      "type": "もやせないごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_1.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北西地区",
+      "date": "2027-02-03",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_2.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北西地区",
+      "date": "2027-02-03",
+      "type": "もやせないごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_2.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南東地区",
+      "date": "2027-02-03",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_3.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南東地区",
+      "date": "2027-02-03",
+      "type": "もやせないごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_3.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南西地区",
+      "date": "2027-02-03",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_4.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南西地区",
+      "date": "2027-02-03",
+      "type": "もやせないごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_4.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "絹川・上山川地区",
+      "date": "2027-02-03",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_6.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "絹川・上山川地区",
+      "date": "2027-02-03",
+      "type": "もやせないごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_6.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-02-04",
+      "type": "可燃",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
       "verification": "公式PDF照合済み",
       "note": "令和8年度公式カレンダーから登録"
     },
@@ -1264,11 +1544,31 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-02-05",
+      "type": "不燃（プ）",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2027-02-05",
       "type": "不燃（プ）",
       "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
       "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8ab.pdf#page=2",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-02-08",
+      "type": "可燃",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
       "verification": "公式PDF照合済み",
       "note": "令和8年度公式カレンダーから登録"
     },
@@ -1284,6 +1584,16 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-02-09",
+      "type": "缶／ペット",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2027-02-09",
       "type": "ビン",
@@ -1294,11 +1604,91 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-02-10",
+      "type": "古紙・古布",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2027-02-10",
       "type": "古紙・古布",
       "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
       "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8ab.pdf#page=2",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "結城市",
+      "district": "山川・江川地区",
+      "date": "2027-02-10",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_5.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北東地区",
+      "date": "2027-02-10",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_1.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北西地区",
+      "date": "2027-02-10",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_2.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南東地区",
+      "date": "2027-02-10",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_3.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南西地区",
+      "date": "2027-02-10",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_4.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "絹川・上山川地区",
+      "date": "2027-02-10",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_6.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-02-11",
+      "type": "可燃",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
       "verification": "公式PDF照合済み",
       "note": "令和8年度公式カレンダーから登録"
     },
@@ -1314,11 +1704,31 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-02-12",
+      "type": "不燃（プ）",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2027-02-12",
       "type": "不燃（プ）",
       "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
       "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8ab.pdf#page=2",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-02-15",
+      "type": "可燃",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
       "verification": "公式PDF照合済み",
       "note": "令和8年度公式カレンダーから登録"
     },
@@ -1334,6 +1744,16 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-02-16",
+      "type": "ビン",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2027-02-16",
       "type": "缶／ペット",
@@ -1344,11 +1764,151 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-02-17",
+      "type": "プラ容器",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2027-02-17",
       "type": "プラ容器",
       "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
       "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8ab.pdf#page=2",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "結城市",
+      "district": "山川・江川地区",
+      "date": "2027-02-17",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_5.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "山川・江川地区",
+      "date": "2027-02-17",
+      "type": "もやせないごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_5.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北東地区",
+      "date": "2027-02-17",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_1.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北東地区",
+      "date": "2027-02-17",
+      "type": "もやせないごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_1.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北西地区",
+      "date": "2027-02-17",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_2.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北西地区",
+      "date": "2027-02-17",
+      "type": "もやせないごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_2.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南東地区",
+      "date": "2027-02-17",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_3.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南東地区",
+      "date": "2027-02-17",
+      "type": "もやせないごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_3.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南西地区",
+      "date": "2027-02-17",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_4.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南西地区",
+      "date": "2027-02-17",
+      "type": "もやせないごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_4.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "絹川・上山川地区",
+      "date": "2027-02-17",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_6.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "絹川・上山川地区",
+      "date": "2027-02-17",
+      "type": "もやせないごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_6.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-02-18",
+      "type": "可燃",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
       "verification": "公式PDF照合済み",
       "note": "令和8年度公式カレンダーから登録"
     },
@@ -1364,11 +1924,31 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-02-19",
+      "type": "不燃（金）",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2027-02-19",
       "type": "不燃（金）",
       "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
       "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8ab.pdf#page=2",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-02-22",
+      "type": "可燃",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
       "verification": "公式PDF照合済み",
       "note": "令和8年度公式カレンダーから登録"
     },
@@ -1384,6 +1964,16 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-02-23",
+      "type": "缶／ペット",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2027-02-23",
       "type": "ビン",
@@ -1394,11 +1984,91 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-02-24",
+      "type": "古紙・古布",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2027-02-24",
       "type": "古紙・古布",
       "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
       "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8ab.pdf#page=2",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "結城市",
+      "district": "山川・江川地区",
+      "date": "2027-02-24",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_5.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北東地区",
+      "date": "2027-02-24",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_1.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北西地区",
+      "date": "2027-02-24",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_2.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南東地区",
+      "date": "2027-02-24",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_3.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南西地区",
+      "date": "2027-02-24",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_4.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "絹川・上山川地区",
+      "date": "2027-02-24",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_6.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-02-25",
+      "type": "可燃",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
       "verification": "公式PDF照合済み",
       "note": "令和8年度公式カレンダーから登録"
     },
@@ -1414,11 +2084,31 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-02-26",
+      "type": "不燃（プ）",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2027-02-26",
       "type": "不燃（プ）",
       "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
       "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8ab.pdf#page=2",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-03-01",
+      "type": "可燃",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
       "verification": "公式PDF照合済み",
       "note": "令和8年度公式カレンダーから登録"
     },
@@ -1434,6 +2124,16 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-03-02",
+      "type": "ビン",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2027-03-02",
       "type": "缶／ペット",
@@ -1444,11 +2144,151 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-03-03",
+      "type": "プラ容器",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2027-03-03",
       "type": "プラ容器",
       "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
       "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8ab.pdf#page=2",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "結城市",
+      "district": "山川・江川地区",
+      "date": "2027-03-03",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_5.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "山川・江川地区",
+      "date": "2027-03-03",
+      "type": "もやせないごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_5.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北東地区",
+      "date": "2027-03-03",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_1.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北東地区",
+      "date": "2027-03-03",
+      "type": "もやせないごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_1.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北西地区",
+      "date": "2027-03-03",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_2.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北西地区",
+      "date": "2027-03-03",
+      "type": "もやせないごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_2.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南東地区",
+      "date": "2027-03-03",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_3.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南東地区",
+      "date": "2027-03-03",
+      "type": "もやせないごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_3.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南西地区",
+      "date": "2027-03-03",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_4.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南西地区",
+      "date": "2027-03-03",
+      "type": "もやせないごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_4.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "絹川・上山川地区",
+      "date": "2027-03-03",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_6.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "絹川・上山川地区",
+      "date": "2027-03-03",
+      "type": "もやせないごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_6.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-03-04",
+      "type": "可燃",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
       "verification": "公式PDF照合済み",
       "note": "令和8年度公式カレンダーから登録"
     },
@@ -1464,11 +2304,31 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-03-05",
+      "type": "不燃（プ）",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2027-03-05",
       "type": "不燃（プ）",
       "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
       "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8ab.pdf#page=2",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-03-08",
+      "type": "可燃",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
       "verification": "公式PDF照合済み",
       "note": "令和8年度公式カレンダーから登録"
     },
@@ -1484,6 +2344,16 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-03-09",
+      "type": "缶／ペット",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2027-03-09",
       "type": "ビン",
@@ -1494,11 +2364,91 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-03-10",
+      "type": "古紙・古布",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2027-03-10",
       "type": "古紙・古布",
       "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
       "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8ab.pdf#page=2",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "結城市",
+      "district": "山川・江川地区",
+      "date": "2027-03-10",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_5.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北東地区",
+      "date": "2027-03-10",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_1.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北西地区",
+      "date": "2027-03-10",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_2.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南東地区",
+      "date": "2027-03-10",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_3.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南西地区",
+      "date": "2027-03-10",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_4.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "絹川・上山川地区",
+      "date": "2027-03-10",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_6.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-03-11",
+      "type": "可燃",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
       "verification": "公式PDF照合済み",
       "note": "令和8年度公式カレンダーから登録"
     },
@@ -1514,11 +2464,31 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-03-12",
+      "type": "不燃（プ）",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2027-03-12",
       "type": "不燃（プ）",
       "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
       "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8ab.pdf#page=2",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-03-15",
+      "type": "可燃",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
       "verification": "公式PDF照合済み",
       "note": "令和8年度公式カレンダーから登録"
     },
@@ -1534,6 +2504,16 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-03-16",
+      "type": "ビン",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2027-03-16",
       "type": "缶／ペット",
@@ -1544,11 +2524,151 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-03-17",
+      "type": "プラ容器",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2027-03-17",
       "type": "プラ容器",
       "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
       "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8ab.pdf#page=2",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "結城市",
+      "district": "山川・江川地区",
+      "date": "2027-03-17",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_5.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "山川・江川地区",
+      "date": "2027-03-17",
+      "type": "もやせないごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_5.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北東地区",
+      "date": "2027-03-17",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_1.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北東地区",
+      "date": "2027-03-17",
+      "type": "もやせないごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_1.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北西地区",
+      "date": "2027-03-17",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_2.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北西地区",
+      "date": "2027-03-17",
+      "type": "もやせないごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_2.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南東地区",
+      "date": "2027-03-17",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_3.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南東地区",
+      "date": "2027-03-17",
+      "type": "もやせないごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_3.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南西地区",
+      "date": "2027-03-17",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_4.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南西地区",
+      "date": "2027-03-17",
+      "type": "もやせないごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_4.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "絹川・上山川地区",
+      "date": "2027-03-17",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_6.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "絹川・上山川地区",
+      "date": "2027-03-17",
+      "type": "もやせないごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_6.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-03-18",
+      "type": "可燃",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
       "verification": "公式PDF照合済み",
       "note": "令和8年度公式カレンダーから登録"
     },
@@ -1564,11 +2684,31 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-03-19",
+      "type": "不燃（金）",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2027-03-19",
       "type": "不燃（金）",
       "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
       "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8ab.pdf#page=2",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-03-22",
+      "type": "可燃",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
       "verification": "公式PDF照合済み",
       "note": "令和8年度公式カレンダーから登録"
     },
@@ -1584,6 +2724,16 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-03-23",
+      "type": "缶／ペット",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2027-03-23",
       "type": "ビン",
@@ -1594,11 +2744,91 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-03-24",
+      "type": "古紙・古布",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2027-03-24",
       "type": "古紙・古布",
       "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
       "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8ab.pdf#page=2",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "結城市",
+      "district": "山川・江川地区",
+      "date": "2027-03-24",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_5.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北東地区",
+      "date": "2027-03-24",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_1.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北西地区",
+      "date": "2027-03-24",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_2.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南東地区",
+      "date": "2027-03-24",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_3.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南西地区",
+      "date": "2027-03-24",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_4.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "絹川・上山川地区",
+      "date": "2027-03-24",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_6.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-03-25",
+      "type": "可燃",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
       "verification": "公式PDF照合済み",
       "note": "令和8年度公式カレンダーから登録"
     },
@@ -1614,11 +2844,31 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-03-26",
+      "type": "不燃（プ）",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2027-03-26",
       "type": "不燃（プ）",
       "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
       "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8ab.pdf#page=2",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-03-29",
+      "type": "可燃",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
       "verification": "公式PDF照合済み",
       "note": "令和8年度公式カレンダーから登録"
     },
@@ -1634,6 +2884,16 @@
     },
     {
       "municipality": "取手市",
+      "district": "A面地区",
+      "date": "2027-03-31",
+      "type": "プラ容器",
+      "source_page": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
+      "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8a.pdf",
+      "verification": "公式PDF照合済み",
+      "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "取手市",
       "district": "B面地区",
       "date": "2027-03-31",
       "type": "プラ容器",
@@ -1641,6 +2901,66 @@
       "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8ab.pdf#page=2",
       "verification": "公式PDF照合済み",
       "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "結城市",
+      "district": "山川・江川地区",
+      "date": "2027-03-31",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_5.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北東地区",
+      "date": "2027-03-31",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_1.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北西地区",
+      "date": "2027-03-31",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_2.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南東地区",
+      "date": "2027-03-31",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_3.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南西地区",
+      "date": "2027-03-31",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_4.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "絹川・上山川地区",
+      "date": "2027-03-31",
+      "type": "プラ資源",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_6.pdf",
+      "verification": "結城市公式令和8年度PDF照合済み",
+      "note": "令和8年度公式カレンダーの全地区共通日程欄から登録。日付登録対象は2026-12-16〜2027-03-31。"
     }
   ],
   "rules_count": 0,
