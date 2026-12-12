@@ -48,10 +48,42 @@
     {
       "name": "結城市",
       "official_site": "https://www.city.yuki.lg.jp/",
-      "calendar_status": "公式収集曜日案内確認（地区別）",
+      "calendar_status": "令和8年度公式カレンダー確認（地区別6種類・日付登録作業中）",
       "calendar_source": null,
-      "calendar_page": "https://www.city.yuki.lg.jp/faq.php?c=8&code=42&lc=0&mode=detail",
-      "verified_on": "2026-12-12"
+      "calendar_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "verified_on": "2026-12-12",
+      "official_calendars": [
+        {
+          "district": "結城北東地区",
+          "label": "北東地区 PDF",
+          "url": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_1.pdf"
+        },
+        {
+          "district": "結城北西地区",
+          "label": "北西地区 PDF",
+          "url": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_2.pdf"
+        },
+        {
+          "district": "結城南東地区",
+          "label": "南東地区 PDF",
+          "url": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_3.pdf"
+        },
+        {
+          "district": "結城南西地区",
+          "label": "南西地区 PDF",
+          "url": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_4.pdf"
+        },
+        {
+          "district": "絹川・上山川地区",
+          "label": "絹川・上山川地区 PDF",
+          "url": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_6.pdf"
+        },
+        {
+          "district": "山川・江川地区",
+          "label": "山川・江川地区 PDF",
+          "url": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_5.pdf"
+        }
+      ]
     },
     {
       "name": "龍ケ崎市",
