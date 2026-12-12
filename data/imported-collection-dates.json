@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T11:00:00.000Z",
-  "count": 1046,
+  "updated_at": "2026-12-12T12:00:00.000Z",
+  "count": 1069,
   "events": [
     {
       "municipality": "取手市",
@@ -163,6 +163,16 @@
       "note": "令和8年度公式カレンダーから登録"
     },
     {
+      "municipality": "結城市",
+      "district": "絹川・上山川地区",
+      "date": "2026-12-10",
+      "type": "有害ごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_6.pdf",
+      "verification": "結城市公式令和8年度カレンダーの黄色表示を照合",
+      "note": "公式カレンダーの有害ごみ収集日。小型充電式電池類も有害ごみの日に収集（令和8年10月開始）。"
+    },
+    {
       "municipality": "取手市",
       "district": "A面地区",
       "date": "2026-12-11",
@@ -183,6 +193,16 @@
       "note": "令和8年度公式カレンダーから登録"
     },
     {
+      "municipality": "結城市",
+      "district": "結城南東地区",
+      "date": "2026-12-11",
+      "type": "有害ごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_3.pdf",
+      "verification": "結城市公式令和8年度カレンダーの黄色表示を照合",
+      "note": "公式カレンダーの有害ごみ収集日。小型充電式電池類も有害ごみの日に収集（令和8年10月開始）。"
+    },
+    {
       "municipality": "取手市",
       "district": "A面地区",
       "date": "2026-12-14",
@@ -704,6 +724,16 @@
     {
       "municipality": "結城市",
       "district": "結城北西地区",
+      "date": "2026-12-17",
+      "type": "有害ごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_2.pdf",
+      "verification": "結城市公式令和8年度カレンダーの黄色表示を照合",
+      "note": "公式カレンダーの有害ごみ収集日。小型充電式電池類も有害ごみの日に収集（令和8年10月開始）。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北西地区",
       "group": "北西①",
       "date": "2026-12-17",
       "type": "もやすしかないごみ",
@@ -766,6 +796,16 @@
       "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_3.pdf",
       "verification": "結城市公式令和8年度PDF照合済み",
       "note": "公式PDFの地区別収集曜日（月・木）から登録。年末年始の最終日・開始日を反映。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南西地区",
+      "date": "2026-12-17",
+      "type": "有害ごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_4.pdf",
+      "verification": "結城市公式令和8年度カレンダーの黄色表示を照合",
+      "note": "公式カレンダーの有害ごみ収集日。小型充電式電池類も有害ごみの日に収集（令和8年10月開始）。"
     },
     {
       "municipality": "結城市",
@@ -997,6 +1037,16 @@
     {
       "municipality": "結城市",
       "district": "結城北東地区",
+      "date": "2026-12-21",
+      "type": "有害ごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_1.pdf",
+      "verification": "結城市公式令和8年度カレンダーの黄色表示を照合",
+      "note": "公式カレンダーの有害ごみ収集日。小型充電式電池類も有害ごみの日に収集（令和8年10月開始）。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北東地区",
       "group": "北東①",
       "date": "2026-12-21",
       "type": "もやすしかないごみ",
@@ -2556,6 +2606,16 @@
     {
       "municipality": "結城市",
       "district": "絹川・上山川地区",
+      "date": "2027-01-07",
+      "type": "有害ごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_6.pdf",
+      "verification": "結城市公式令和8年度カレンダーの黄色表示を照合",
+      "note": "公式カレンダーの有害ごみ収集日。小型充電式電池類も有害ごみの日に収集（令和8年10月開始）。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "絹川・上山川地区",
       "group": "絹川①",
       "date": "2027-01-07",
       "type": "もやすしかないごみ",
@@ -2594,6 +2654,16 @@
       "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8ab.pdf#page=2",
       "verification": "公式PDF照合済み",
       "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "結城市",
+      "district": "山川・江川地区",
+      "date": "2027-01-08",
+      "type": "有害ごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_5.pdf",
+      "verification": "結城市公式令和8年度カレンダーの黄色表示を照合",
+      "note": "公式カレンダーの有害ごみ収集日。小型充電式電池類も有害ごみの日に収集（令和8年10月開始）。"
     },
     {
       "municipality": "結城市",
@@ -3189,6 +3259,16 @@
     {
       "municipality": "結城市",
       "district": "結城北西地区",
+      "date": "2027-01-14",
+      "type": "有害ごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_2.pdf",
+      "verification": "結城市公式令和8年度カレンダーの黄色表示を照合",
+      "note": "公式カレンダーの有害ごみ収集日。小型充電式電池類も有害ごみの日に収集（令和8年10月開始）。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北西地区",
       "group": "北西①",
       "date": "2027-01-14",
       "type": "もやすしかないごみ",
@@ -3251,6 +3331,16 @@
       "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_3.pdf",
       "verification": "結城市公式令和8年度PDF照合済み",
       "note": "公式PDFの地区別収集曜日（月・木）から登録。年末年始の最終日・開始日を反映。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南西地区",
+      "date": "2027-01-14",
+      "type": "有害ごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_4.pdf",
+      "verification": "結城市公式令和8年度カレンダーの黄色表示を照合",
+      "note": "公式カレンダーの有害ごみ収集日。小型充電式電池類も有害ごみの日に収集（令和8年10月開始）。"
     },
     {
       "municipality": "結城市",
@@ -3374,6 +3464,16 @@
     {
       "municipality": "結城市",
       "district": "結城南東地区",
+      "date": "2027-01-15",
+      "type": "有害ごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_3.pdf",
+      "verification": "結城市公式令和8年度カレンダーの黄色表示を照合",
+      "note": "公式カレンダーの有害ごみ収集日。小型充電式電池類も有害ごみの日に収集（令和8年10月開始）。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南東地区",
       "group": "南東④",
       "date": "2027-01-15",
       "type": "もやすしかないごみ",
@@ -3478,6 +3578,16 @@
       "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_5.pdf",
       "verification": "結城市公式令和8年度PDF照合済み",
       "note": "公式PDFの地区別収集曜日（月・木）から登録。年末年始の最終日・開始日を反映。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北東地区",
+      "date": "2027-01-18",
+      "type": "有害ごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_1.pdf",
+      "verification": "結城市公式令和8年度カレンダーの黄色表示を照合",
+      "note": "公式カレンダーの有害ごみ収集日。小型充電式電池類も有害ごみの日に収集（令和8年10月開始）。"
     },
     {
       "municipality": "結城市",
@@ -5516,6 +5626,16 @@
     {
       "municipality": "結城市",
       "district": "絹川・上山川地区",
+      "date": "2027-02-04",
+      "type": "有害ごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_6.pdf",
+      "verification": "結城市公式令和8年度カレンダーの黄色表示を照合",
+      "note": "公式カレンダーの有害ごみ収集日。小型充電式電池類も有害ごみの日に収集（令和8年10月開始）。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "絹川・上山川地区",
       "group": "絹川①",
       "date": "2027-02-04",
       "type": "もやすしかないごみ",
@@ -5554,6 +5674,16 @@
       "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8ab.pdf#page=2",
       "verification": "公式PDF照合済み",
       "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "結城市",
+      "district": "山川・江川地区",
+      "date": "2027-02-05",
+      "type": "有害ごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_5.pdf",
+      "verification": "結城市公式令和8年度カレンダーの黄色表示を照合",
+      "note": "公式カレンダーの有害ごみ収集日。小型充電式電池類も有害ごみの日に収集（令和8年10月開始）。"
     },
     {
       "municipality": "結城市",
@@ -6215,6 +6345,16 @@
     {
       "municipality": "結城市",
       "district": "結城南西地区",
+      "date": "2027-02-11",
+      "type": "有害ごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_4.pdf",
+      "verification": "結城市公式令和8年度カレンダーの黄色表示を照合",
+      "note": "公式カレンダーの有害ごみ収集日。小型充電式電池類も有害ごみの日に収集（令和8年10月開始）。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南西地区",
       "group": "南西①",
       "date": "2027-02-11",
       "type": "もやすしかないごみ",
@@ -6334,6 +6474,16 @@
     {
       "municipality": "結城市",
       "district": "結城南東地区",
+      "date": "2027-02-12",
+      "type": "有害ごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_3.pdf",
+      "verification": "結城市公式令和8年度カレンダーの黄色表示を照合",
+      "note": "公式カレンダーの有害ごみ収集日。小型充電式電池類も有害ごみの日に収集（令和8年10月開始）。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南東地区",
       "group": "南東④",
       "date": "2027-02-12",
       "type": "もやすしかないごみ",
@@ -6438,6 +6588,16 @@
       "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_5.pdf",
       "verification": "結城市公式令和8年度PDF照合済み",
       "note": "公式PDFの地区別収集曜日（月・木）から登録。年末年始の最終日・開始日を反映。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北東地区",
+      "date": "2027-02-15",
+      "type": "有害ごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_1.pdf",
+      "verification": "結城市公式令和8年度カレンダーの黄色表示を照合",
+      "note": "公式カレンダーの有害ごみ収集日。小型充電式電池類も有害ごみの日に収集（令和8年10月開始）。"
     },
     {
       "municipality": "結城市",
@@ -6915,6 +7075,16 @@
       "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_1.pdf",
       "verification": "結城市公式令和8年度PDF照合済み",
       "note": "公式PDFの地区別収集曜日（月・木）から登録。年末年始の最終日・開始日を反映。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北西地区",
+      "date": "2027-02-18",
+      "type": "有害ごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_2.pdf",
+      "verification": "結城市公式令和8年度カレンダーの黄色表示を照合",
+      "note": "公式カレンダーの有害ごみ収集日。小型充電式電池類も有害ごみの日に収集（令和8年10月開始）。"
     },
     {
       "municipality": "結城市",
@@ -8476,6 +8646,16 @@
     {
       "municipality": "結城市",
       "district": "絹川・上山川地区",
+      "date": "2027-03-04",
+      "type": "有害ごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_6.pdf",
+      "verification": "結城市公式令和8年度カレンダーの黄色表示を照合",
+      "note": "公式カレンダーの有害ごみ収集日。小型充電式電池類も有害ごみの日に収集（令和8年10月開始）。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "絹川・上山川地区",
       "group": "絹川①",
       "date": "2027-03-04",
       "type": "もやすしかないごみ",
@@ -8514,6 +8694,16 @@
       "source_asset": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8ab.pdf#page=2",
       "verification": "公式PDF照合済み",
       "note": "令和8年度公式カレンダーから登録"
+    },
+    {
+      "municipality": "結城市",
+      "district": "山川・江川地区",
+      "date": "2027-03-05",
+      "type": "有害ごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_5.pdf",
+      "verification": "結城市公式令和8年度カレンダーの黄色表示を照合",
+      "note": "公式カレンダーの有害ごみ収集日。小型充電式電池類も有害ごみの日に収集（令和8年10月開始）。"
     },
     {
       "municipality": "結城市",
@@ -9175,6 +9365,16 @@
     {
       "municipality": "結城市",
       "district": "結城南西地区",
+      "date": "2027-03-11",
+      "type": "有害ごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_4.pdf",
+      "verification": "結城市公式令和8年度カレンダーの黄色表示を照合",
+      "note": "公式カレンダーの有害ごみ収集日。小型充電式電池類も有害ごみの日に収集（令和8年10月開始）。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南西地区",
       "group": "南西①",
       "date": "2027-03-11",
       "type": "もやすしかないごみ",
@@ -9290,6 +9490,16 @@
       "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_2.pdf",
       "verification": "結城市公式令和8年度PDF照合済み",
       "note": "公式PDFの地区別収集曜日（火・金）から登録。年末年始の最終日・開始日を反映。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城南東地区",
+      "date": "2027-03-12",
+      "type": "有害ごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_3.pdf",
+      "verification": "結城市公式令和8年度カレンダーの黄色表示を照合",
+      "note": "公式カレンダーの有害ごみ収集日。小型充電式電池類も有害ごみの日に収集（令和8年10月開始）。"
     },
     {
       "municipality": "結城市",
@@ -9398,6 +9608,16 @@
       "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_5.pdf",
       "verification": "結城市公式令和8年度PDF照合済み",
       "note": "公式PDFの地区別収集曜日（月・木）から登録。年末年始の最終日・開始日を反映。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北東地区",
+      "date": "2027-03-15",
+      "type": "有害ごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_1.pdf",
+      "verification": "結城市公式令和8年度カレンダーの黄色表示を照合",
+      "note": "公式カレンダーの有害ごみ収集日。小型充電式電池類も有害ごみの日に収集（令和8年10月開始）。"
     },
     {
       "municipality": "結城市",
@@ -9875,6 +10095,16 @@
       "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_1.pdf",
       "verification": "結城市公式令和8年度PDF照合済み",
       "note": "公式PDFの地区別収集曜日（月・木）から登録。年末年始の最終日・開始日を反映。"
+    },
+    {
+      "municipality": "結城市",
+      "district": "結城北西地区",
+      "date": "2027-03-18",
+      "type": "有害ごみ",
+      "source_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+      "source_asset": "https://www.city.yuki.lg.jp/data/doc/1770178582_doc_25_2.pdf",
+      "verification": "結城市公式令和8年度カレンダーの黄色表示を照合",
+      "note": "公式カレンダーの有害ごみ収集日。小型充電式電池類も有害ごみの日に収集（令和8年10月開始）。"
     },
     {
       "municipality": "結城市",
