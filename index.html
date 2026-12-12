@@ -85,18 +85,18 @@ function renderResults(){
   const count=importedCollectionEvents.filter(e=>e.municipality===x.name).length;
   const ruleCount=importedCollectionRules.filter(e=>e.municipality===x.name).length;
   const pdfs=(x.official_calendars||[]).map(c=>'<a class="official-pdf" href="'+escapeHtml(c.url)+'" target="_blank" rel="noopener">'+escapeHtml(c.label||c.district+' PDF')+'</a>').join(' ');
-  return '<div class="result"><b>茨城県　'+escapeHtml(x.name)+'</b><small>'+((count||ruleCount)?("日付 "+count+" 件・収集ルール "+ruleCount+" 件"):escapeHtml(x.calendar_status||"公式カレンダー未確認"))+'</small><button class="tab" data-import="'+escapeHtml(x.name)+'">カレンダー表示</button> '+(pdfs?'<div class="official-calendars"><b>令和8年度 公式カレンダー</b><br>'+pdfs+'</div>':'')+'<a href="'+escapeHtml(x.calendar_page||x.official_site)+'" target="_blank" rel="noopener">公式資料ページ</a></div>';
+  const calButtons=x.name==="取手市"?'<button class="tab" data-import="'+escapeHtml(x.name)+'" data-district="A面地区">A面カレンダー</button> <button class="tab" data-import="'+escapeHtml(x.name)+'" data-district="B面地区">B面カレンダー</button>':'<button class="tab" data-import="'+escapeHtml(x.name)+'">カレンダー表示</button>'; return '<div class="result"><b>茨城県　'+escapeHtml(x.name)+'</b><small>'+((count||ruleCount)?("日付 "+count+" 件・収集ルール "+ruleCount+" 件"):escapeHtml(x.calendar_status||"公式カレンダー未確認"))+'</small>'+calButtons+' '+(pdfs?'<div class="official-calendars"><b>令和8年度 公式カレンダー</b><br>'+pdfs+'</div>':'')+'<a href="'+escapeHtml(x.calendar_page||x.official_site)+'" target="_blank" rel="noopener">公式資料ページ</a></div>';
  }).join("");
- $("results").querySelectorAll("[data-import]").forEach(el=>el.onclick=()=>chooseImported(el.dataset.import));
+ $("results").querySelectorAll("[data-import]").forEach(el=>el.onclick=()=>chooseImported(el.dataset.import,el.dataset.district||""));
 }
 $("query").addEventListener("input",renderResults);
 $("pref").addEventListener("change",()=>{if($("pref").value==="茨城県")renderResults();else $("results").innerHTML='<p class="muted">現在、公式資料からの収集日カレンダーに対応しているのは茨城県です。</p>'});
-function chooseImported(municipality){
- const selected=importedCollectionEvents.filter(e=>e.municipality===municipality);
+function chooseImported(municipality,district=""){
+ const selected=importedCollectionEvents.filter(e=>e.municipality===municipality&&(!district||e.district===district));
  const selectedRules=importedCollectionRules.filter(e=>e.municipality===municipality);
- active={pref:"茨城県",city:municipality,courseName:"公式資料抽出データ"};
- events=selected.map(e=>({date:e.date,summary:e.type,description:(e.district&&e.district!=="不明"?"地区："+e.district+" ／ ":"地区未特定 ／ ")+(e.note?e.note+" ／ ":"")+"AI抽出・要確認",source:e.source_page,verification:e.verification}));
- $("selectedArea").textContent="茨城県 / "+municipality+" / "+(selected.length||selectedRules.length?"公式資料から抽出（AI抽出・要確認）":"収集日データ未登録。公式PDFも確認できます。");
+ active={pref:"茨城県",city:municipality,courseName:district||"公式資料抽出データ"};
+ events=selected.map(e=>({date:e.date,summary:e.type,description:(e.district&&e.district!=="不明"?"地区："+e.district+" ／ ":"地区未特定 ／ ")+(e.note?e.note+" ／ ":""),source:e.source_page,verification:e.verification}));
+ $("selectedArea").textContent="茨城県 / "+municipality+(district?" / "+district:"")+" / "+(selected.length||selectedRules.length?"公式資料から登録："+selected.length+"件":"収集日データ未登録。公式PDFも確認できます。");
  $("importedRules").innerHTML=selectedRules.length?selectedRules.map(e=>'<div class="item"><span><b>'+escapeHtml(e.type)+'</b><br>'+escapeHtml(e.rule)+'<small class="muted"><br>'+escapeHtml(e.district||"地区不明")+(e.note?" ／ "+escapeHtml(e.note):"")+'</small><br><a href="'+escapeHtml(e.source_page)+'" target="_blank" rel="noopener">公式出典ページ</a></span><span class="pill">要確認</span></div>').join(""):'<span class="muted">抽出された定期ルールはありません。</span>';
  document.querySelector('[data-tab="calendar"]').click();month=new Date();month.setDate(1);picked=new Date();picked.setHours(0,0,0,0);drawCalendar();
 }
