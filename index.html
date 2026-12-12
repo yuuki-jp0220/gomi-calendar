@@ -88,7 +88,7 @@ async function loadIbarakiMunicipalities(){
  }catch(e){$("loadState").textContent="データ読み込み失敗："+e.message+"（ページを再読み込みしてください）";console.warn("茨城県の自治体一覧を読み込めませんでした",e)}
 }
 function hasCalendarData(municipality,district=""){
- const hasDate=importedCollectionEvents.some(e=>e.municipality===municipality&&(!district||e.district===district)&&/^\\d{4}-\\d{2}-\\d{2}$/.test(e.date||"")&&!!e.type);
+ const hasDate=importedCollectionEvents.some(e=>e.municipality===municipality&&(!district||e.district===district)&&/^\d{4}-\\d{2}-\\d{2}$/.test(e.date||"")&&!!e.type);
  const hasRule=importedCollectionRules.some(e=>e.municipality===municipality&&(!district||!e.district||e.district===district)&&!!e.rule&&!!e.type);
  return hasDate||hasRule;
 }
@@ -101,7 +101,7 @@ function renderResults(){
  }
  $("results").innerHTML=local.map(m=>{
   const x=m.pref==="茨城県"?ibarakiMunicipalities.find(v=>v.name===m.name):null;
-  const count=x?importedCollectionEvents.filter(e=>e.municipality===x.name&&/^\\d{4}-\\d{2}-\\d{2}$/.test(e.date||"")&&!!e.type).length:0;
+  const count=x?importedCollectionEvents.filter(e=>e.municipality===x.name&&/^\d{4}-\\d{2}-\\d{2}$/.test(e.date||"")&&!!e.type).length:0;
   const ruleCount=x?importedCollectionRules.filter(e=>e.municipality===x.name&&!!e.rule&&!!e.type).length:0;
   const hasData=count>0||ruleCount>0;
   const pdfs=x?(x.official_calendars||[]).map(c=>'<a class="official-pdf" href="'+escapeHtml(c.url)+'" target="_blank" rel="noopener">'+escapeHtml(c.label||c.district+' PDF')+'</a>').join(' '):"";
