@@ -77,8 +77,8 @@ const PREFECTURES='北海道 青森県 岩手県 宮城県 秋田県 山形県 �
 function escapeHtml(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 function displayWasteType(s){return String(s??"").replace(/^可燃(?=$|[（(])/,"可燃ゴミ").replace(/^不燃(?=$|[（(])/,"不燃ゴミ")}
 async function loadIbarakiMunicipalities(){
- try{const res=await fetch("./data/ibaraki-municipalities.json?v=20261212-2",{cache:"no-store"});if(!res.ok)throw Error("HTTP "+res.status);const data=await res.json();ibarakiMunicipalities=data.municipalities||[];
-  try{const ir=await fetch("./data/imported-collection-dates.json?v=20261212-2",{cache:"no-store"});if(!ir.ok)throw Error("収集日JSON HTTP "+ir.status);const imported=await ir.json();importedCollectionEvents=imported.events||[];importedCollectionRules=imported.rules||[];}catch(e){console.warn("抽出済み日程を読み込めません",e)}
+ try{const res=await fetch("./data/ibaraki-municipalities.json?v=20261212-3",{cache:"no-store"});if(!res.ok)throw Error("HTTP "+res.status);const data=await res.json();ibarakiMunicipalities=data.municipalities||[];
+  try{const ir=await fetch("./data/imported-collection-dates.json?v=20261212-3",{cache:"no-store"});if(!ir.ok)throw Error("収集日JSON HTTP "+ir.status);const imported=await ir.json();importedCollectionEvents=imported.events||[];importedCollectionRules=imported.rules||[];}catch(e){console.warn("抽出済み日程を読み込めません",e)}
   try{
    const nr=await fetch("./data/national-municipalities.json?v=20261212-1",{cache:"no-store"});
    if(!nr.ok)throw Error("全国市区町村一覧 HTTP "+nr.status);
@@ -125,6 +125,9 @@ function renderResults(){
   if(m.pref==="茨城県"&&m.name==="取手市"){
    const a=hasCalendarData(m.name,"A面地区"),b=hasCalendarData(m.name,"B面地区");
    calButtons=(a?'<button class="tab" data-import="'+escapeHtml(m.name)+'" data-district="A面地区">A面</button>':"")+(b?' <button class="tab" data-import="'+escapeHtml(m.name)+'" data-district="B面地区">B面</button>':"");
+  }else if(m.pref==="茨城県"&&m.name==="結城市"&&x){
+   const groups=(x.official_calendars||[]).filter(c=>!matchedDistrict||c.district===matchedDistrict.district);
+   calButtons=groups.filter(c=>hasCalendarData(m.name,c.district)).map(c=>'<button class="tab" data-import="'+escapeHtml(m.name)+'" data-district="'+escapeHtml(c.district)+'">'+escapeHtml(c.district.replace("地区",""))+'</button>').join(" ");
   }else if(hasData){
    calButtons='<button class="tab" data-import="'+escapeHtml(m.name)+'">カレンダー表示</button>';
   }
