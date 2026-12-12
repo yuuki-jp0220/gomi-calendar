@@ -34,12 +34,12 @@ footer{max-width:980px;margin:0 auto;padding:0 14px 30px;color:var(--muted);font
 <div class="card">
 <h2>お住まいの地域を検索</h2>
 <div class="row"><select id="pref" class="grow"><option value="">すべての都道府県</option></select><input id="query" class="grow" placeholder="市区町村・町名・コース名で検索"></div>
-<p class="muted" id="loadState">都道府県を選ぶか、市区町村名を入力すると、全国データを読み込みます。</p>
+<p class="muted" id="loadState">茨城県を選ぶか、市町村名を入力してください。</p>
 <div id="results" class="results"></div>
 </div>
 <div class="card">
 <h3>データの範囲について</h3>
-<p class="muted">現在公開されているオープンデータを検索できます。全国すべての自治体が収録されているわけではありません。検索結果がない地域は、未対応またはデータ未公開の可能性があります。</p>
+<p class="muted">現在は茨城県内の自治体を対象に、自治体公式ホームページ・公式配布資料を確認しています。</p>
 <div class="notice">収集日程は元データの対象期間内だけ表示します。未発表・不明な期間を曜日から推測して埋めることはしません。実際に出す前に自治体の最新案内も確認してください。</div>
 </div>
 </section>
@@ -50,7 +50,7 @@ footer{max-width:980px;margin:0 auto;padding:0 14px 30px;color:var(--muted);font
 <div class="grid" id="calGrid"></div>
 </div>
 <div class="card"><h3 id="dayTitle">収集予定</h3><div id="dayEvents" class="muted">日付を選ぶと予定が表示されます。</div><h3 style="margin-top:18px">収集曜日・定期ルール</h3><div id="importedRules" class="muted">地域を選択してください。</div><h3 style="margin-top:18px">今後7日間</h3><div id="upcoming" class="muted">地域を選択してください。</div></div>
-<div class="card"><p class="muted">データ提供：<a href="https://github.com/tecolicom/japan-gomi-data" target="_blank" rel="noopener">japan-gomi-data</a>（CC BY 4.0）。自治体公式資料をもとに整理されたデータです。出典・ライセンス・更新状況は提供元で確認できます。</p></div>
+
 </section>
 <section id="manual" class="hidden">
 <div class="card"><h2>手動の予定を追加</h2><p class="muted">全国データにない地域や、家庭独自の予定を登録できます。予定はこのブラウザ内に保存されます。</p>
@@ -60,44 +60,15 @@ footer{max-width:980px;margin:0 auto;padding:0 14px 30px;color:var(--muted);font
 </section>
 </main>
 <footer>
-<p>情報源：各市町村の公式ホームページ・公式配布資料。公式情報を確認できた収集日だけを掲載します。</p>
+<p>情報源：各市町村の公式ホームページ・公式配布資料。公式情報を確認できた収集日だけを掲載します。外部の集約データは使用しません。</p>
 <p>このページは非公式の検索・表示ツールです。収集日・分別方法の最終確認は、お住まいの自治体の公式情報で行ってください。</p>
 </footer>
 <script>
-const INDEX_URL="https://tecolicom.github.io/japan-gomi-data/ics/index.csv";
 const $=id=>document.getElementById(id);
-let records=[],indexLoaded=false,indexPromise=null,ibarakiMunicipalities=[],importedCollectionEvents=[],importedCollectionRules=[],active=null,events=[],month=new Date(),picked=new Date();picked.setHours(0,0,0,0);
+let ibarakiMunicipalities=[],importedCollectionEvents=[],importedCollectionRules=[],active=null,events=[],month=new Date(),picked=new Date();picked.setHours(0,0,0,0);
 let manual=JSON.parse(localStorage.getItem("gomiManualV2")||"[]");
-let resultRows=[],resultOffset=0;
 const jpDays=["日","月","火","水","木","金","土"];
 const PREFECTURES='北海道 青森県 岩手県 宮城県 秋田県 山形県 福島県 茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県 新潟県 富山県 石川県 福井県 山梨県 長野県 岐阜県 静岡県 愛知県 三重県 滋賀県 京都府 大阪府 兵庫県 奈良県 和歌山県 鳥取県 島根県 岡山県 広島県 山口県 徳島県 香川県 愛媛県 高知県 福岡県 佐賀県 長崎県 熊本県 大分県 宮崎県 鹿児島県 沖縄県'.split(' ');
-function csvParse(text){
- const rows=[];let row=[],cell="",quoted=false;
- for(let i=0;i<text.length;i++){const c=text[i],n=text[i+1];
-  if(quoted){if(c==='"'&&n==='"'){cell+='"';i++}else if(c==='"')quoted=false;else cell+=c}
-  else if(c==='"')quoted=true;else if(c===","){row.push(cell);cell=""}else if(c==="\n"){row.push(cell.replace(/\r$/,""));if(row.some(v=>v.trim()))rows.push(row);row=[];cell=""}else cell+=c;
- }
- if(cell.length||row.length){row.push(cell.replace(/\r$/,""));rows.push(row)}
- return rows;
-}
-function normalizeRecord(row,idx){
- const get=(...names)=>{for(const n of names){const i=idx[n];if(i!==undefined)return row[i]||""}return ""};
- return {code:get("団体コード","自治体コード"),pref:get("都道府県"),handle:get("handle"),city:get("自治体名"),course:get("コース"),courseName:get("コース名"),areas:get("対象地区"),ics:get("ICS URL","ICS URL ")}; 
-}
-async function loadIndex(){
- if(indexLoaded)return;
- if(indexPromise)return indexPromise;
- indexPromise=(async()=>{try{
-  const res=await fetch(INDEX_URL,{cache:"force-cache"});if(!res.ok)throw Error("HTTP "+res.status);
-  const text=await res.text(),rows=csvParse(text.replace(/^\uFEFF/,""));if(rows.length<2)throw Error("CSVにデータがありません");
-  const idx={};rows[0].forEach((h,i)=>idx[h.trim()]=i);
-  records=rows.slice(1).map(r=>normalizeRecord(r,idx)).filter(r=>r.city&&r.pref&&r.ics);
-  const prefs=[...new Set([...PREFECTURES,...records.map(r=>r.pref)])].sort((a,b)=>a.localeCompare(b,"ja"));
-  
-  $("loadState").textContent=records.length.toLocaleString()+" 件の収集コースを読み込みました。都道府県・市区町村・町名で検索できます。";
-  indexLoaded=true;renderResults();
- }catch(e){$("loadState").textContent="全国データを読み込めませんでした："+e.message+"。通信環境を確認してください。";$("results").innerHTML='<a href="https://tecolicom.github.io/japan-gomi-data/" target="_blank" rel="noopener">オープンデータ提供元を開く</a>';throw e}finally{indexPromise=null}})();return indexPromise;
-}
 function escapeHtml(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 async function loadIbarakiMunicipalities(){
  try{const res=await fetch("./data/ibaraki-municipalities.json",{cache:"force-cache"});if(!res.ok)throw Error("HTTP "+res.status);const data=await res.json();ibarakiMunicipalities=data.municipalities||[];
@@ -105,59 +76,21 @@ async function loadIbarakiMunicipalities(){
   const pref=$("pref");if(![...pref.options].some(o=>o.value==="茨城県"))pref.add(new Option("茨城県","茨城県"));renderResults();
  }catch(e){console.warn("茨城県の自治体一覧を読み込めませんでした",e)}
 }
-function renderResults(reset=true){
+function renderResults(){
  const q=$("query").value.trim().toLowerCase(),p=$("pref").value;
- if(!p&&!q){$("results").innerHTML="<p class=\"muted\">都道府県を選択するか、市区町村名を入力してください。</p>";return}
- if(reset){resultRows=records.filter(r=>(!p||r.pref===p)&&(!q||[r.city,r.course,r.courseName,r.areas,r.pref].join(" ").toLowerCase().includes(q)));resultOffset=0;$("results").innerHTML="";}
- const local=ibarakiMunicipalities.filter(x=>(p==="茨城県")&&(!q||("茨城県 "+x.name).toLowerCase().includes(q)));
- if(reset&&p==="茨城県"){
-  const localHtml=local.map(x=>{const count=importedCollectionEvents.filter(e=>e.municipality===x.name).length;const ruleCount=importedCollectionRules.filter(e=>e.municipality===x.name).length;const pdfs=(x.official_calendars||[]).map(c=>'<a class="official-pdf" href="'+escapeHtml(c.url)+'" target="_blank" rel="noopener">'+escapeHtml(c.label||c.district+' PDF')+'</a>').join(' ');return '<div class="result"><b>茨城県　'+escapeHtml(x.name)+'</b><small>'+((count||ruleCount)?("日付 "+count+" 件・収集ルール "+ruleCount+" 件（要確認）"):escapeHtml(x.calendar_status||"公式カレンダー未確認"))+'</small>'+'<button class="tab" data-import="'+escapeHtml(x.name)+'">カレンダー表示</button> '+(pdfs?'<div class="official-calendars"><b>令和8年度 公式カレンダー</b><br>'+pdfs+'</div>':'')+'<a href="'+escapeHtml(x.calendar_page||x.official_site)+'" target="_blank" rel="noopener">公式資料ページ</a></div>'}).join("");
-  $("results").insertAdjacentHTML("beforeend",localHtml);
-  $("results").querySelectorAll("[data-import]").forEach(el=>el.onclick=()=>chooseImported(el.dataset.import));
- }
- appendNextResults();
+ if(p!=="茨城県"&&!q){$("results").innerHTML='<p class="muted">現在、公式資料からの収集日カレンダーに対応しているのは茨城県です。</p>';return}
+ const local=ibarakiMunicipalities.filter(x=>(!p||p==="茨城県")&&(!q||("茨城県 "+x.name).toLowerCase().includes(q)));
+ if(!local.length){$("results").innerHTML='<p class="muted">該当する自治体が見つかりません。市町村名で検索してください。</p>';return}
+ $("results").innerHTML=local.map(x=>{
+  const count=importedCollectionEvents.filter(e=>e.municipality===x.name).length;
+  const ruleCount=importedCollectionRules.filter(e=>e.municipality===x.name).length;
+  const pdfs=(x.official_calendars||[]).map(c=>'<a class="official-pdf" href="'+escapeHtml(c.url)+'" target="_blank" rel="noopener">'+escapeHtml(c.label||c.district+' PDF')+'</a>').join(' ');
+  return '<div class="result"><b>茨城県　'+escapeHtml(x.name)+'</b><small>'+((count||ruleCount)?("日付 "+count+" 件・収集ルール "+ruleCount+" 件"):escapeHtml(x.calendar_status||"公式カレンダー未確認"))+'</small><button class="tab" data-import="'+escapeHtml(x.name)+'">カレンダー表示</button> '+(pdfs?'<div class="official-calendars"><b>令和8年度 公式カレンダー</b><br>'+pdfs+'</div>':'')+'<a href="'+escapeHtml(x.calendar_page||x.official_site)+'" target="_blank" rel="noopener">公式資料ページ</a></div>';
+ }).join("");
+ $("results").querySelectorAll("[data-import]").forEach(el=>el.onclick=()=>chooseImported(el.dataset.import));
 }
-function appendNextResults(){
- const batch=resultRows.slice(resultOffset,resultOffset+3);
- if(!batch.length&&resultOffset===0&&!$("results").children.length){$("results").innerHTML='<p class="muted">該当する地域が見つかりません。町名の一部や市区町村名で検索してみてください。</p>';return}
- const html=batch.map(r=>'<button class="result" data-index="'+records.indexOf(r)+'"><b>'+escapeHtml(r.pref+"　"+r.city)+'</b><span>'+escapeHtml(r.courseName||r.course||"収集コース")+'</span><small>'+escapeHtml(r.areas||"対象地区の記載なし")+'</small></button>').join("");
- $("results").insertAdjacentHTML("beforeend",html);
- resultOffset+=batch.length;
- $("results").querySelectorAll("[data-index]").forEach(el=>{if(!el.dataset.bound){el.dataset.bound="1";el.onclick=()=>choose(records[Number(el.dataset.index)])}});
- const old=$("loadMoreResults");if(old)old.remove();
- if(resultOffset<resultRows.length){const btn=document.createElement("button");btn.id="loadMoreResults";btn.className="tab";btn.textContent="さらに3件読み込む（"+resultOffset+"/"+resultRows.length+"件）";btn.onclick=appendNextResults;$("results").appendChild(btn)}
-}
-$("query").addEventListener("input",async()=>{const q=$("query").value.trim();if(q&&!indexLoaded){try{await loadIndex()}catch(e){return}}renderResults()});$("pref").addEventListener("change",async()=>{const p=$("pref").value;if(p==="茨城県"){await loadIbarakiMunicipalities();renderResults();return}if(p&&!indexLoaded){try{await loadIndex()}catch(e){return}}renderResults()});
-function decodeIcs(s){return (s||"").replace(/\\n/gi," ").replace(/\\,/g,",").replace(/\\;/g,";").replace(/\\\\/g,"\\")}
-function parseIcs(text){
- const lines=text.replace(/\r\n/g,"\n").replace(/\r/g,"\n").split("\n"),unfold=[];
- for(const line of lines){if(/^[ \t]/.test(line)&&unfold.length)unfold[unfold.length-1]+=line.slice(1);else unfold.push(line)}
- const out=[];let cur=null;
- for(const line of unfold){
-  if(line==="BEGIN:VEVENT"){cur={};continue}
-  if(line==="END:VEVENT"){if(cur&&cur.date&&cur.summary)out.push(cur);cur=null;continue}
-  if(!cur)continue;
-  const pos=line.indexOf(":");if(pos<0)continue;
-  const key=line.slice(0,pos).split(";")[0].toUpperCase(),val=line.slice(pos+1);
-  if(key==="DTSTART"){const m=val.match(/(\d{4})(\d{2})(\d{2})/);if(m)cur.date=m[1]+"-"+m[2]+"-"+m[3]}
-  if(key==="SUMMARY")cur.summary=decodeIcs(val);
-  if(key==="DESCRIPTION")cur.description=decodeIcs(val);
-  if(key==="URL")cur.url=val;
-  if(key==="STATUS"&&val==="CANCELLED")cur.cancelled=true;
- }
- return out.filter(e=>!e.cancelled).sort((a,b)=>a.date.localeCompare(b.date));
-}
-async function choose(r){
- active=r;events=[];$("selectedArea").textContent=r.pref+" / "+r.city+" / "+(r.courseName||r.course)+" / "+(r.areas||"対象地区の記載なし");
- $("loadState").textContent="収集日程を読み込み中…";
- document.querySelector('[data-tab="calendar"]').click();
- try{
-  let url=r.ics.trim();if(!/^https?:\/\//i.test(url))url="https://tecolicom.github.io/japan-gomi-data/"+url.replace(/^\//,"");
-  const res=await fetch(url,{cache:"force-cache"});if(!res.ok)throw Error("HTTP "+res.status);
-  events=parseIcs(await res.text());$("selectedArea").textContent+="　｜　"+events.length+" 件の日程を取得";
-  month=new Date();month.setDate(1);picked=new Date();picked.setHours(0,0,0,0);drawCalendar();
- }catch(e){$("selectedArea").textContent+="　｜　読み込み失敗："+e.message;$("dayEvents").textContent="このコースのカレンダーを読み込めませんでした。提供元の一覧から確認してください。";$("upcoming").textContent="";drawCalendar()}
-}
+$("query").addEventListener("input",renderResults);
+$("pref").addEventListener("change",()=>{if($("pref").value==="茨城県")renderResults();else $("results").innerHTML='<p class="muted">現在、公式資料からの収集日カレンダーに対応しているのは茨城県です。</p>'});
 function chooseImported(municipality){
  const selected=importedCollectionEvents.filter(e=>e.municipality===municipality);
  const selectedRules=importedCollectionRules.filter(e=>e.municipality===municipality);
@@ -196,6 +129,6 @@ function renderManual(){$("manualList").innerHTML=manual.length?manual.slice().s
 $("addManual").onclick=()=>{const date=$("manualDate").value,name=$("manualName").value.trim();if(!date||!name){alert("日付と予定名を入力してください");return}manual.push({date,name,memo:$("manualMemo").value.trim()});$("manualName").value="";$("manualMemo").value="";saveManual()};
 $("exportManual").onclick=()=>{const a=document.createElement("a"),u=URL.createObjectURL(new Blob([JSON.stringify(manual,null,2)],{type:"application/json"}));a.href=u;a.download="gomi-manual.json";a.click();URL.revokeObjectURL(u)};
 $("importManual").onchange=async e=>{try{const x=JSON.parse(await e.target.files[0].text());if(!Array.isArray(x)||x.some(v=>!v.date||!v.name))throw Error();manual=x;saveManual()}catch{alert("ファイルを読み込めませんでした")}};
-PREFECTURES.forEach(p=>$("pref").add(new Option(p,p)));renderManual();drawCalendar();$("loadState").textContent="都道府県を選ぶか、市区町村名を入力すると、全国データを読み込みます。";loadIbarakiMunicipalities();
+PREFECTURES.forEach(p=>$("pref").add(new Option(p,p)));renderManual();drawCalendar();$("loadState").textContent="茨城県を選ぶか、市町村名を入力してください。";loadIbarakiMunicipalities();
 </script>
 </body></html>
