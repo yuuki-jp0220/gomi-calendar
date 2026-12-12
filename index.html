@@ -71,10 +71,10 @@ const jpDays=["日","月","火","水","木","金","土"];
 const PREFECTURES='北海道 青森県 岩手県 宮城県 秋田県 山形県 福島県 茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県 新潟県 富山県 石川県 福井県 山梨県 長野県 岐阜県 静岡県 愛知県 三重県 滋賀県 京都府 大阪府 兵庫県 奈良県 和歌山県 鳥取県 島根県 岡山県 広島県 山口県 徳島県 香川県 愛媛県 高知県 福岡県 佐賀県 長崎県 熊本県 大分県 宮崎県 鹿児島県 沖縄県'.split(' ');
 function escapeHtml(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 async function loadIbarakiMunicipalities(){
- try{const res=await fetch("./data/ibaraki-municipalities.json",{cache:"force-cache"});if(!res.ok)throw Error("HTTP "+res.status);const data=await res.json();ibarakiMunicipalities=data.municipalities||[];
-  try{const ir=await fetch("./data/imported-collection-dates.json",{cache:"force-cache"});if(ir.ok){const imported=await ir.json();importedCollectionEvents=imported.events||[];importedCollectionRules=imported.rules||[]}}catch(e){console.warn("抽出済み日程を読み込めません",e)}
-  const pref=$("pref");if(![...pref.options].some(o=>o.value==="茨城県"))pref.add(new Option("茨城県","茨城県"));renderResults();
- }catch(e){console.warn("茨城県の自治体一覧を読み込めませんでした",e)}
+ try{const res=await fetch("./data/ibaraki-municipalities.json?v=20261212-2",{cache:"no-store"});if(!res.ok)throw Error("HTTP "+res.status);const data=await res.json();ibarakiMunicipalities=data.municipalities||[];
+  try{const ir=await fetch("./data/imported-collection-dates.json?v=20261212-2",{cache:"no-store"});if(!ir.ok)throw Error("収集日JSON HTTP "+ir.status);const imported=await ir.json();importedCollectionEvents=imported.events||[];importedCollectionRules=imported.rules||[];}catch(e){console.warn("抽出済み日程を読み込めません",e)}
+  const pref=$("pref");if(![...pref.options].some(o=>o.value==="茨城県"))pref.add(new Option("茨城県","茨城県"));renderResults();$("loadState").textContent="公式データ読み込み完了：取手市の収集日 "+importedCollectionEvents.length+" 件";
+ }catch(e){$("loadState").textContent="データ読み込み失敗："+e.message+"（ページを再読み込みしてください）";console.warn("茨城県の自治体一覧を読み込めませんでした",e)}
 }
 function renderResults(){
  const q=$("query").value.trim().toLowerCase(),p=$("pref").value;
