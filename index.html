@@ -44,7 +44,8 @@ footer{max-width:980px;margin:0 auto;padding:0 14px 30px;color:var(--muted);font
 </div>
 </section>
 <section id="calendar" class="hidden">
-<div class="row" style="justify-content:flex-end;margin:0 0 -6px"><button id="loadFavorites" class="small-action" type="button">★ お気に入りを読み込む</button></div>
+<div class="row" style="justify-content:flex-end;margin:0 0 -6px"><button id="loadFavorites" class="small-action" type="button">★ お気に入り</button></div>
+<div id="favoritesPanel" class="card hidden"><h3>お気に入りの地域</h3><div id="calendarFavorites" class="results"></div></div>
 <div class="card">
 <div class="row" style="justify-content:space-between"><button id="prev">‹ 前月</button><b id="month"></b><button id="next">翌月 ›</button></div>
 <p id="selectedArea" class="muted">先に「地域を探す」から自治体・地区を選択してください。</p>
@@ -133,7 +134,18 @@ function renderResults(){
 }
 $("query").addEventListener("input",()=>{showFavoritesOnly=false;renderResults()});
 $("pref").addEventListener("change",()=>{showFavoritesOnly=false;renderResults()});
-$("loadFavorites").onclick=()=>{showFavoritesOnly=true;$("pref").value="";$("query").value="";$("loadState").textContent="お気に入りに登録した地域を表示しています。";renderResults();document.querySelector('[data-tab="search"]').click()};
+$("loadFavorites").onclick=()=>{
+ const panel=$("favoritesPanel");
+ panel.classList.toggle("hidden");
+ const list=$("calendarFavorites");
+ if(!favorites.length){list.innerHTML='<p class="muted">お気に入りはまだありません。地域を探す画面で☆を押して登録してください。</p>';return;}
+ list.innerHTML=favorites.map(f=>'<button class="result" type="button" data-fav-calendar-pref="'+escapeHtml(f.pref)+'" data-fav-calendar-name="'+escapeHtml(f.name)+'"><b>'+escapeHtml(f.pref)+'　'+escapeHtml(f.name)+'</b><small>この地域のカレンダーを表示</small></button>').join("");
+ list.querySelectorAll("[data-fav-calendar-name]").forEach(el=>el.onclick=()=>{
+  const name=el.dataset.favCalendarName;
+  chooseImported(name);
+  panel.classList.add("hidden");
+ });
+};
 function chooseImported(municipality,district=""){
  const selected=importedCollectionEvents.filter(e=>e.municipality===municipality&&(!district||e.district===district));
  const selectedRules=importedCollectionRules.filter(e=>e.municipality===municipality);
