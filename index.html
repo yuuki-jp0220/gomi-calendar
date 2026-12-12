@@ -109,7 +109,7 @@ function renderResults(){
  const q=$("query").value.trim().toLocaleLowerCase("ja"),p=$("pref").value;
  if(!p&&!q&&!showFavoritesOnly){$("results").innerHTML="";$("loadState").textContent="市町村名を入力するか、お気に入りを読み込んでください。";return;}
  $("loadState").textContent="";
- const local=showFavoritesOnly?favorites.map(f=>nationalMunicipalities.find(x=>x.pref===f.pref&&x.name===f.name)).filter(Boolean):nationalMunicipalities.filter(x=>(!p||x.pref===p)&&(!q||(x.pref+" "+x.name+" "+(x.kana||"")).toLocaleLowerCase("ja").includes(q)));
+ const local=showFavoritesOnly?favorites.map(f=>nationalMunicipalities.find(x=>x.pref===f.pref&&x.name===f.name)).filter(Boolean):nationalMunicipalities.filter(x=>{if(p&&x.pref!==p)return false;if(!q)return true;const base=(x.pref+" "+x.name+" "+(x.kana||"")).toLocaleLowerCase("ja");if(base.includes(q))return true;if(x.pref==="茨城県"&&x.name==="結城市"){const y=ibarakiMunicipalities.find(v=>v.name==="結城市");return (y?.district_areas||[]).some(g=>g.district.toLocaleLowerCase("ja").includes(q)||g.towns.some(t=>t.toLocaleLowerCase("ja").includes(q)));}return false;});
  if(!local.length){
   $("results").innerHTML='<p class="muted">'+(showFavoritesOnly?'お気に入りはまだありません。地域カードの☆を押して登録してください。':(nationalMunicipalities.length?'該当する市区町村が見つかりません。':'市区町村一覧を読み込めませんでした。'))+'</p>';
   return;
@@ -119,7 +119,8 @@ function renderResults(){
   const count=x?importedCollectionEvents.filter(e=>e.municipality===x.name&&/^\d{4}-\d{2}-\d{2}$/.test(e.date||"")&&!!e.type).length:0;
   const ruleCount=x?importedCollectionRules.filter(e=>e.municipality===x.name&&!!e.rule&&!!e.type).length:0;
   const hasData=count>0||ruleCount>0;
-  const pdfs=x?(x.official_calendars||[]).map(c=>'<a class="official-pdf" href="'+escapeHtml(c.url)+'" target="_blank" rel="noopener">'+escapeHtml(c.label||c.district+' PDF')+'</a>').join(' '):"";
+  const matchedDistrict=x&&q&&x.district_areas?(x.district_areas.find(g=>g.district.toLocaleLowerCase("ja").includes(q)||g.towns.some(t=>t.toLocaleLowerCase("ja").includes(q)))||null):null;
+  const pdfs=x?(x.official_calendars||[]).filter(c=>!matchedDistrict||c.district===matchedDistrict.district).map(c=>'<a class="official-pdf" href="'+escapeHtml(c.url)+'" target="_blank" rel="noopener">'+escapeHtml(c.label||c.district+' PDF')+'</a>').join(' '):"";
   let calButtons="";
   if(m.pref==="茨城県"&&m.name==="取手市"){
    const a=hasCalendarData(m.name,"A面地区"),b=hasCalendarData(m.name,"B面地区");
@@ -127,7 +128,7 @@ function renderResults(){
   }else if(hasData){
    calButtons='<button class="tab" data-import="'+escapeHtml(m.name)+'">カレンダー表示</button>';
   }
-  const status=hasData?("日付 "+count+" 件・収集ルール "+ruleCount+" 件"):(x?escapeHtml(x.calendar_status||"収集日データ未登録"):"収集日データ未登録");
+  const status=matchedDistrict?("該当地区："+escapeHtml(matchedDistrict.district)+" ／ 公式PDFを表示できます"):hasData?("日付 "+count+" 件・収集ルール "+ruleCount+" 件"):(x?escapeHtml(x.calendar_status||"収集日データ未登録"):"収集日データ未登録");
   const officialLink=x?(x.calendar_page||x.official_site):m.official_site;
   return '<div class="result"><div class="result-head"><b>'+escapeHtml(m.pref)+'　'+escapeHtml(m.name)+'</b><button class="fav-star" type="button" aria-label="お気に入り" data-fav-pref="'+escapeHtml(m.pref)+'" data-fav-name="'+escapeHtml(m.name)+'">'+(isFavorite(m.pref,m.name)?'★':'☆')+'</button></div><small>'+status+'</small>'+(calButtons?'<div style="margin-top:8px">'+calButtons+'</div>':"")+(pdfs?'<div class="official-calendars"><b>令和8年度 公式カレンダー</b><br>'+pdfs+'</div>':"")+(officialLink?'<a href="'+escapeHtml(officialLink)+'" target="_blank" rel="noopener">'+(x&&x.calendar_page?"公式ごみ案内":"自治体公式サイト")+"</a>":"")+'</div>';
  }).join("");
