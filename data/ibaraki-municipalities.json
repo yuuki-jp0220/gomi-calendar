@@ -146,7 +146,7 @@
     {
       "name": "結城市",
       "official_site": "https://www.city.yuki.lg.jp/",
-      "calendar_status": "令和8年度公式カレンダー地区別6種類対応（町名検索・PDF選択可／日付データ登録作業中）",
+      "calendar_status": "令和8年度公式PDF6地区対応／2026-12-16〜2027-03-31のプラ資源・もやせないごみ日を登録（もやすしかないごみ等は未登録）",
       "calendar_source": null,
       "calendar_page": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
       "verified_on": "2026-12-12",
@@ -353,7 +353,7 @@
           ]
         }
       ],
-      "note": "結城市公式ページの町名一覧と令和8年度公式地区別PDF6種類を登録。町名検索で該当地区を探せるようにする。PDF掲載の日付をアプリ内カレンダーに登録する作業は未完了。"
+      "note": "公式PDF6種類の全地区共通日程欄から、プラ資源（水曜）と、もやせないごみ（第1・3水曜）の2026-12-16〜2027-03-31分を登録。もやすしかないごみ・地区別資源物日程は未登録。"
     },
     {
       "name": "龍ケ崎市",
