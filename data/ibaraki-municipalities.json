@@ -48,8 +48,10 @@
     {
       "name": "結城市",
       "official_site": "https://www.city.yuki.lg.jp/",
-      "calendar_status": "未確認",
-      "calendar_source": null
+      "calendar_status": "公式収集曜日案内確認（地区別）",
+      "calendar_source": null,
+      "calendar_page": "https://www.city.yuki.lg.jp/faq.php?c=8&code=42&lc=0&mode=detail",
+      "verified_on": "2026-12-12"
     },
     {
       "name": "龍ケ崎市",
@@ -62,14 +64,18 @@
     {
       "name": "下妻市",
       "official_site": "https://www.city.shimotsuma.lg.jp/",
-      "calendar_status": "未確認",
-      "calendar_source": null
+      "calendar_status": "令和8年度公式ごみ収集カレンダー確認（8地区）",
+      "calendar_source": null,
+      "calendar_page": "https://www.city.shimotsuma.lg.jp/kurashi-tetsuzuki/gomi-recycle/trashpickup/page000710.html",
+      "verified_on": "2026-12-12"
     },
     {
       "name": "常総市",
       "official_site": "https://www.city.joso.lg.jp/",
-      "calendar_status": "未確認",
-      "calendar_source": null
+      "calendar_status": "令和8年度公式カレンダー確認（地区別）",
+      "calendar_source": null,
+      "calendar_page": "https://www.city.joso.lg.jp/kurashi_gyousei/kurashi/gomi_kankyou/recycle/homegomi/gomidashihyo.html",
+      "verified_on": "2026-12-12"
     },
     {
       "name": "常陸太田市",
