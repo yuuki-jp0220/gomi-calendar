@@ -34,7 +34,7 @@ footer{max-width:980px;margin:0 auto;padding:0 14px 30px;color:var(--muted);font
 <div class="card">
 <h2>お住まいの地域を検索</h2>
 <div class="row"><select id="pref" class="grow"><option value="">すべての都道府県</option></select><input id="query" class="grow" placeholder="市区町村・町名・コース名で検索"></div>
-<p class="muted" id="loadState">茨城県を選ぶか、市町村名を入力してください。</p>
+<p class="muted" id="loadState">自治体名を入力して検索できます。</p>
 <div id="results" class="results"></div>
 </div>
 <div class="card">
@@ -129,6 +129,6 @@ function renderManual(){$("manualList").innerHTML=manual.length?manual.slice().s
 $("addManual").onclick=()=>{const date=$("manualDate").value,name=$("manualName").value.trim();if(!date||!name){alert("日付と予定名を入力してください");return}manual.push({date,name,memo:$("manualMemo").value.trim()});$("manualName").value="";$("manualMemo").value="";saveManual()};
 $("exportManual").onclick=()=>{const a=document.createElement("a"),u=URL.createObjectURL(new Blob([JSON.stringify(manual,null,2)],{type:"application/json"}));a.href=u;a.download="gomi-manual.json";a.click();URL.revokeObjectURL(u)};
 $("importManual").onchange=async e=>{try{const x=JSON.parse(await e.target.files[0].text());if(!Array.isArray(x)||x.some(v=>!v.date||!v.name))throw Error();manual=x;saveManual()}catch{alert("ファイルを読み込めませんでした")}};
-PREFECTURES.forEach(p=>$("pref").add(new Option(p,p)));renderManual();drawCalendar();$("loadState").textContent="茨城県を選ぶか、市町村名を入力してください。";loadIbarakiMunicipalities();
+PREFECTURES.forEach(p=>$("pref").add(new Option(p,p)));$("pref").value="茨城県";renderManual();drawCalendar();$("loadState").textContent="";loadIbarakiMunicipalities();
 </script>
 </body></html>
