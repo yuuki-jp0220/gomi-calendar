@@ -73,7 +73,7 @@ function escapeHtml(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;",
 async function loadIbarakiMunicipalities(){
  try{const res=await fetch("./data/ibaraki-municipalities.json?v=20261212-2",{cache:"no-store"});if(!res.ok)throw Error("HTTP "+res.status);const data=await res.json();ibarakiMunicipalities=data.municipalities||[];
   try{const ir=await fetch("./data/imported-collection-dates.json?v=20261212-2",{cache:"no-store"});if(!ir.ok)throw Error("収集日JSON HTTP "+ir.status);const imported=await ir.json();importedCollectionEvents=imported.events||[];importedCollectionRules=imported.rules||[];}catch(e){console.warn("抽出済み日程を読み込めません",e)}
-  const pref=$("pref");if(![...pref.options].some(o=>o.value==="茨城県"))pref.add(new Option("茨城県","茨城県"));renderResults();$("loadState").textContent="公式データ読み込み完了：取手市の収集日 "+importedCollectionEvents.length+" 件";
+  const pref=$("pref");if(![...pref.options].some(o=>o.value==="茨城県"))pref.add(new Option("茨城県","茨城県"));renderResults();$("loadState").textContent="市町村名を入力してください。";
  }catch(e){$("loadState").textContent="データ読み込み失敗："+e.message+"（ページを再読み込みしてください）";console.warn("茨城県の自治体一覧を読み込めませんでした",e)}
 }
 function renderResults(){
