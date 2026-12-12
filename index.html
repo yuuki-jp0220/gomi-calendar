@@ -17,7 +17,7 @@ h2{font-size:19px;margin:0 0 12px}h3{font-size:16px;margin:4px 0 10px}
 input,select{font:inherit;border:1px solid #cbd9d3;border-radius:10px;padding:11px;background:white;color:var(--ink);max-width:100%;min-width:0}
 input:focus,select:focus{outline:2px solid #86bbaa;border-color:var(--green)}
 .row{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.grow{flex:1;min-width:190px}.muted{font-size:13px;color:var(--muted);line-height:1.6}
-.hidden{display:none!important}.results{display:grid;gap:8px;margin-top:12px}.result{border:1px solid var(--line);border-radius:12px;padding:12px;text-align:left;background:#fff;color:var(--ink);width:100%}.result-head{display:flex;align-items:center;justify-content:space-between;gap:8px}.result b{display:block;color:var(--green)}.fav-star{flex:0 0 auto;background:transparent;color:#b18a28;border:1px solid var(--line);border-radius:9px;padding:4px 8px;font-size:20px;line-height:1.2}.fav-area{margin-top:14px;padding:11px;background:#f7faf8;border:1px solid var(--line);border-radius:11px}.fav-chip{background:#fff;color:var(--green);border:1px solid var(--line);padding:7px 10px;border-radius:9px;font-size:13px}.result small{display:block;color:var(--muted);margin-top:4px}
+.hidden{display:none!important}.results{display:grid;gap:8px;margin-top:12px}.result{border:1px solid var(--line);border-radius:12px;padding:12px;text-align:left;background:#fff;color:var(--ink);width:100%}.result-head{display:flex;align-items:center;justify-content:space-between;gap:8px}.result b{display:block;color:var(--green)}.fav-star{flex:0 0 auto;background:transparent;color:#b18a28;border:1px solid var(--line);border-radius:9px;padding:4px 8px;font-size:20px;line-height:1.2}.fav-area{margin-top:14px;padding:11px;background:#f7faf8;border:1px solid var(--line);border-radius:11px}.fav-chip{background:#fff;color:var(--green);border:1px solid var(--line);padding:7px 10px;border-radius:9px;font-size:13px}.small-action{padding:6px 9px;font-size:12px;border-radius:8px}.result small{display:block;color:var(--muted);margin-top:4px}
 .pill{display:inline-block;border-radius:30px;padding:3px 9px;background:var(--soft);color:var(--green);font-size:12px}
 .grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}.weekday{text-align:center;color:var(--muted);font-size:12px;padding:6px 0}.day{min-height:78px;border:1px solid var(--line);border-radius:9px;padding:5px;background:#fbfdfc;font-size:12px;overflow:hidden}.day.out{opacity:.4}.day.today{outline:2px solid var(--green)}.day .num{font-weight:700}.event{display:block;background:#e3f2ec;color:#155d4c;border-radius:5px;padding:3px;margin-top:4px;overflow-wrap:anywhere;font-size:13px;line-height:1.35;font-weight:600}
 .item{padding:10px 0;border-bottom:1px solid var(--line);display:flex;gap:8px;justify-content:space-between;align-items:center}.item:last-child{border:0}
@@ -34,7 +34,6 @@ footer{max-width:980px;margin:0 auto;padding:0 14px 30px;color:var(--muted);font
 <div class="card">
 <h2>お住まいの地域を検索</h2>
 <div class="row"><select id="pref" class="grow"><option value="">すべての都道府県</option></select><input id="query" class="grow" placeholder="市区町村・町名・コース名で検索"></div>
-<div class="row" style="margin-top:12px"><button id="loadFavorites" type="button">★ お気に入りを読み込む</button></div>
 <p class="muted" id="loadState">市町村名を入力してください。</p>
 <div id="results" class="results"></div>
 </div>
@@ -46,6 +45,7 @@ footer{max-width:980px;margin:0 auto;padding:0 14px 30px;color:var(--muted);font
 </section>
 <section id="calendar" class="hidden">
 <div class="card">
+<div class="row" style="justify-content:flex-end"><button id="loadFavorites" class="small-action" type="button">★ お気に入りを読み込む</button></div>
 <div class="row" style="justify-content:space-between"><button id="prev">‹ 前月</button><b id="month"></b><button id="next">翌月 ›</button></div>
 <p id="selectedArea" class="muted">先に「地域を探す」から自治体・地区を選択してください。</p>
 <div class="grid" id="calGrid"></div>
@@ -133,7 +133,7 @@ function renderResults(){
 }
 $("query").addEventListener("input",()=>{showFavoritesOnly=false;renderResults()});
 $("pref").addEventListener("change",()=>{showFavoritesOnly=false;renderResults()});
-$("loadFavorites").onclick=()=>{showFavoritesOnly=true;$("pref").value="";$("query").value="";$("loadState").textContent="お気に入りに登録した地域を表示しています。";renderResults()};
+$("loadFavorites").onclick=()=>{showFavoritesOnly=true;$("pref").value="";$("query").value="";$("loadState").textContent="お気に入りに登録した地域を表示しています。";renderResults();document.querySelector('[data-tab="search"]').click()};
 function chooseImported(municipality,district=""){
  const selected=importedCollectionEvents.filter(e=>e.municipality===municipality&&(!district||e.district===district));
  const selectedRules=importedCollectionRules.filter(e=>e.municipality===municipality);
