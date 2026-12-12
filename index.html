@@ -129,6 +129,6 @@ function renderManual(){$("manualList").innerHTML=manual.length?manual.slice().s
 $("addManual").onclick=()=>{const date=$("manualDate").value,name=$("manualName").value.trim();if(!date||!name){alert("日付と予定名を入力してください");return}manual.push({date,name,memo:$("manualMemo").value.trim()});$("manualName").value="";$("manualMemo").value="";saveManual()};
 $("exportManual").onclick=()=>{const a=document.createElement("a"),u=URL.createObjectURL(new Blob([JSON.stringify(manual,null,2)],{type:"application/json"}));a.href=u;a.download="gomi-manual.json";a.click();URL.revokeObjectURL(u)};
 $("importManual").onchange=async e=>{try{const x=JSON.parse(await e.target.files[0].text());if(!Array.isArray(x)||x.some(v=>!v.date||!v.name))throw Error();manual=x;saveManual()}catch{alert("ファイルを読み込めませんでした")}};
-PREFECTURES.forEach(p=>$("pref").add(new Option(p,p)));$("pref").value="茨城県";renderManual();drawCalendar();$("loadState").textContent="";loadIbarakiMunicipalities();
+PREFECTURES.forEach(p=>$("pref").add(new Option(p,p)));$("pref").value="";renderManual();drawCalendar();$("loadState").textContent="";loadIbarakiMunicipalities();
 </script>
 </body></html>
