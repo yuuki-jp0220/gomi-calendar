@@ -126,8 +126,8 @@ function renderResults(){
    const a=hasCalendarData(m.name,"A面地区"),b=hasCalendarData(m.name,"B面地区");
    calButtons=(a?'<button class="tab" data-import="'+escapeHtml(m.name)+'" data-district="A面地区">A面</button>':"")+(b?' <button class="tab" data-import="'+escapeHtml(m.name)+'" data-district="B面地区">B面</button>':"");
   }else if(m.pref==="茨城県"&&m.name==="結城市"&&x){
-   const groups=(x.official_calendars||[]).filter(c=>!matchedDistrict||c.district===matchedDistrict.district);
-   calButtons=groups.filter(c=>hasCalendarData(m.name,c.district)).map(c=>'<button class="tab" data-import="'+escapeHtml(m.name)+'" data-district="'+escapeHtml(c.district)+'">'+escapeHtml(c.district.replace("地区",""))+'</button>').join(" ");
+   const groupList=(x.collection_groups||[]).filter(g=>(!matchedDistrict||g.district===matchedDistrict.district)&&(!q||g.towns.some(t=>t.toLocaleLowerCase("ja").includes(q))||g.name.toLocaleLowerCase("ja").includes(q)));
+   calButtons=groupList.map(g=>'<button class="tab" data-import="'+escapeHtml(m.name)+'" data-district="'+escapeHtml(g.name)+'">'+escapeHtml(g.name)+'</button>').join(" ");
   }else if(hasData){
    calButtons='<button class="tab" data-import="'+escapeHtml(m.name)+'">カレンダー表示</button>';
   }
@@ -164,7 +164,9 @@ $("loadFavorites").onclick=()=>{
  });
 };
 function chooseImported(municipality,district=""){
- const selected=importedCollectionEvents.filter(e=>e.municipality===municipality&&(!district||e.district===district));
+ const cityData=municipality==="結城市"?ibarakiMunicipalities.find(x=>x.name===municipality):null;
+ const groupDef=cityData?.collection_groups?.find(g=>g.name===district);
+ const selected=importedCollectionEvents.filter(e=>e.municipality===municipality&&(!district||e.district===district||(groupDef&&e.district===groupDef.district&&(!e.group||e.group===district))));
  const selectedRules=importedCollectionRules.filter(e=>e.municipality===municipality);
  active={pref:"茨城県",city:municipality,courseName:district||"公式資料抽出データ"};
  events=selected.map(e=>({date:e.date,summary:e.type,description:(e.district&&e.district!=="不明"?"地区："+e.district+" ／ ":"地区未特定 ／ ")+(e.note?e.note+" ／ ":""),source:e.source_page,verification:e.verification}));
