@@ -126,7 +126,7 @@ function renderResults(){
    const a=hasCalendarData(m.name,"A面地区"),b=hasCalendarData(m.name,"B面地区");
    calButtons=(a?'<button class="tab" data-import="'+escapeHtml(m.name)+'" data-district="A面地区">A面</button>':"")+(b?' <button class="tab" data-import="'+escapeHtml(m.name)+'" data-district="B面地区">B面</button>':"");
   }else if(m.pref==="茨城県"&&m.name==="結城市"&&x){
-   const groupList=(x.collection_groups||[]).filter(g=>(!matchedDistrict||g.district===matchedDistrict.district)&&(!q||g.towns.some(t=>t.toLocaleLowerCase("ja").includes(q))||g.name.toLocaleLowerCase("ja").includes(q)));
+   const groupList=(x.collection_groups||[]).filter(g=>(!matchedDistrict||g.district===matchedDistrict.district)&&(!q||!!matchedDistrict||"結城市".includes(q)||g.towns.some(t=>t.toLocaleLowerCase("ja").includes(q))||g.name.toLocaleLowerCase("ja").includes(q)));
    calButtons=groupList.map(g=>'<button class="tab" data-import="'+escapeHtml(m.name)+'" data-district="'+escapeHtml(g.name)+'">'+escapeHtml(g.name)+'</button>').join(" ");
   }else if(hasData){
    calButtons='<button class="tab" data-import="'+escapeHtml(m.name)+'">カレンダー表示</button>';
