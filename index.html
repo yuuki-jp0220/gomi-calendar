@@ -76,16 +76,32 @@ async function loadIbarakiMunicipalities(){
   const pref=$("pref");if(![...pref.options].some(o=>o.value==="茨城県"))pref.add(new Option("茨城県","茨城県"));renderResults();$("loadState").textContent="市町村名を入力してください。";
  }catch(e){$("loadState").textContent="データ読み込み失敗："+e.message+"（ページを再読み込みしてください）";console.warn("茨城県の自治体一覧を読み込めませんでした",e)}
 }
+function hasCalendarData(municipality,district=""){
+ const hasDate=importedCollectionEvents.some(e=>e.municipality===municipality&&(!district||e.district===district)&&/^\\d{4}-\\d{2}-\\d{2}$/.test(e.date||"")&&!!e.type);
+ const hasRule=importedCollectionRules.some(e=>e.municipality===municipality&&(!district||!e.district||e.district===district)&&!!e.rule&&!!e.type);
+ return hasDate||hasRule;
+}
 function renderResults(){
  const q=$("query").value.trim().toLowerCase(),p=$("pref").value;
- if(p!=="茨城県"){$("results").innerHTML='<p class="muted">都道府県を選択してください。</p>';return}
- const local=ibarakiMunicipalities.filter(x=>(!p||p==="茨城県")&&(!q||("茨城県 "+x.name).toLowerCase().includes(q)));
+ // 初期状態・「すべての都道府県」では自治体一覧を一切表示しない
+ if(!p){$("results").innerHTML="";return}
+ // 現在データを登録しているのは茨城県のみ
+ if(p!=="茨城県"){$("results").innerHTML='<p class="muted">この都道府県の収集日データは準備中です。</p>';return}
+ const local=ibarakiMunicipalities.filter(x=>(!q||("茨城県 "+x.name).toLowerCase().includes(q)));
  if(!local.length){$("results").innerHTML='<p class="muted">該当する自治体が見つかりません。市町村名で検索してください。</p>';return}
  $("results").innerHTML=local.map(x=>{
-  const count=importedCollectionEvents.filter(e=>e.municipality===x.name).length;
-  const ruleCount=importedCollectionRules.filter(e=>e.municipality===x.name).length;
+  const count=importedCollectionEvents.filter(e=>e.municipality===x.name&&/^\\d{4}-\\d{2}-\\d{2}$/.test(e.date||"")&&!!e.type).length;
+  const ruleCount=importedCollectionRules.filter(e=>e.municipality===x.name&&!!e.rule&&!!e.type).length;
+  const hasData=count>0||ruleCount>0;
   const pdfs=(x.official_calendars||[]).map(c=>'<a class="official-pdf" href="'+escapeHtml(c.url)+'" target="_blank" rel="noopener">'+escapeHtml(c.label||c.district+' PDF')+'</a>').join(' ');
-  const calButtons=x.name==="取手市"?'<button class="tab" data-import="'+escapeHtml(x.name)+'" data-district="A面地区">A面</button> <button class="tab" data-import="'+escapeHtml(x.name)+'" data-district="B面地区">B面</button>':(count||ruleCount)?'<button class="tab" data-import="'+escapeHtml(x.name)+'">カレンダー表示</button>':''; return '<div class="result"><b>茨城県　'+escapeHtml(x.name)+'</b><small>'+((count||ruleCount)?("日付 "+count+" 件・収集ルール "+ruleCount+" 件"):escapeHtml(x.calendar_status||"公式カレンダー未確認"))+'</small>'+calButtons+' '+(pdfs?'<div class="official-calendars"><b>令和8年度 公式カレンダー</b><br>'+pdfs+'</div>':'')+'<a href="'+escapeHtml(x.calendar_page||x.official_site)+'" target="_blank" rel="noopener">公式資料ページ</a></div>';
+  let calButtons="";
+  if(x.name==="取手市"){
+   const a=hasCalendarData(x.name,"A面地区"),b=hasCalendarData(x.name,"B面地区");
+   calButtons=(a?'<button class="tab" data-import="'+escapeHtml(x.name)+'" data-district="A面地区">A面</button>':"")+(b?' <button class="tab" data-import="'+escapeHtml(x.name)+'" data-district="B面地区">B面</button>':"");
+  }else if(hasData){
+   calButtons='<button class="tab" data-import="'+escapeHtml(x.name)+'">カレンダー表示</button>';
+  }
+  return '<div class="result"><b>茨城県　'+escapeHtml(x.name)+'</b><small>'+(hasData?("日付 "+count+" 件・収集ルール "+ruleCount+" 件"):escapeHtml(x.calendar_status||"公式カレンダー未確認"))+'</small>'+(calButtons?'<div style="margin-top:8px">'+calButtons+'</div>':"")+(pdfs?'<div class="official-calendars"><b>令和8年度 公式カレンダー</b><br>'+pdfs+'</div>':'')+'<a href="'+escapeHtml(x.calendar_page||x.official_site||"#")+'" target="_blank" rel="noopener">公式資料ページ</a></div>';
  }).join("");
  $("results").querySelectorAll("[data-import]").forEach(el=>el.onclick=()=>chooseImported(el.dataset.import,el.dataset.district||""));
 }
