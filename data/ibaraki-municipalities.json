@@ -8,10 +8,108 @@
     {
       "name": "水戸市",
       "official_site": "https://www.city.mito.lg.jp/",
-      "calendar_status": "公式カレンダー掲載確認",
+      "calendar_status": "令和8年度公式カレンダー18種類確認（日付データ未登録・町名対応表あり）",
       "calendar_source": null,
       "calendar_page": "https://www.city.mito.lg.jp/site/gomi/120306.html",
-      "verified_on": "2026-11-20"
+      "verified_on": "2026-12-12",
+      "official_calendars": [
+        {
+          "district": "町名別対応表",
+          "label": "町名別カレンダー番号一覧 PDF",
+          "url": "https://www.city.mito.lg.jp/uploaded/attachment/64832.pdf"
+        },
+        {
+          "district": "カレンダー1",
+          "label": "カレンダー1（年間）PDF",
+          "url": "https://www.city.mito.lg.jp/uploaded/attachment/64831.pdf"
+        },
+        {
+          "district": "カレンダー2",
+          "label": "カレンダー2（年間）PDF",
+          "url": "https://www.city.mito.lg.jp/uploaded/attachment/64833.pdf"
+        },
+        {
+          "district": "カレンダー3",
+          "label": "カレンダー3（年間）PDF",
+          "url": "https://www.city.mito.lg.jp/uploaded/attachment/64834.pdf"
+        },
+        {
+          "district": "カレンダー4",
+          "label": "カレンダー4（年間）PDF",
+          "url": "https://www.city.mito.lg.jp/uploaded/attachment/64835.pdf"
+        },
+        {
+          "district": "カレンダー5",
+          "label": "カレンダー5（年間）PDF",
+          "url": "https://www.city.mito.lg.jp/uploaded/attachment/64837.pdf"
+        },
+        {
+          "district": "カレンダー6",
+          "label": "カレンダー6（年間）PDF",
+          "url": "https://www.city.mito.lg.jp/uploaded/attachment/64838.pdf"
+        },
+        {
+          "district": "カレンダー7",
+          "label": "カレンダー7（年間）PDF",
+          "url": "https://www.city.mito.lg.jp/uploaded/attachment/64839.pdf"
+        },
+        {
+          "district": "カレンダー8",
+          "label": "カレンダー8（年間）PDF",
+          "url": "https://www.city.mito.lg.jp/uploaded/attachment/64840.pdf"
+        },
+        {
+          "district": "カレンダー9",
+          "label": "カレンダー9（年間）PDF",
+          "url": "https://www.city.mito.lg.jp/uploaded/attachment/64841.pdf"
+        },
+        {
+          "district": "カレンダー10",
+          "label": "カレンダー10（年間）PDF",
+          "url": "https://www.city.mito.lg.jp/uploaded/attachment/64842.pdf"
+        },
+        {
+          "district": "カレンダー11",
+          "label": "カレンダー11（年間）PDF",
+          "url": "https://www.city.mito.lg.jp/uploaded/attachment/64843.pdf"
+        },
+        {
+          "district": "カレンダー12",
+          "label": "カレンダー12（年間）PDF",
+          "url": "https://www.city.mito.lg.jp/uploaded/attachment/64844.pdf"
+        },
+        {
+          "district": "カレンダー13",
+          "label": "カレンダー13（年間）PDF",
+          "url": "https://www.city.mito.lg.jp/uploaded/attachment/64846.pdf"
+        },
+        {
+          "district": "カレンダー14",
+          "label": "カレンダー14（年間）PDF",
+          "url": "https://www.city.mito.lg.jp/uploaded/attachment/64847.pdf"
+        },
+        {
+          "district": "カレンダー15",
+          "label": "カレンダー15（年間）PDF",
+          "url": "https://www.city.mito.lg.jp/uploaded/attachment/64848.pdf"
+        },
+        {
+          "district": "カレンダー16",
+          "label": "カレンダー16（年間）PDF",
+          "url": "https://www.city.mito.lg.jp/uploaded/attachment/64849.pdf"
+        },
+        {
+          "district": "カレンダー17",
+          "label": "カレンダー17（年間）PDF",
+          "url": "https://www.city.mito.lg.jp/uploaded/attachment/64850.pdf"
+        },
+        {
+          "district": "カレンダー18",
+          "label": "カレンダー18（年間）PDF",
+          "url": "https://www.city.mito.lg.jp/uploaded/attachment/64851.pdf"
+        }
+      ],
+      "note": "水戸市公式の令和8年度カレンダー18種類と町名別対応表を登録。日付・ごみ種別はPDFの各日付を照合してから imported-collection-dates.json に追加する。"
     },
     {
       "name": "日立市",
