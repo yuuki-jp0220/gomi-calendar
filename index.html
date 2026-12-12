@@ -84,16 +84,18 @@ async function loadIbarakiMunicipalities(){
    $("loadState").textContent="全国一覧を読み込めませんでした。茨城県の一覧のみ表示しています。";
   }
   const pref=$("pref");if(![...pref.options].some(o=>o.value==="茨城県"))pref.add(new Option("茨城県","茨城県"));renderResults();
-  if(!$("loadState").textContent.includes("全国一覧を読み込めません"))$("loadState").textContent="市町村名を入力してください。";
+  if(!$("loadState").textContent.includes("全国一覧を読み込めません"))$("loadState").textContent="都道府県を選択するか、市町村名を入力してください。";
  }catch(e){$("loadState").textContent="データ読み込み失敗："+e.message+"（ページを再読み込みしてください）";console.warn("茨城県の自治体一覧を読み込めませんでした",e)}
 }
 function hasCalendarData(municipality,district=""){
- const hasDate=importedCollectionEvents.some(e=>e.municipality===municipality&&(!district||e.district===district)&&/^\d{4}-\\d{2}-\\d{2}$/.test(e.date||"")&&!!e.type);
+ const hasDate=importedCollectionEvents.some(e=>e.municipality===municipality&&(!district||e.district===district)&&/^\d{4}-\d{2}-\d{2}$/.test(e.date||"")&&!!e.type);
  const hasRule=importedCollectionRules.some(e=>e.municipality===municipality&&(!district||!e.district||e.district===district)&&!!e.rule&&!!e.type);
  return hasDate||hasRule;
 }
 function renderResults(){
  const q=$("query").value.trim().toLocaleLowerCase("ja"),p=$("pref").value;
+ if(!p&&!q){$("results").innerHTML="";$("loadState").textContent="都道府県を選択するか、市町村名を入力してください。";return;}
+ $("loadState").textContent="";
  const local=nationalMunicipalities.filter(x=>(!p||x.pref===p)&&(!q||(x.pref+" "+x.name+" "+(x.kana||"")).toLocaleLowerCase("ja").includes(q)));
  if(!local.length){
   $("results").innerHTML='<p class="muted">'+(nationalMunicipalities.length?'該当する市区町村が見つかりません。':'市区町村一覧を読み込めませんでした。')+'</p>';
@@ -101,7 +103,7 @@ function renderResults(){
  }
  $("results").innerHTML=local.map(m=>{
   const x=m.pref==="茨城県"?ibarakiMunicipalities.find(v=>v.name===m.name):null;
-  const count=x?importedCollectionEvents.filter(e=>e.municipality===x.name&&/^\d{4}-\\d{2}-\\d{2}$/.test(e.date||"")&&!!e.type).length:0;
+  const count=x?importedCollectionEvents.filter(e=>e.municipality===x.name&&/^\d{4}-\d{2}-\d{2}$/.test(e.date||"")&&!!e.type).length:0;
   const ruleCount=x?importedCollectionRules.filter(e=>e.municipality===x.name&&!!e.rule&&!!e.type).length:0;
   const hasData=count>0||ruleCount>0;
   const pdfs=x?(x.official_calendars||[]).map(c=>'<a class="official-pdf" href="'+escapeHtml(c.url)+'" target="_blank" rel="noopener">'+escapeHtml(c.label||c.district+' PDF')+'</a>').join(' '):"";
@@ -194,6 +196,6 @@ function renderManual(){$("manualList").innerHTML=manual.length?manual.slice().s
 $("addManual").onclick=()=>{const date=$("manualDate").value,name=$("manualName").value.trim();if(!date||!name){alert("日付と予定名を入力してください");return}manual.push({date,name,memo:$("manualMemo").value.trim()});$("manualName").value="";$("manualMemo").value="";saveManual()};
 $("exportManual").onclick=()=>{const a=document.createElement("a"),u=URL.createObjectURL(new Blob([JSON.stringify(manual,null,2)],{type:"application/json"}));a.href=u;a.download="gomi-manual.json";a.click();URL.revokeObjectURL(u)};
 $("importManual").onchange=async e=>{try{const x=JSON.parse(await e.target.files[0].text());if(!Array.isArray(x)||x.some(v=>!v.date||!v.name))throw Error();manual=x;saveManual()}catch{alert("ファイルを読み込めませんでした")}};
-PREFECTURES.forEach(p=>$("pref").add(new Option(p,p)));$("pref").value="";renderManual();drawCalendar();$("loadState").textContent="";loadIbarakiMunicipalities();
+PREFECTURES.forEach(p=>$("pref").add(new Option(p,p)));$("pref").value="";renderManual();drawCalendar();$("loadState").textContent="都道府県を選択するか、市町村名を入力してください。";loadIbarakiMunicipalities();
 </script>
 </body></html>
