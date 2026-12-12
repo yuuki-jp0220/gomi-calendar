@@ -3,7 +3,7 @@
   "count": 44,
   "official_directory": "https://www.pref.ibaraki.jp/towns/",
   "checked_against": "2026-12-12",
-  "note": "自治体公式サイトで収集カレンダー・地区別日程の掲載を確認した入口一覧。掲載確認は、日付データの抽出・検証完了を意味しません。",
+  "note": "茨城県44市町村の自治体公式サイト・収集日程ページの確認状況を管理。公式ページ掲載確認は、日付データの抽出・検証完了を意味しません。",
   "municipalities": [
     {
       "name": "水戸市",
@@ -112,14 +112,18 @@
     {
       "name": "常陸太田市",
       "official_site": "https://www.city.hitachiota.ibaraki.jp/",
-      "calendar_status": "未確認",
-      "calendar_source": null
+      "calendar_status": "公式収集日・地区別曜日表を確認",
+      "calendar_source": null,
+      "calendar_page": "https://www.city.hitachiota.ibaraki.jp/kurashi/gomi-kankyo/gomi-recycle/page000375.html",
+      "verified_on": "2026-12-12"
     },
     {
       "name": "高萩市",
       "official_site": "https://www.city.takahagi.ibaraki.jp/",
-      "calendar_status": "未確認",
-      "calendar_source": null
+      "calendar_status": "令和8年4月からの公式地区別収集曜日表を確認",
+      "calendar_source": null,
+      "calendar_page": "https://www.city.takahagi.ibaraki.jp/kurashi/gomi_recycle/page008062.html",
+      "verified_on": "2026-12-12"
     },
     {
       "name": "北茨城市",
@@ -232,8 +236,10 @@
     {
       "name": "稲敷市",
       "official_site": "https://www.city.inashiki.lg.jp/",
-      "calendar_status": "未確認",
-      "calendar_source": null
+      "calendar_status": "令和8年度公式カレンダー確認（3地区）",
+      "calendar_source": null,
+      "calendar_page": "https://www.city.inashiki.lg.jp/page/page006576.html",
+      "verified_on": "2026-12-12"
     },
     {
       "name": "かすみがうら市",
@@ -246,8 +252,10 @@
     {
       "name": "桜川市",
       "official_site": "https://www.city.sakuragawa.lg.jp/",
-      "calendar_status": "未確認",
-      "calendar_source": null
+      "calendar_status": "公式ごみ収集日程・関連資料ページ確認",
+      "calendar_source": null,
+      "calendar_page": "https://www.city.sakuragawa.lg.jp/kurashi/seikatsu_kankyou/garbage/page000649.html",
+      "verified_on": "2026-12-12"
     },
     {
       "name": "神栖市",
@@ -274,14 +282,18 @@
     {
       "name": "つくばみらい市",
       "official_site": "https://www.city.tsukubamirai.lg.jp/",
-      "calendar_status": "未確認",
-      "calendar_source": null
+      "calendar_status": "令和8年度公式カレンダー確認（地区別）",
+      "calendar_source": null,
+      "calendar_page": "https://www.city.tsukubamirai.lg.jp/jyumin/gomi-kankyou-doubutsu/rule-calendar/page000030.html",
+      "verified_on": "2026-12-12"
     },
     {
       "name": "小美玉市",
       "official_site": "https://www.city.omitama.lg.jp/",
-      "calendar_status": "未確認",
-      "calendar_source": null
+      "calendar_status": "令和8年度公式収集日カレンダー確認（地区別）",
+      "calendar_source": null,
+      "calendar_page": "https://www.city.omitama.lg.jp/0110/info-0000012330-0.html",
+      "verified_on": "2026-12-12"
     },
     {
       "name": "茨城町",
@@ -300,14 +312,18 @@
     {
       "name": "城里町",
       "official_site": "https://www.town.shirosato.lg.jp/",
-      "calendar_status": "未確認",
-      "calendar_source": null
+      "calendar_status": "令和8年度公式収集日程表確認（常北・桂・七会）",
+      "calendar_source": null,
+      "calendar_page": "https://www.town.shirosato.lg.jp/kurashi/kankyou-gomi-rycycle/gomi-rycycle/page004334.html",
+      "verified_on": "2026-12-12"
     },
     {
       "name": "東海村",
       "official_site": "https://www.vill.tokai.ibaraki.jp/",
-      "calendar_status": "未確認",
-      "calendar_source": null
+      "calendar_status": "令和8年度公式収集日割表確認",
+      "calendar_source": null,
+      "calendar_page": "https://www.vill.tokai.ibaraki.jp/common_pages/gomi_kensaku/index.html",
+      "verified_on": "2026-12-12"
     },
     {
       "name": "大子町",
@@ -320,14 +336,18 @@
     {
       "name": "美浦村",
       "official_site": "https://www.vill.miho.lg.jp/",
-      "calendar_status": "未確認",
-      "calendar_source": null
+      "calendar_status": "令和8年度公式ごみカレンダー確認",
+      "calendar_source": null,
+      "calendar_page": "https://www.vill.miho.lg.jp/kurashi-kankyou/kankyou-bika/gomisyori/gomi-calener/page015444.html",
+      "verified_on": "2026-12-12"
     },
     {
       "name": "阿見町",
       "official_site": "https://www.town.ami.lg.jp/",
-      "calendar_status": "未確認",
-      "calendar_source": null
+      "calendar_status": "令和8年度公式カレンダー確認（中学校区別）",
+      "calendar_source": null,
+      "calendar_page": "https://www.town.ami.lg.jp/0000000324.html",
+      "verified_on": "2026-12-12"
     },
     {
       "name": "河内町",
@@ -338,14 +358,18 @@
     {
       "name": "八千代町",
       "official_site": "https://www.town.ibaraki-yachiyo.lg.jp/",
-      "calendar_status": "未確認",
-      "calendar_source": null
+      "calendar_status": "令和8年度公式収集予定カレンダー確認（地区別）",
+      "calendar_source": null,
+      "calendar_page": "https://www.town.ibaraki-yachiyo.lg.jp/page/page008312.html",
+      "verified_on": "2026-12-12"
     },
     {
       "name": "五霞町",
       "official_site": "https://www.town.goka.lg.jp/",
-      "calendar_status": "未確認",
-      "calendar_source": null
+      "calendar_status": "令和8年度公式ごみ収集カレンダー確認",
+      "calendar_source": null,
+      "calendar_page": "https://www.town.goka.lg.jp/kurashi-machi-shigoto/kurashi/kurashi-tetsuzuki/sumai-kankyou/gomi/page006298.html",
+      "verified_on": "2026-12-12"
     },
     {
       "name": "境町",
@@ -356,8 +380,10 @@
     {
       "name": "利根町",
       "official_site": "https://www.town.tone.ibaraki.jp/",
-      "calendar_status": "未確認",
-      "calendar_source": null
+      "calendar_status": "2026年度公式ごみ収集カレンダー確認（地区別）",
+      "calendar_source": null,
+      "calendar_page": "https://www.town.tone.ibaraki.jp/kurashi/seikastukankyou/gomi/page006848.html",
+      "verified_on": "2026-12-12"
     }
   ]
 }
