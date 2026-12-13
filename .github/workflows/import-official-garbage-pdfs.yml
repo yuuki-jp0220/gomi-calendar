@@ -2,7 +2,7 @@ name: Import official garbage collection dates
 
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "30 19 * * *"
   workflow_dispatch:
 
 permissions:
