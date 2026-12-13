@@ -535,6 +535,18 @@ def terms_in(line):
                 found.append(candidate)
     return found
 
+def district_for_source(source_name):
+    """公式PDFのファイル名から小美玉市の地区を識別する。"""
+    filename = unquote(urlparse(source_name).path.rsplit("/", 1)[-1]).lower()
+    districts = {
+        "69a78a9cc28ae.pdf": "小川A",
+        "69a78aaca9f0f.pdf": "小川B",
+        "69a78ac763eae.pdf": "美野里A",
+        "69a78afd2a0fb.pdf": "美野里B",
+        "69a78b067165a.pdf": "玉里",
+    }
+    return districts.get(filename, "地区不明")
+
 def parse_text(municipality, page_url, page_text, asset_texts, ai):
     events, rules, review = [], [], []
     source_units = [("ページ本文", 0, page_text)]
@@ -560,7 +572,7 @@ def parse_text(municipality, page_url, page_text, asset_texts, ai):
                     if key not in seen:
                         events.append({
                             "municipality": municipality,
-                            "district": "地区不明",
+                            "district": district_for_source(source_name),
                             "type": "収集なし",
                             "raw_type": no_collection.group(0),
                             "date": dates[0],
@@ -579,7 +591,7 @@ def parse_text(municipality, page_url, page_text, asset_texts, ai):
                     normalized, confidence, uncertain = ai.classify(raw_type)
                     common_multi = {
                         "municipality": municipality,
-                        "district": "地区不明",
+                        "district": district_for_source(source_name),
                         "type": normalized or raw_type,
                         "note": line[:300],
                         "source_page": page_url,
@@ -603,7 +615,7 @@ def parse_text(municipality, page_url, page_text, asset_texts, ai):
                 raw_type, normalized, confidence, uncertain = "", "", 0.0, True
             common = {
                 "municipality": municipality,
-                "district": "地区不明",
+                "district": district_for_source(source_name),
                 "type": normalized or raw_type or "品目未判定",
                 "note": line[:300],
                 "source_page": page_url,
