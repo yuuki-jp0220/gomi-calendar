@@ -951,10 +951,121 @@
     {
       "name": "小美玉市",
       "official_site": "https://www.city.omitama.lg.jp/",
-      "calendar_status": "令和8年度公式収集日カレンダー確認（地区別）",
+      "calendar_status": "令和8年度公式収集日カレンダー5地区対応（公式PDF掲載・日付データは登録作業中）",
       "calendar_source": null,
-      "calendar_page": "https://www.city.omitama.lg.jp/0110/info-0000012330-0.html",
-      "verified_on": "2026-12-12"
+      "calendar_page": "https://www.city.omitama.lg.jp/0013/info-0000012330-0.html",
+      "verified_on": "2026-12-13",
+      "official_calendars": [
+        {
+          "district": "小川A",
+          "label": "小川A 収集日カレンダー PDF",
+          "url": "https://www.city.omitama.lg.jp/manage/contents/upload/69a78a9cc28ae.pdf"
+        },
+        {
+          "district": "小川B",
+          "label": "小川B 収集日カレンダー PDF",
+          "url": "https://www.city.omitama.lg.jp/manage/contents/upload/69a78aaca9f0f.pdf"
+        },
+        {
+          "district": "美野里A",
+          "label": "美野里A 収集日カレンダー PDF",
+          "url": "https://www.city.omitama.lg.jp/manage/contents/upload/69a78ac763eae.pdf"
+        },
+        {
+          "district": "美野里B",
+          "label": "美野里B 収集日カレンダー PDF",
+          "url": "https://www.city.omitama.lg.jp/manage/contents/upload/69a78afd2a0fb.pdf"
+        },
+        {
+          "district": "玉里",
+          "label": "玉里 収集日カレンダー PDF",
+          "url": "https://www.city.omitama.lg.jp/manage/contents/upload/69a78b067165a.pdf"
+        }
+      ],
+      "district_areas": [
+        {
+          "district": "小川A",
+          "towns": [
+            "小川",
+            "倉数",
+            "小塙",
+            "下馬場",
+            "中延",
+            "幡谷",
+            "宮田",
+            "山野",
+            "与沢"
+          ]
+        },
+        {
+          "district": "小川B",
+          "towns": [
+            "飯前",
+            "小川",
+            "上合",
+            "上吉影",
+            "川戸",
+            "佐才",
+            "下吉影",
+            "世楽",
+            "外之内",
+            "中延",
+            "野田",
+            "百里",
+            "宮田",
+            "山野"
+          ]
+        },
+        {
+          "district": "美野里A",
+          "towns": [
+            "堅倉",
+            "小岩戸",
+            "西郷地",
+            "柴高",
+            "三箇",
+            "鶴田",
+            "橋場美",
+            "先後",
+            "江戸",
+            "大笹",
+            "高田",
+            "寺崎",
+            "納場",
+            "羽刈",
+            "張星",
+            "部室",
+            "手堤"
+          ]
+        },
+        {
+          "district": "美野里B",
+          "towns": [
+            "竹原",
+            "竹原下郷",
+            "小曽納",
+            "上馬場",
+            "竹原中郷",
+            "中野谷",
+            "花野井",
+            "中台",
+            "羽鳥",
+            "大谷"
+          ]
+        },
+        {
+          "district": "玉里",
+          "towns": [
+            "上玉里",
+            "川中子",
+            "栗又四ケ",
+            "下玉里",
+            "高崎",
+            "田木谷",
+            "東田中"
+          ]
+        }
+      ]
     },
     {
       "name": "茨城町",
