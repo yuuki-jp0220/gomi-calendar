@@ -85,7 +85,7 @@ function wasteTypeClass(s){
  if(/有害|危険|蛍光灯|電池/.test(v))return "hazard";
  if(/不燃.*[（(]\s*プ/.test(v))return "nonburn-plastic";
  if(/不燃.*[（(]\s*金/.test(v))return "nonburn-metal";
- if(/可燃|燃える|もやす/.test(v))return "burn";
+ if(/可燃|燃える|燃やす|もやす/.test(v))return "burn";
  if(/不燃|燃えない|もやせない/.test(v))return "nonburn";
  if(/プラ|容器包装/.test(v))return "plastic";
  if(/カン|缶/.test(v))return "can";
