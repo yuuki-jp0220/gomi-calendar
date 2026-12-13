@@ -61,5 +61,18 @@
     "type": "official_calendar_index",
     "url": "https://www.town.ibaraki.lg.jp/gyousei/kurashitetuduki/gomirisaikle/gomi/003836.html",
     "note": "自治体公式サイトのごみ収集カレンダー案内。毎日の更新検知対象。収集日データは自動抽出後、公式資料との照合が必要な項目を確認待ちに分離。"
+  },
+  {
+    "municipality": "小美玉市",
+    "type": "official_calendar_index",
+    "url": "https://www.city.omitama.lg.jp/0013/info-0000012330-0.html",
+    "assets": [
+      "https://www.city.omitama.lg.jp/manage/contents/upload/69a78a9cc28ae.pdf",
+      "https://www.city.omitama.lg.jp/manage/contents/upload/69a78aaca9f0f.pdf",
+      "https://www.city.omitama.lg.jp/manage/contents/upload/69a78ac763eae.pdf",
+      "https://www.city.omitama.lg.jp/manage/contents/upload/69a78afd2a0fb.pdf",
+      "https://www.city.omitama.lg.jp/manage/contents/upload/69a78b067165a.pdf"
+    ],
+    "note": "令和8年度公式カレンダー5地区（小川A・小川B・美野里A・美野里B・玉里）。PDFから自動抽出し、地区別候補を確認待ちへ登録。公式照合前の日付はカレンダーに公開しない。"
   }
 ]
