@@ -208,7 +208,7 @@ function drawCalendar(){
 function showDay(){
  const key=dateKey(picked),items=allEvents().filter(e=>e.date===key);
  $("dayTitle").textContent=formatLongDate(picked);
- $("dayEvents").innerHTML=items.length?items.map(e=>'<div class="item"><span>'+wasteDot(e.summary)+'<b class="day-event-name">'+escapeHtml(displayWasteType(e.summary))+'</b>'+(e.source?'<br><a href="'+escapeHtml(e.source)+'" target="_blank" rel="noopener">出典PDF</a>':"")+(e.verification?'<br><span class="pill">要確認</span>':"")+'</span>'+(e.manual?'<span class="pill">手動</span>':"")+'</div>').join(""):'<span class="muted">登録された収集予定はありません（未収録・不明期間の場合もあります）。</span>';
+ $("dayEvents").innerHTML=items.length?items.map(e=>'<div class="item"><span>'+wasteDot(e.summary)+'<b class="day-event-name">'+escapeHtml(displayWasteType(e.summary))+'</b>'+(e.source?'<br><a href="'+escapeHtml(e.source)+'" target="_blank" rel="noopener">出典PDF</a>':"")+(e.verification?'<br><span class="type-note">※念のためPDFをご確認ください</span>':"")+'</span>'+(e.manual?'<span class="pill">手動</span>':"")+'</div>').join(""):'<span class="muted">登録された収集予定はありません（未収録・不明期間の場合もあります）。</span>';
 }
 function japaneseHolidaySet(year){
  const set=new Set(),add=(m,d)=>set.add(dateKey(new Date(year,m-1,d)));
@@ -249,7 +249,7 @@ function showUpcoming(){
  end=new Date(start);end.setDate(start.getDate()+(shiftToNextWeek?4:5-weekday));
  const a=allEvents().filter(e=>{const d=new Date(e.date+"T00:00:00");return d>=start&&d<=end}).sort((x,y)=>x.date.localeCompare(y.date));
  const range=start.toLocaleDateString("ja-JP",{month:"numeric",day:"numeric"})+"〜"+end.toLocaleDateString("ja-JP",{month:"numeric",day:"numeric"});
- $("upcoming").innerHTML='<p class="muted">'+range+' の収集予定</p>'+(a.length?a.map(e=>'<div class="item"><span>'+new Date(e.date+"T00:00:00").toLocaleDateString("ja-JP",{month:"numeric",day:"numeric"})+'</span><b class="day-event-name">'+escapeHtml(displayWasteType(e.summary))+'</b></div>').join(""):'<span class="muted">この期間に登録された収集予定はありません。</span>');
+ $("upcoming").innerHTML='<p class="muted">'+range+' の収集予定</p>'+(a.length?a.map(e=>'<div class="item"><span>'+new Date(e.date+"T00:00:00").toLocaleDateString("ja-JP",{month:"numeric",day:"numeric"})+'</span><span>'+wasteDot(e.summary)+'<b class="day-event-name">'+escapeHtml(displayWasteType(e.summary))+'</b></span></div>').join(""):'<span class="muted">この期間に登録された収集予定はありません。</span>');
 }
 $("prev").onclick=()=>{month.setMonth(month.getMonth()-1);drawCalendar()};$("next").onclick=()=>{month.setMonth(month.getMonth()+1);drawCalendar()};
 document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("on",x===b));["search","calendar","manual"].forEach(id=>$(id).classList.toggle("hidden",id!==b.dataset.tab));if(b.dataset.tab==="calendar")drawCalendar()});
