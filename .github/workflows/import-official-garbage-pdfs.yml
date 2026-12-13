@@ -1,6 +1,10 @@
 name: Import official garbage collection dates
 
 on:
+  push:
+    paths:
+      - "scripts/import_official_garbage_pdfs.py"
+      - "data/official-sources.json"
   schedule:
     - cron: "30 19 * * *"
   workflow_dispatch:
