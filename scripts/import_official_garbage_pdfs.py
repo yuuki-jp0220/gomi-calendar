@@ -644,6 +644,120 @@ def parse_text(municipality, page_url, page_text, asset_texts, ai):
                 })
     return events, rules, review
 
+
+def extract_omitama_grid_calendar(asset, page_url):
+    """小美玉市の公式PDFを月別カレンダーのセル単位で抽出する。"""
+    import unicodedata
+
+    district = district_for_source(asset["url"])
+    if district == "地区不明":
+        raise RuntimeError("小美玉市の地区をPDF名から特定できません")
+
+    category_patterns = [
+        ("燃やすごみ", "燃やすごみ"),
+        ("ペットボトル", "ペットボトル"),
+        ("カン・金属", "カン・金属"),
+        ("無色ビン", "無色ビン"),
+        ("茶色ビン", "茶色ビン"),
+        ("その他ビン", "その他ビン"),
+        ("古紙", "古紙"),
+        ("古布・紙パック", "古布・紙パック"),
+        ("ガラス・陶磁器", "ガラス・陶磁器"),
+        ("蛍光灯・電球・乾電池", "蛍光灯・電球・乾電池"),
+        ("粗大ごみ", "粗大ごみ（要予約）"),
+    ]
+    found_months = set()
+    events = []
+    table_settings = {
+        "vertical_strategy": "lines",
+        "horizontal_strategy": "lines",
+        "snap_tolerance": 4,
+        "join_tolerance": 4,
+        "intersection_tolerance": 5,
+        "edge_min_length": 12,
+    }
+
+    with pdfplumber.open(asset["path"]) as pdf:
+        for page_no, page in enumerate(pdf.pages, start=1):
+            headings = page.search(r"[0-9０-９]{1,2}月")
+            tables = page.find_tables(table_settings=table_settings)
+            month_tables = 0
+            for table in tables:
+                rows = table.extract()
+                if not rows or len(rows) < 2:
+                    continue
+                header = [unicodedata.normalize("NFKC", str(x or "")).strip() for x in rows[0]]
+                header_text = "".join(header)
+                if not all(day in header_text for day in ["日", "月", "火", "水", "木", "金", "土"]):
+                    continue
+
+                x0, top, x1, bottom = table.bbox
+                nearby = [
+                    h for h in headings
+                    if h["bottom"] <= top + 1
+                    and 0 <= top - h["bottom"] <= 38
+                    and abs(h["x0"] - x0) <= 28
+                ]
+                if not nearby:
+                    continue
+                heading = min(nearby, key=lambda h: top - h["bottom"])
+                month_text = unicodedata.normalize("NFKC", heading["text"])
+                month_match = re.search(r"(\d{1,2})月", month_text)
+                if not month_match:
+                    continue
+                month = int(month_match.group(1))
+                year = 2026 if month >= 4 else 2027
+                if month < 1 or month > 12:
+                    continue
+                found_months.add((year, month))
+                month_tables += 1
+
+                for row in rows[1:]:
+                    for cell in row:
+                        if not cell:
+                            continue
+                        cell_text = unicodedata.normalize("NFKC", str(cell))
+                        date_match = re.search(r"(?<!\d)([1-9]|[12]\d|3[01])(?!\d)", cell_text)
+                        if not date_match:
+                            continue
+                        day = int(date_match.group(1))
+                        try:
+                            date_value = datetime(year, month, day).date().isoformat()
+                        except ValueError:
+                            continue
+                        for pattern, category in category_patterns:
+                            if pattern in cell_text:
+                                events.append({
+                                    "municipality": "小美玉市",
+                                    "district": district,
+                                    "type": category,
+                                    "date": date_value,
+                                    "note": "令和8年度公式PDFの同一カレンダーセルから抽出",
+                                    "source_page": page_url,
+                                    "source_asset": asset["url"],
+                                    "source_page_number": page_no,
+                                    "verification": "公式PDFセル抽出済み",
+                                    "engine": "pdfplumber-grid-cell-v1",
+                                    "confidence": 1.0,
+                                })
+
+            print("Omitama PDF:", district, "page", page_no, "tables", month_tables)
+
+    expected_months = {(y, m) for y, m in [(2026, m) for m in range(4, 13)] + [(2027, m) for m in range(1, 4)]}
+    if found_months != expected_months:
+        missing = sorted(expected_months - found_months)
+        raise RuntimeError(f"{district}: 月別カレンダー12か月を抽出できませんでした。未検出={missing}")
+    if len(events) < 70:
+        raise RuntimeError(f"{district}: 抽出件数が少なすぎます ({len(events)}件)")
+    keys = [(x["date"], x["type"]) for x in events]
+    if len(keys) != len(set(keys)):
+        # 同じ日に同じ品目が重複した場合はセル内の重複として除去する。
+        unique = {}
+        for item in events:
+            unique[(item["date"], item["type"])] = item
+        events = list(unique.values())
+    return events, []
+
 def main():
     sources = read_json(SOURCES, [])
     old_status = read_json(STATUS, {"pdfs": []})
@@ -669,9 +783,10 @@ def main():
             if linked_calendar_text:
                 page_text = page_text + "\n" + linked_calendar_text
             asset_texts = []
-            for asset in assets:
-                pages = extract_asset_text(asset, ocr)
-                asset_texts.append({"url": asset["url"], "pages": pages})
+            if municipality != "小美玉市":
+                for asset in assets:
+                    pages = extract_asset_text(asset, ocr)
+                    asset_texts.append({"url": asset["url"], "pages": pages})
             if not page_text.strip() and not assets:
                 raise RuntimeError("公式ページから本文・添付資料を取得できませんでした")
             PARSER_VERSION = "2026-11-21-toride-ocr-grid-v3"
@@ -693,6 +808,19 @@ def main():
                         grid_events, grid_review = extract_toride_grid_calendar(asset, municipality, page_url, ocr)
                         new_events.extend(grid_events)
                         new_review.extend(grid_review)
+            elif municipality == "小美玉市":
+                # 小美玉市は5地区それぞれの公式PDFを、月・曜日・日付の表セル単位で抽出する。
+                new_events, new_rules, new_review = [], [], []
+                districts_found = set()
+                for asset in assets:
+                    if asset["url"].lower().endswith(".pdf"):
+                        grid_events, grid_review = extract_omitama_grid_calendar(asset, page_url)
+                        new_events.extend(grid_events)
+                        new_review.extend(grid_review)
+                        districts_found.add(district_for_source(asset["url"]))
+                expected_districts = {"小川A", "小川B", "美野里A", "美野里B", "玉里"}
+                if districts_found != expected_districts:
+                    raise RuntimeError(f"小美玉市の5地区PDFが揃っていません: {sorted(districts_found)}")
             else:
                 new_events, new_rules, new_review = parse_text(municipality, page_url, page_text, asset_texts, ai)
             # 自動抽出結果は誤読の可能性があるため、明示的に公式PDF照合済みの項目だけを公開データへ反映する。
