@@ -6,7 +6,7 @@ on:
       - "scripts/import_official_garbage_pdfs.py"
       - "data/official-sources.json"
   schedule:
-    - cron: "*/5 * * * *"
+    - cron: "30 19 * * *"
   workflow_dispatch:
 
 permissions:
