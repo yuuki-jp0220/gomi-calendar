@@ -190,7 +190,7 @@ $("loadFavorites").onclick=()=>{
  });
 };
 function chooseImported(municipality,district=""){
- const cityData=municipality==="結城市"?ibarakiMunicipalities.find(x=>x.name===municipality):null;
+ const cityData=ibarakiMunicipalities.find(x=>x.name===municipality)||null;
  const groupDef=cityData?.collection_groups?.find(g=>g.name===district);
  const selected=importedCollectionEvents.filter(e=>e.municipality===municipality&&(!district||e.district===district||(groupDef&&e.district===groupDef.district&&(!e.group||e.group===district))));
  const selectedRules=importedCollectionRules.filter(e=>e.municipality===municipality);
