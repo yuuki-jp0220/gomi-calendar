@@ -23,7 +23,7 @@ input:focus,select:focus{outline:2px solid #86bbaa;border-color:var(--green)}
 .item{padding:10px 10px;border-bottom:1px solid var(--line);display:flex;gap:8px;justify-content:space-between;align-items:center;min-width:0}.item:last-child{border:0}
 #dayEvents .day-event-name,#upcoming .day-event-name{font-size:21px;font-weight:750;line-height:1.5}
 .type-dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin:0 7px 1px 0;vertical-align:middle;background:#84918d}
-.type-dot.burn{background:#e58b36}.type-dot.nonburn{background:#718096}.type-dot.plastic{background:#3d9bd6}.type-dot.can{background:#d5a12e}.type-dot.bottle{background:#8a72c5}.type-dot.paper{background:#3b9b72}.type-dot.hazard{background:#d65d65}.type-dot.resource{background:#269b91}
+.type-dot.burn{background:#e53935}.type-dot.nonburn{background:#718096}.type-dot.nonburn-plastic{background:#4fc3f7}.type-dot.nonburn-metal{background:#fbc02d}.type-dot.plastic{background:#3d9bd6}.type-dot.can{background:#d5a12e}.type-dot.bottle{background:#8d6e63}.type-dot.paper{background:#3b9b72}.type-dot.hazard{background:#d65d65}.type-dot.resource{background:#43a047}
 #upcoming{padding-right:2px}#upcoming .item{padding-right:12px}
 .type-note{display:inline-block;margin-top:4px;font-size:12px;color:var(--muted)}
 .notice{border-left:4px solid var(--orange);background:#fff7ed;padding:10px 12px;border-radius:8px;font-size:13px;line-height:1.6}.official-calendars{margin:9px 0;padding:9px;background:#f0f7f4;border-radius:9px;font-size:13px}.official-pdf{display:inline-block;margin:5px 8px 0 0;padding:7px 10px;background:#176b58;color:#fff;border-radius:8px;text-decoration:none;font-weight:600}
@@ -83,6 +83,8 @@ function displayWasteType(s){return String(s??"").replace(/^可燃(?=$|[（(])/,
 function wasteTypeClass(s){
  const v=String(s??"");
  if(/有害|危険|蛍光灯|電池/.test(v))return "hazard";
+ if(/不燃.*[（(]\s*プ/.test(v))return "nonburn-plastic";
+ if(/不燃.*[（(]\s*金/.test(v))return "nonburn-metal";
  if(/可燃|燃える|もやす/.test(v))return "burn";
  if(/不燃|燃えない|もやせない/.test(v))return "nonburn";
  if(/プラ|容器包装/.test(v))return "plastic";
