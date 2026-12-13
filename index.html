@@ -24,7 +24,7 @@ input:focus,select:focus{outline:2px solid #86bbaa;border-color:var(--green)}
 #dayEvents .day-event-name,#upcoming .day-event-name{font-size:21px;font-weight:750;line-height:1.5}
 .type-dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin:0 7px 1px 0;vertical-align:middle;background:#84918d}
 .type-dot.burn{background:#e53935}.type-dot.nonburn{background:#718096}.type-dot.nonburn-plastic{background:#4fc3f7}.type-dot.nonburn-metal{background:#fbc02d}.type-dot.plastic{background:#3d9bd6}.type-dot.can{background:#d5a12e}.type-dot.bottle{background:#8d6e63}.type-dot.paper{background:#3b9b72}.type-dot.hazard{background:#d65d65}.type-dot.resource{background:#43a047}
-#upcoming{padding-right:2px}#upcoming .item{padding-right:12px}
+.nearby-days{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:18px}.nearby-card{border:1px solid var(--line);border-radius:10px;padding:10px;min-width:0;background:#f8fbfa}.nearby-card h4{margin:0 0 7px;font-size:15px}.nearby-card .nearby-event{font-weight:700;line-height:1.5;overflow-wrap:anywhere}.nearby-card .nearby-empty{font-size:13px;color:var(--muted)}@media(max-width:520px){.nearby-days{grid-template-columns:1fr}}\n#upcoming{padding-right:2px}#upcoming .item{padding-right:12px}
 .type-note{display:inline-block;margin-top:4px;font-size:12px;color:var(--muted)}
 .notice{border-left:4px solid var(--orange);background:#fff7ed;padding:10px 12px;border-radius:8px;font-size:13px;line-height:1.6}.official-calendars{margin:9px 0;padding:9px;background:#f0f7f4;border-radius:9px;font-size:13px}.official-pdf{display:inline-block;margin:5px 8px 0 0;padding:7px 10px;background:#176b58;color:#fff;border-radius:8px;text-decoration:none;font-weight:600}
 footer{max-width:980px;margin:0 auto;padding:0 14px 30px;color:var(--muted);font-size:12px;line-height:1.7}a{color:#176b58}
@@ -56,7 +56,7 @@ footer{max-width:980px;margin:0 auto;padding:0 14px 30px;color:var(--muted);font
 <p id="selectedArea" class="muted">先に「地域を探す」から自治体・地区を選択してください。</p>
 <div class="grid" id="calGrid"></div>
 </div>
-<div class="card"><h3 id="dayTitle">収集予定</h3><div id="dayEvents" class="muted">日付を選ぶと予定が表示されます。</div><h3 style="margin-top:18px">収集曜日・定期ルール</h3><div id="importedRules" class="muted">地域を選択してください。</div><h3 style="margin-top:18px">今後の収集</h3><div id="upcoming" class="muted">地域を選択してください。</div></div>
+<div class="card"><h3 id="dayTitle">収集予定</h3><div id="dayEvents" class="muted">日付を選ぶと予定が表示されます。</div><h3 style="margin-top:18px">収集曜日・定期ルール</h3><div id="importedRules" class="muted">地域を選択してください。</div><div id="nearbyDays" class="nearby-days"></div><h3 style="margin-top:18px">今後の収集</h3><div id="upcoming" class="muted">地域を選択してください。</div></div>
 
 </section>
 <section id="manual" class="hidden">
@@ -205,7 +205,7 @@ function drawCalendar(){
  for(let i=0;i<42;i++){const d=new Date(start);d.setDate(start.getDate()+i);const key=dateKey(d),items=all.filter(e=>e.date===key);
  html+='<div class="day '+(d.getMonth()!==month.getMonth()?"out ":"")+(key===dateKey(new Date())?"today":"")+'" data-date="'+key+'"><span class="num">'+d.getDate()+'</span>'+items.slice(0,3).map(e=>'<span class="event">'+escapeHtml(displayWasteType(e.summary))+'</span>').join("")+(items.length>3?'<span class="event">+'+(items.length-3)+'</span>':"")+'</div>';
  }
- $("calGrid").innerHTML=html;$("calGrid").querySelectorAll("[data-date]").forEach(el=>el.onclick=()=>{picked=new Date(el.dataset.date+"T00:00:00");showDay()});showDay();showUpcoming();
+ $("calGrid").innerHTML=html;$("calGrid").querySelectorAll("[data-date]").forEach(el=>el.onclick=()=>{picked=new Date(el.dataset.date+"T00:00:00");showDay()});showDay();showNextTwoDays();showUpcoming();
 }
 function showDay(){
  const key=dateKey(picked),items=allEvents().filter(e=>e.date===key);
@@ -234,6 +234,19 @@ function isHolidayOrYearEnd(d){
  const m=d.getMonth()+1,day=d.getDate(),y=d.getFullYear();
  if((m===12&&day>=29)||(m===1&&day<=3))return true;
  return japaneseHolidaySet(y).has(dateKey(d));
+}
+function showNextTwoDays(){
+ const base=new Date();base.setHours(0,0,0,0);
+ const blocks=[];
+ for(let offset=1;offset<=2;offset++){
+  const d=new Date(base);d.setDate(base.getDate()+offset);
+  const key=dateKey(d),items=allEvents().filter(e=>e.date===key);
+  if(!items.length)continue;
+  const label=offset===1?"明日のゴミ":"明後日のゴミ";
+  const dateLabel=d.toLocaleDateString("ja-JP",{month:"numeric",day:"numeric",weekday:"short"});
+  blocks.push('<div class="nearby-card"><h4>'+label+'（'+dateLabel+'）</h4>'+items.map(e=>'<div class="nearby-event">'+wasteDot(e.summary)+escapeHtml(displayWasteType(e.summary))+'</div>').join("")+'</div>');
+ }
+ $("nearbyDays").innerHTML=blocks.join("");
 }
 function showUpcoming(){
  const today=new Date();today.setHours(0,0,0,0);
