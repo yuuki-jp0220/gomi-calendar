@@ -683,15 +683,42 @@ def main():
                         new_review.extend(grid_review)
             else:
                 new_events, new_rules, new_review = parse_text(municipality, page_url, page_text, asset_texts, ai)
-            # 解析が正常終了した公式ページ分だけ差し替える。失敗時は既存データを保持。
-            events = [x for x in events if x.get("source_page") != page_url] + new_events
-            rules = [x for x in rules if x.get("source_page") != page_url] + new_rules
-            review_items = [x for x in review_items if x.get("source_page") != page_url] + new_review
+            # 自動抽出結果は誤読の可能性があるため、明示的に公式PDF照合済みの項目だけを公開データへ反映する。
+            approved_events = [x for x in new_events if x.get("verification") == "公式PDF照合済み"]
+            approved_rules = [x for x in new_rules if x.get("verification") == "公式PDF照合済み"]
+            pending_events = [
+                {**x, "reason": x.get("reason") or "自動抽出結果のため、公式PDFとの目視照合が必要"}
+                for x in new_events if x.get("verification") != "公式PDF照合済み"
+            ]
+            pending_rules = [
+                {**x, "reason": x.get("reason") or "自動抽出結果のため、公式資料との目視照合が必要"}
+                for x in new_rules if x.get("verification") != "公式PDF照合済み"
+            ]
+            review_items = [x for x in review_items if x.get("source_page") != page_url] + new_review + pending_events + pending_rules
+
+            if approved_events or approved_rules:
+                events = [x for x in events if x.get("source_page") != page_url] + approved_events
+                rules = [x for x in rules if x.get("source_page") != page_url] + approved_rules
+                row_status = "processed"
+            else:
+                # 変更後の資料から確定日を得られない場合、古い日付を公開し続けない。
+                events = [
+                    ({**x, "verification": "更新確認待ち"} if x.get("source_page") == page_url else x)
+                    for x in events
+                ]
+                rules = [
+                    ({**x, "verification": "更新確認待ち"} if x.get("source_page") == page_url else x)
+                    for x in rules
+                ]
+                row_status = "needs_review"
+
             row.update({
-                "status": "processed",
-                "date_events": len(new_events),
-                "rule_events": len(new_rules),
-                "review_items": len(new_review),
+                "status": row_status,
+                "date_events": len(approved_events),
+                "rule_events": len(approved_rules),
+                "pending_date_events": len(pending_events),
+                "pending_rule_events": len(pending_rules),
+                "review_items": len(new_review) + len(pending_events) + len(pending_rules),
                 "processed_at": datetime.now(timezone.utc).isoformat(),
             })
         except Exception as exc:
