@@ -20,8 +20,12 @@ input:focus,select:focus{outline:2px solid #86bbaa;border-color:var(--green)}
 .hidden{display:none!important}.results{display:grid;gap:8px;margin-top:12px}.result{border:1px solid var(--line);border-radius:12px;padding:12px;text-align:left;background:#fff;color:var(--ink);width:100%}.result-head{display:flex;align-items:center;justify-content:space-between;gap:8px}.result b{display:block;color:var(--green)}.fav-star{flex:0 0 auto;background:transparent;color:#b18a28;border:1px solid var(--line);border-radius:9px;padding:4px 8px;font-size:20px;line-height:1.2}.fav-area{margin-top:14px;padding:11px;background:#f7faf8;border:1px solid var(--line);border-radius:11px}.fav-chip{background:#fff;color:var(--green);border:1px solid var(--line);padding:7px 10px;border-radius:9px;font-size:13px}.small-action{padding:6px 9px;font-size:12px;border-radius:8px}.result small{display:block;color:var(--muted);margin-top:4px}
 .pill{display:inline-block;border-radius:30px;padding:3px 9px;background:var(--soft);color:var(--green);font-size:12px}
 .grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}.weekday{text-align:center;color:var(--muted);font-size:13px;padding:8px 0}.day{min-height:108px;border:1px solid var(--line);border-radius:10px;padding:7px 5px;background:#fbfdfc;font-size:14px;overflow:hidden}.day.out{opacity:.4}.day.today{outline:2px solid var(--green)}.day .num{font-weight:700;font-size:15px}.event{display:block;background:#e3f2ec;color:#155d4c;border-radius:6px;padding:4px;margin-top:5px;overflow-wrap:anywhere;font-size:14px;line-height:1.4;font-weight:700}
-.item{padding:10px 0;border-bottom:1px solid var(--line);display:flex;gap:8px;justify-content:space-between;align-items:center}.item:last-child{border:0}
+.item{padding:10px 10px;border-bottom:1px solid var(--line);display:flex;gap:8px;justify-content:space-between;align-items:center;min-width:0}.item:last-child{border:0}
 #dayEvents .day-event-name,#upcoming .day-event-name{font-size:21px;font-weight:750;line-height:1.5}
+.type-dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin:0 7px 1px 0;vertical-align:middle;background:#84918d}
+.type-dot.burn{background:#e58b36}.type-dot.nonburn{background:#718096}.type-dot.plastic{background:#3d9bd6}.type-dot.can{background:#d5a12e}.type-dot.bottle{background:#8a72c5}.type-dot.paper{background:#3b9b72}.type-dot.hazard{background:#d65d65}.type-dot.resource{background:#269b91}
+#upcoming{padding-right:2px}#upcoming .item{padding-right:12px}
+.type-note{display:inline-block;margin-top:4px;font-size:12px;color:var(--muted)}
 .notice{border-left:4px solid var(--orange);background:#fff7ed;padding:10px 12px;border-radius:8px;font-size:13px;line-height:1.6}.official-calendars{margin:9px 0;padding:9px;background:#f0f7f4;border-radius:9px;font-size:13px}.official-pdf{display:inline-block;margin:5px 8px 0 0;padding:7px 10px;background:#176b58;color:#fff;border-radius:8px;text-decoration:none;font-weight:600}
 footer{max-width:980px;margin:0 auto;padding:0 14px 30px;color:var(--muted);font-size:12px;line-height:1.7}a{color:#176b58}
 @media(max-width:520px){#calendar .card:has(#calGrid){width:100%;margin-left:0;padding:10px 7px}.grid{grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}.weekday{font-size:11px;padding:6px 0}.day{min-width:0;min-height:82px;padding:4px 2px;font-size:11px;border-radius:7px}.day .num{font-size:13px}.event{font-size:10px;padding:3px 1px;line-height:1.2;margin-top:3px;border-radius:4px}.card{padding:13px}}
@@ -76,6 +80,21 @@ const jpDays=["日","月","火","水","木","金","土"];
 const PREFECTURES='北海道 青森県 岩手県 宮城県 秋田県 山形県 福島県 茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県 新潟県 富山県 石川県 福井県 山梨県 長野県 岐阜県 静岡県 愛知県 三重県 滋賀県 京都府 大阪府 兵庫県 奈良県 和歌山県 鳥取県 島根県 岡山県 広島県 山口県 徳島県 香川県 愛媛県 高知県 福岡県 佐賀県 長崎県 熊本県 大分県 宮崎県 鹿児島県 沖縄県'.split(' ');
 function escapeHtml(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 function displayWasteType(s){return String(s??"").replace(/^可燃(?=$|[（(])/,"可燃ゴミ").replace(/^不燃(?=$|[（(])/,"不燃ゴミ")}
+function wasteTypeClass(s){
+ const v=String(s??"");
+ if(/有害|危険|蛍光灯|電池/.test(v))return "hazard";
+ if(/可燃|燃える|もやす/.test(v))return "burn";
+ if(/不燃|燃えない|もやせない/.test(v))return "nonburn";
+ if(/プラ|容器包装/.test(v))return "plastic";
+ if(/カン|缶/.test(v))return "can";
+ if(/ビン|瓶/.test(v))return "bottle";
+ if(/紙|古紙|段ボール/.test(v))return "paper";
+ if(/資源|ペットボトル/.test(v))return "resource";
+ return "";
+}
+function wasteDot(s){return '<span class="type-dot '+wasteTypeClass(s)+'" aria-hidden="true"></span>'}
+function formatShortDate(d){return (d.getMonth()+1)+"/"+d.getDate()}
+function formatLongDate(d){return d.getFullYear()+"年"+(d.getMonth()+1)+"月"+d.getDate()+"日（"+jpDays[d.getDay()]+"）"}
 async function loadIbarakiMunicipalities(){
  try{const res=await fetch("./data/ibaraki-municipalities.json?v=20261212-3",{cache:"no-store"});if(!res.ok)throw Error("HTTP "+res.status);const data=await res.json();ibarakiMunicipalities=data.municipalities||[];
   try{const ir=await fetch("./data/imported-collection-dates.json?v=20261212-3",{cache:"no-store"});if(!ir.ok)throw Error("収集日JSON HTTP "+ir.status);const imported=await ir.json();importedCollectionEvents=imported.events||[];importedCollectionRules=imported.rules||[];}catch(e){console.warn("抽出済み日程を読み込めません",e)}
@@ -171,7 +190,7 @@ function chooseImported(municipality,district=""){
  active={pref:"茨城県",city:municipality,courseName:district||"公式資料抽出データ"};
  events=selected.map(e=>({date:e.date,summary:e.type,description:(e.district&&e.district!=="不明"?"地区："+e.district+" ／ ":"地区未特定 ／ ")+(e.note?e.note+" ／ ":""),source:e.source_page,verification:e.verification}));
  $("selectedArea").textContent="茨城県 / "+municipality+(district?" / "+district:"")+" / "+(selected.length||selectedRules.length?"公式資料から登録："+selected.length+"件":"収集日データ未登録。公式PDFも確認できます。");
- $("importedRules").innerHTML=selectedRules.length?selectedRules.map(e=>'<div class="item"><span><b>'+escapeHtml(displayWasteType(e.type))+'</b><br>'+escapeHtml(e.rule)+'<small class="muted"><br>'+escapeHtml(e.district||"地区不明")+(e.note?" ／ "+escapeHtml(e.note):"")+'</small><br><a href="'+escapeHtml(e.source_page)+'" target="_blank" rel="noopener">公式出典ページ</a></span><span class="pill">要確認</span></div>').join(""):'<span class="muted">抽出された定期ルールはありません。</span>';
+ $("importedRules").innerHTML=selectedRules.length?selectedRules.map(e=>'<div class="item"><span><b>'+escapeHtml(displayWasteType(e.type))+'</b><br>'+escapeHtml(e.rule)+'<small class="muted"><br>'+escapeHtml(e.district||"地区不明")+(e.note?" ／ "+escapeHtml(e.note):"")+'</small><br><a href="'+escapeHtml(e.source_page)+'" target="_blank" rel="noopener">公式出典ページ</a></span><span class="type-note">※念のためPDFをご確認ください</span></div>').join(""):'<span class="muted">定期ルール未設定です。</span>';
  document.querySelector('[data-tab="calendar"]').click();month=new Date();month.setDate(1);picked=new Date();picked.setHours(0,0,0,0);drawCalendar();
 }
 function dateKey(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
@@ -188,8 +207,8 @@ function drawCalendar(){
 }
 function showDay(){
  const key=dateKey(picked),items=allEvents().filter(e=>e.date===key);
- $("dayTitle").textContent=picked.toLocaleDateString("ja-JP",{dateStyle:"full"});
- $("dayEvents").innerHTML=items.length?items.map(e=>'<div class="item"><span><b class="day-event-name">'+escapeHtml(displayWasteType(e.summary))+'</b>'+(e.source?'<br><a href="'+escapeHtml(e.source)+'" target="_blank" rel="noopener">出典PDF</a>':"")+(e.verification?'<br><span class="pill">要確認</span>':"")+'</span>'+(e.manual?'<span class="pill">手動</span>':"")+'</div>').join(""):'<span class="muted">登録された収集予定はありません（未収録・不明期間の場合もあります）。</span>';
+ $("dayTitle").textContent=formatLongDate(picked);
+ $("dayEvents").innerHTML=items.length?items.map(e=>'<div class="item"><span>'+wasteDot(e.summary)+'<b class="day-event-name">'+escapeHtml(displayWasteType(e.summary))+'</b>'+(e.source?'<br><a href="'+escapeHtml(e.source)+'" target="_blank" rel="noopener">出典PDF</a>':"")+(e.verification?'<br><span class="pill">要確認</span>':"")+'</span>'+(e.manual?'<span class="pill">手動</span>':"")+'</div>').join(""):'<span class="muted">登録された収集予定はありません（未収録・不明期間の場合もあります）。</span>';
 }
 function japaneseHolidaySet(year){
  const set=new Set(),add=(m,d)=>set.add(dateKey(new Date(year,m-1,d)));
@@ -230,7 +249,7 @@ function showUpcoming(){
  end=new Date(start);end.setDate(start.getDate()+(shiftToNextWeek?4:5-weekday));
  const a=allEvents().filter(e=>{const d=new Date(e.date+"T00:00:00");return d>=start&&d<=end}).sort((x,y)=>x.date.localeCompare(y.date));
  const range=start.toLocaleDateString("ja-JP",{month:"numeric",day:"numeric"})+"〜"+end.toLocaleDateString("ja-JP",{month:"numeric",day:"numeric"});
- $("upcoming").innerHTML='<p class="muted">'+range+' の収集予定</p>'+(a.length?a.map(e=>'<div class="item"><span>'+new Date(e.date+"T00:00:00").toLocaleDateString("ja-JP",{month:"numeric",day:"numeric",weekday:"short"})+'</span><b class="day-event-name">'+escapeHtml(displayWasteType(e.summary))+'</b></div>').join(""):'<span class="muted">この期間に登録された収集予定はありません。</span>');
+ $("upcoming").innerHTML='<p class="muted">'+range+' の収集予定</p>'+(a.length?a.map(e=>'<div class="item"><span>'+new Date(e.date+"T00:00:00").toLocaleDateString("ja-JP",{month:"numeric",day:"numeric"})+'</span><b class="day-event-name">'+escapeHtml(displayWasteType(e.summary))+'</b></div>').join(""):'<span class="muted">この期間に登録された収集予定はありません。</span>');
 }
 $("prev").onclick=()=>{month.setMonth(month.getMonth()-1);drawCalendar()};$("next").onclick=()=>{month.setMonth(month.getMonth()+1);drawCalendar()};
 document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("on",x===b));["search","calendar","manual"].forEach(id=>$(id).classList.toggle("hidden",id!==b.dataset.tab));if(b.dataset.tab==="calendar")drawCalendar()});
