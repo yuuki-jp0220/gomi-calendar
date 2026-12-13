@@ -114,9 +114,12 @@ async function loadIbarakiMunicipalities(){
   if(!$("loadState").textContent.includes("全国一覧を読み込めません"))$("loadState").textContent="都道府県を選択するか、市町村名を入力してください。";
  }catch(e){$("loadState").textContent="データ読み込み失敗："+e.message+"（ページを再読み込みしてください）";console.warn("茨城県の自治体一覧を読み込めませんでした",e)}
 }
+function isOfficiallyVerified(item){
+ return ["公式PDF照合済み","結城市公式令和8年度カレンダーの黄色表示を照合","結城市公式令和8年度PDF照合済み"].includes(item?.verification);
+}
 function hasCalendarData(municipality,district=""){
- const hasDate=importedCollectionEvents.some(e=>e.municipality===municipality&&(!district||e.district===district)&&/^\d{4}-\d{2}-\d{2}$/.test(e.date||"")&&!!e.type);
- const hasRule=importedCollectionRules.some(e=>e.municipality===municipality&&(!district||!e.district||e.district===district)&&!!e.rule&&!!e.type);
+ const hasDate=importedCollectionEvents.some(e=>isOfficiallyVerified(e)&&e.municipality===municipality&&(!district||e.district===district)&&/^\d{4}-\d{2}-\d{2}$/.test(e.date||"")&&!!e.type);
+ const hasRule=importedCollectionRules.some(e=>isOfficiallyVerified(e)&&e.municipality===municipality&&(!district||!e.district||e.district===district)&&!!e.rule&&!!e.type);
  return hasDate||hasRule;
 }
 function saveFavorites(){localStorage.setItem("gomiFavoritesV1",JSON.stringify(favorites));renderResults()}
@@ -137,8 +140,8 @@ function renderResults(){
  }
  $("results").innerHTML=local.map(m=>{
   const x=m.pref==="茨城県"?ibarakiMunicipalities.find(v=>v.name===m.name):null;
-  const count=x?importedCollectionEvents.filter(e=>e.municipality===x.name&&/^\d{4}-\d{2}-\d{2}$/.test(e.date||"")&&!!e.type).length:0;
-  const ruleCount=x?importedCollectionRules.filter(e=>e.municipality===x.name&&!!e.rule&&!!e.type).length:0;
+  const count=x?importedCollectionEvents.filter(e=>isOfficiallyVerified(e)&&e.municipality===x.name&&/^\d{4}-\d{2}-\d{2}$/.test(e.date||"")&&!!e.type).length:0;
+  const ruleCount=x?importedCollectionRules.filter(e=>isOfficiallyVerified(e)&&e.municipality===x.name&&!!e.rule&&!!e.type).length:0;
   const hasData=count>0||ruleCount>0;
   const matchedDistrict=x&&q&&x.district_areas?(x.district_areas.find(g=>g.district.toLocaleLowerCase("ja").includes(q)||g.towns.some(t=>t.toLocaleLowerCase("ja").includes(q)))||null):null;
   const pdfs=x?(x.official_calendars||[]).filter(c=>!matchedDistrict||c.district===matchedDistrict.district).map(c=>'<a class="official-pdf" href="'+escapeHtml(c.url)+'" target="_blank" rel="noopener">'+escapeHtml(c.label||c.district+' PDF')+'</a>').join(' '):"";
@@ -172,7 +175,7 @@ $("loadFavorites").onclick=()=>{
  list.innerHTML=favorites.map(f=>{
   const municipality=ibarakiMunicipalities.find(x=>x.name===f.name);
   const count=municipality?importedCollectionEvents.filter(e=>e.municipality===f.name&&/^\\d{4}-\\d{2}-\\d{2}$/.test(e.date||"")&&!!e.type).length:0;
-  const ruleCount=municipality?importedCollectionRules.filter(e=>e.municipality===f.name&&!!e.rule&&!!e.type).length:0;
+  const ruleCount=municipality?importedCollectionRules.filter(e=>isOfficiallyVerified(e)&&e.municipality===f.name&&!!e.rule&&!!e.type).length:0;
   let buttons="";
   if(f.pref==="茨城県"&&f.name==="取手市"){
    const a=hasCalendarData(f.name,"A面地区"),b=hasCalendarData(f.name,"B面地区");
@@ -192,8 +195,8 @@ $("loadFavorites").onclick=()=>{
 function chooseImported(municipality,district=""){
  const cityData=ibarakiMunicipalities.find(x=>x.name===municipality)||null;
  const groupDef=cityData?.collection_groups?.find(g=>g.name===district);
- const selected=importedCollectionEvents.filter(e=>e.municipality===municipality&&(!district||e.district===district||(groupDef&&e.district===groupDef.district&&(!e.group||e.group===district))));
- const selectedRules=importedCollectionRules.filter(e=>e.municipality===municipality);
+ const selected=importedCollectionEvents.filter(e=>isOfficiallyVerified(e)&&e.municipality===municipality&&(!district||e.district===district||(groupDef&&e.district===groupDef.district&&(!e.group||e.group===district))));
+ const selectedRules=importedCollectionRules.filter(e=>isOfficiallyVerified(e)&&e.municipality===municipality);
  active={pref:"茨城県",city:municipality,courseName:district||"公式資料抽出データ"};
  events=selected.map(e=>({date:e.date,summary:e.type,description:(e.district&&e.district!=="不明"?"地区："+e.district+" ／ ":"地区未特定 ／ ")+(e.note?e.note+" ／ ":""),source:e.source_page,verification:e.verification}));
  $("selectedArea").textContent="茨城県 / "+municipality+(district?" / "+district:"")+" / "+(selected.length||selectedRules.length?"公式資料から登録："+selected.length+"件":(municipality==="小美玉市"?"公式PDF対応済み・日付データ登録作業中":"収集日データ未登録。公式PDFも確認できます。"));
