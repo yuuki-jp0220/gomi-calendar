@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-13T10:20:10.715896+00:00",
+  "checked_at": "2026-12-14T08:44:19.105633+00:00",
   "pdfs": [
     {
       "municipality": "水戸市",
@@ -32,9 +32,15 @@
     {
       "municipality": "龍ケ崎市",
       "page_url": "https://www.city.ryugasaki.ibaraki.jp/kurashi/kankyo/gomi/oshirase/gomisyuusyuukarennda.html",
-      "sha256": "39eb6ada005e22e524221abb173d56a1a1db4fb5cc2452ab93b549b3e51b8dc4",
+      "sha256": "c673d67d6ef7ecf7ea941f73d8dd85c71b24465964249a7a899084e87b3c8c94",
       "asset_count": 8,
-      "status": "processed_unchanged"
+      "status": "needs_review",
+      "date_events": 0,
+      "rule_events": 0,
+      "pending_date_events": 0,
+      "pending_rule_events": 0,
+      "review_items": 0,
+      "processed_at": "2026-12-14T08:43:23.223909+00:00"
     },
     {
       "municipality": "牛久市",
@@ -70,6 +76,14 @@
       "sha256": "244fbb8b3d8b264680948d7ce726b60d42471682383479fa3290a94b7ab9565e",
       "asset_count": 8,
       "status": "processed_unchanged"
+    },
+    {
+      "municipality": "小美玉市",
+      "page_url": "https://www.city.omitama.lg.jp/0013/info-0000012330-0.html",
+      "sha256": "347549eb727a85c258b8fb569e9c664aceab42ecd48e5614cd357fd2df8fa0e8",
+      "asset_count": 8,
+      "status": "error",
+      "error": "小川A: 月別カレンダー12か月を抽出できませんでした。未検出=[(2026, 4), (2026, 5), (2026, 6), (2026, 7), (2026, 8), (2026, 9), (2026, 10), (2026, 11), (2026, 12), (2027, 1), (2027, 2), (2027, 3)]"
     }
   ]
 }
