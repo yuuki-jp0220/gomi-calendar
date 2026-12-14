@@ -1,41 +1,41 @@
 {
-  "checked_at": "2026-12-13T10:46:21.820262+00:00",
+  "checked_at": "2026-12-14T08:32:42.559409+00:00",
   "sources": [
     {
       "municipality": "水戸市",
       "type": "official_calendar_index",
       "url": "https://www.city.mito.lg.jp/site/gomi/120306.html",
-      "note": "自治体公式サイトのごみ収集カレンダー案内。15分ごとの更新検知対象。収集日データの自動取込は別途実装が必要。",
+      "note": "自治体公式サイトのごみ収集カレンダー案内。毎日の更新検知対象。収集日データは自動抽出後、公式資料との照合が必要な項目を確認待ちに分離。",
       "status": 200,
       "final_url": "https://www.city.mito.lg.jp/site/gomi/120306.html",
       "content_type": "text/html; charset=UTF-8",
-      "last_modified": "Sun, 13 Dec 2026 10:02:25 GMT",
+      "last_modified": "Mon, 14 Dec 2026 08:02:35 GMT",
       "etag": null,
       "sha256": "9466fb8f4709aa17c2de816289b64d4e1a677fe70ea198b3b9ecb686d912bee2",
       "bytes": 35776,
       "check": "ok",
-      "checked_at": "2026-12-13T10:46:21.820262+00:00"
+      "checked_at": "2026-12-14T08:32:42.559409+00:00"
     },
     {
       "municipality": "日立市",
       "type": "official_calendar_index",
       "url": "https://www.city.hitachi.lg.jp/kurashi_tetsuzuki/gomi_recycle/1002242/1009431.html",
-      "note": "自治体公式サイトのごみ収集カレンダー案内。15分ごとの更新検知対象。収集日データの自動取込は別途実装が必要。",
+      "note": "自治体公式サイトのごみ収集カレンダー案内。毎日の更新検知対象。収集日データは自動抽出後、公式資料との照合が必要な項目を確認待ちに分離。",
       "status": 200,
       "final_url": "https://www.city.hitachi.lg.jp/kurashi_tetsuzuki/gomi_recycle/1002242/1009431.html",
       "content_type": "text/html",
-      "last_modified": "Sun, 13 Dec 2026 10:01:21 GMT",
-      "etag": "\"e5e2-6628101d550c5\"",
+      "last_modified": "Mon, 14 Dec 2026 08:01:18 GMT",
+      "etag": "\"e5e2-662937261703a\"",
       "sha256": "5f8e8ce158a4b89d6bd79633bfed3bd76ae5223033aa013436c15425d0a6be84",
       "bytes": 58850,
       "check": "ok",
-      "checked_at": "2026-12-13T10:46:21.820262+00:00"
+      "checked_at": "2026-12-14T08:32:42.559409+00:00"
     },
     {
       "municipality": "土浦市",
       "type": "official_calendar_index",
       "url": "https://www.city.tsuchiura.lg.jp/kurashi-tetsuzuki/gomi-recycle/wakekata-dashikata/shushubi/page005681.html",
-      "note": "自治体公式サイトのごみ収集カレンダー案内。15分ごとの更新検知対象。収集日データの自動取込は別途実装が必要。",
+      "note": "自治体公式サイトのごみ収集カレンダー案内。毎日の更新検知対象。収集日データは自動抽出後、公式資料との照合が必要な項目を確認待ちに分離。",
       "status": 200,
       "final_url": "https://www.city.tsuchiura.lg.jp/kurashi-tetsuzuki/gomi-recycle/wakekata-dashikata/shushubi/page005681.html",
       "content_type": "text/html",
@@ -44,13 +44,13 @@
       "sha256": "9cb4226b19b8265f0b148067cb99b3be4dd3fd45d146edc40e936b9dc4be3ece",
       "bytes": 24883,
       "check": "ok",
-      "checked_at": "2026-12-13T10:46:21.820262+00:00"
+      "checked_at": "2026-12-14T08:32:42.559409+00:00"
     },
     {
       "municipality": "取手市",
       "type": "official_calendar_index",
       "url": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "note": "自治体公式サイトのごみ収集カレンダー案内。15分ごとの更新検知対象。収集日データの自動取込は別途実装が必要。",
+      "note": "自治体公式サイトのごみ収集カレンダー案内。毎日の更新検知対象。収集日データは自動抽出後、公式資料との照合が必要な項目を確認待ちに分離。",
       "assets": [
         "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/documents/r8ab.pdf"
       ],
@@ -62,28 +62,28 @@
       "sha256": "e664cd17b5465ee95d5a38a1d7ad5841f3b21d971478d2749f686c51850d1277",
       "bytes": 26409,
       "check": "ok",
-      "checked_at": "2026-12-13T10:46:21.820262+00:00"
+      "checked_at": "2026-12-14T08:32:42.559409+00:00"
     },
     {
       "municipality": "龍ケ崎市",
       "type": "official_calendar_index",
       "url": "https://www.city.ryugasaki.ibaraki.jp/kurashi/kankyo/gomi/oshirase/gomisyuusyuukarennda.html",
-      "note": "自治体公式サイトのごみ収集カレンダー案内。15分ごとの更新検知対象。収集日データの自動取込は別途実装が必要。",
+      "note": "自治体公式サイトのごみ収集カレンダー案内。毎日の更新検知対象。収集日データは自動抽出後、公式資料との照合が必要な項目を確認待ちに分離。",
       "status": 200,
       "final_url": "https://www.city.ryugasaki.ibaraki.jp/kurashi/kankyo/gomi/oshirase/gomisyuusyuukarennda.html",
       "content_type": "text/html",
-      "last_modified": "Sat, 12 Dec 2026 15:00:45 GMT",
+      "last_modified": "Mon, 14 Dec 2026 06:02:21 GMT",
       "etag": null,
-      "sha256": "8c3ef4e5d1a25ef4461c9559a7c48a3698095a21b8e02f6421e9851dd126f7b3",
-      "bytes": 32769,
-      "check": "ok",
-      "checked_at": "2026-12-13T10:46:21.820262+00:00"
+      "sha256": "9e94e62570631403d63107e85396e513129b3f99452f128fb252a191cc1e719d",
+      "bytes": 32809,
+      "check": "changed",
+      "checked_at": "2026-12-14T08:32:42.559409+00:00"
     },
     {
       "municipality": "牛久市",
       "type": "official_calendar_index",
       "url": "https://www.city.ushiku.lg.jp/garbage.php?mode=area",
-      "note": "自治体公式サイトのごみ収集カレンダー案内。15分ごとの更新検知対象。収集日データの自動取込は別途実装が必要。",
+      "note": "自治体公式サイトのごみ収集カレンダー案内。毎日の更新検知対象。収集日データは自動抽出後、公式資料との照合が必要な項目を確認待ちに分離。",
       "status": 200,
       "final_url": "https://www.city.ushiku.lg.jp/garbage.php?mode=area",
       "content_type": "text/html; charset=UTF-8",
@@ -92,13 +92,13 @@
       "sha256": "0d6bc09d8897c81ab991c3ed3803d6a6b0ee860230c803c84940fd606c6c6593",
       "bytes": 11649,
       "check": "ok",
-      "checked_at": "2026-12-13T10:46:21.820262+00:00"
+      "checked_at": "2026-12-14T08:32:42.559409+00:00"
     },
     {
       "municipality": "つくば市",
       "type": "official_calendar_index",
       "url": "https://www.city.tsukuba.lg.jp/kurashi/recycle/1000820.html",
-      "note": "自治体公式サイトのごみ収集カレンダー案内。15分ごとの更新検知対象。収集日データの自動取込は別途実装が必要。",
+      "note": "自治体公式サイトのごみ収集カレンダー案内。毎日の更新検知対象。収集日データは自動抽出後、公式資料との照合が必要な項目を確認待ちに分離。",
       "status": 200,
       "final_url": "https://www.city.tsukuba.lg.jp/kurashi/recycle/1000820.html",
       "content_type": "text/html",
@@ -107,22 +107,22 @@
       "sha256": "c1f7e7944c895d84a43b3822638ffcbe34021e189599bd0b84cab1f13c3b17f9",
       "bytes": 71296,
       "check": "ok",
-      "checked_at": "2026-12-13T10:46:21.820262+00:00"
+      "checked_at": "2026-12-14T08:32:42.559409+00:00"
     },
     {
       "municipality": "鹿嶋市",
       "type": "official_calendar_index",
       "url": "https://www.city.kashima.ibaraki.jp/site/shinsei/83368.html",
-      "note": "自治体公式サイトのごみ収集カレンダー案内。15分ごとの更新検知対象。収集日データの自動取込は別途実装が必要。",
+      "note": "自治体公式サイトのごみ収集カレンダー案内。毎日の更新検知対象。収集日データは自動抽出後、公式資料との照合が必要な項目を確認待ちに分離。",
       "status": 200,
       "final_url": "https://www.city.kashima.ibaraki.jp/site/shinsei/83368.html",
       "content_type": "text/html",
-      "last_modified": "Sun, 13 Dec 2026 10:01:04 GMT",
+      "last_modified": "Mon, 14 Dec 2026 08:01:06 GMT",
       "etag": null,
       "sha256": "f11de1e66b8812b0a328070bae438044f05c1d636434a5c5e7b2f664ccce5374",
       "bytes": 25206,
       "check": "ok",
-      "checked_at": "2026-12-13T10:46:21.820262+00:00"
+      "checked_at": "2026-12-14T08:32:42.559409+00:00"
     },
     {
       "municipality": "守谷市",
@@ -132,18 +132,18 @@
       "status": 200,
       "final_url": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/index.html",
       "content_type": "text/html",
-      "last_modified": "Sun, 13 Dec 2026 09:00:34 GMT",
-      "etag": "\"6946-66280287e0371\"",
+      "last_modified": "Mon, 14 Dec 2026 08:00:35 GMT",
+      "etag": "\"6946-662936fced82d\"",
       "sha256": "70e41cfdba0878d947cfd237973f5698ba5166ca963bb5eac1fe771a0dd9cb58",
       "bytes": 26950,
       "check": "ok",
-      "checked_at": "2026-12-13T10:46:21.820262+00:00"
+      "checked_at": "2026-12-14T08:32:42.559409+00:00"
     },
     {
       "municipality": "茨城町",
       "type": "official_calendar_index",
       "url": "https://www.town.ibaraki.lg.jp/gyousei/kurashitetuduki/gomirisaikle/gomi/003836.html",
-      "note": "自治体公式サイトのごみ収集カレンダー案内。15分ごとの更新検知対象。収集日データの自動取込は別途実装が必要。",
+      "note": "自治体公式サイトのごみ収集カレンダー案内。毎日の更新検知対象。収集日データは自動抽出後、公式資料との照合が必要な項目を確認待ちに分離。",
       "status": 200,
       "final_url": "https://www.town.ibaraki.lg.jp/gyousei/kurashitetuduki/gomirisaikle/gomi/003836.html",
       "content_type": "text/html",
@@ -152,7 +152,29 @@
       "sha256": "f1f5844c4d69879ceb62250604430c9275a3cb9bab5d6221d8d2d1f423e1baaf",
       "bytes": 75719,
       "check": "ok",
-      "checked_at": "2026-12-13T10:46:21.820262+00:00"
+      "checked_at": "2026-12-14T08:32:42.559409+00:00"
+    },
+    {
+      "municipality": "小美玉市",
+      "type": "official_calendar_index",
+      "url": "https://www.city.omitama.lg.jp/0013/info-0000012330-0.html",
+      "assets": [
+        "https://www.city.omitama.lg.jp/manage/contents/upload/69a78a9cc28ae.pdf",
+        "https://www.city.omitama.lg.jp/manage/contents/upload/69a78aaca9f0f.pdf",
+        "https://www.city.omitama.lg.jp/manage/contents/upload/69a78ac763eae.pdf",
+        "https://www.city.omitama.lg.jp/manage/contents/upload/69a78afd2a0fb.pdf",
+        "https://www.city.omitama.lg.jp/manage/contents/upload/69a78b067165a.pdf"
+      ],
+      "note": "令和8年度公式カレンダー5地区（小川A・小川B・美野里A・美野里B・玉里）。PDFから自動抽出し、地区別候補を確認待ちへ登録。公式照合前の日付はカレンダーに公開しない。",
+      "status": 200,
+      "final_url": "https://www.city.omitama.lg.jp/0013/info-0000012330-0.html",
+      "content_type": "text/html",
+      "last_modified": null,
+      "etag": null,
+      "sha256": "8d4cef1c105f233677181661803daa3f954e27e04055c8fc8561ba28c8537070",
+      "bytes": 103594,
+      "check": "ok",
+      "checked_at": "2026-12-14T08:32:42.559409+00:00"
     }
   ]
 }
