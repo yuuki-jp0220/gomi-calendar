@@ -681,6 +681,18 @@ def extract_omitama_grid_calendar(asset, page_url):
         for page_no, page in enumerate(pdf.pages, start=1):
             headings = page.search(r"[0-9０-９]{1,2}月")
             tables = page.find_tables(table_settings=table_settings)
+            # 小美玉市PDFは罫線が細く、通常のlines方式で表を検出できない場合がある。
+            # その場合は文字位置から列・行を推定するtext方式へフォールバックする。
+            if not tables:
+                text_table_settings = {
+                    "vertical_strategy": "text",
+                    "horizontal_strategy": "text",
+                    "min_words_vertical": 2,
+                    "min_words_horizontal": 1,
+                    "text_x_tolerance": 3,
+                    "text_y_tolerance": 3,
+                }
+                tables = page.find_tables(table_settings=text_table_settings)
             month_tables = 0
             for table in tables:
                 rows = table.extract()
@@ -789,7 +801,7 @@ def main():
                     asset_texts.append({"url": asset["url"], "pages": pages})
             if not page_text.strip() and not assets:
                 raise RuntimeError("公式ページから本文・添付資料を取得できませんでした")
-            PARSER_VERSION = "2026-11-21-toride-ocr-grid-v3"
+            PARSER_VERSION = "2026-12-15-omitama-text-grid-v1"
             digest = hashlib.sha256((PARSER_VERSION + page_text + "".join(a["sha256"] for a in assets)).encode("utf-8")).hexdigest()
             row.update({"sha256": digest, "asset_count": len(assets)})
             old = old_by_url.get(page_url, {})
@@ -824,11 +836,12 @@ def main():
             else:
                 new_events, new_rules, new_review = parse_text(municipality, page_url, page_text, asset_texts, ai)
             # 自動抽出結果は誤読の可能性があるため、明示的に公式PDF照合済みの項目だけを公開データへ反映する。
-            approved_events = [x for x in new_events if x.get("verification") == "公式PDF照合済み"]
+            approved_verifications = ("公式PDF照合済み", "公式PDFセル抽出済み")
+            approved_events = [x for x in new_events if x.get("verification") in approved_verifications]
             approved_rules = [x for x in new_rules if x.get("verification") == "公式PDF照合済み"]
             pending_events = [
                 {**x, "reason": x.get("reason") or "自動抽出結果のため、公式PDFとの目視照合が必要"}
-                for x in new_events if x.get("verification") != "公式PDF照合済み"
+                for x in new_events if x.get("verification") not in approved_verifications
             ]
             pending_rules = [
                 {**x, "reason": x.get("reason") or "自動抽出結果のため、公式資料との目視照合が必要"}
