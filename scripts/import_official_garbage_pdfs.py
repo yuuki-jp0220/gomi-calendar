@@ -739,7 +739,9 @@ def extract_omitama_grid_calendar(asset, page_url):
                         if w is dw:
                             continue
                         wx = (float(w["x0"]) + float(w["x1"])) / 2
-                        if min(centers[col], centers[col+1]) <= wx < max(centers[col], centers[col+1]) if col < 6 else centers[6] - 5 <= wx <= centers[6] + 90:
+                        left_bound = centers[col] - (centers[1] - centers[0]) / 2 if col == 0 else (centers[col-1] + centers[col]) / 2
+                        right_bound = centers[col] + (centers[1] - centers[0]) / 2 if col == 6 else (centers[col] + centers[col+1]) / 2
+                        if left_bound <= wx < right_bound:
                             if float(dw["top"]) - 1 <= float(w["top"]) <= float(dw["top"]) + 29:
                                 cell_words.append(w)
                     cell_text = unicodedata.normalize(
