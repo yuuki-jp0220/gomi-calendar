@@ -646,7 +646,7 @@ def parse_text(municipality, page_url, page_text, asset_texts, ai):
 
 
 def extract_omitama_grid_calendar(asset, page_url):
-    """小美玉市の公式PDFを月別カレンダーのセル単位で抽出する。"""
+    """小美玉市PDFの文字座標から月別カレンダーの各日セルを抽出する。"""
     import unicodedata
 
     district = district_for_source(asset["url"])
@@ -654,120 +654,129 @@ def extract_omitama_grid_calendar(asset, page_url):
         raise RuntimeError("小美玉市の地区をPDF名から特定できません")
 
     category_patterns = [
-        ("燃やすごみ", "燃やすごみ"),
-        ("ペットボトル", "ペットボトル"),
-        ("カン・金属", "カン・金属"),
-        ("無色ビン", "無色ビン"),
-        ("茶色ビン", "茶色ビン"),
-        ("その他ビン", "その他ビン"),
-        ("古紙", "古紙"),
+        ("蛍光灯・電球・乾電池", "蛍光灯・電球・乾電池"),
         ("古布・紙パック", "古布・紙パック"),
         ("ガラス・陶磁器", "ガラス・陶磁器"),
-        ("蛍光灯・電球・乾電池", "蛍光灯・電球・乾電池"),
+        ("カン・金属", "カン・金属"),
+        ("ペットボトル", "ペットボトル"),
+        ("その他ビン", "その他ビン"),
+        ("無色ビン", "無色ビン"),
+        ("茶色ビン", "茶色ビン"),
+        ("燃やすごみ", "燃やすごみ"),
         ("粗大ごみ", "粗大ごみ（要予約）"),
+        ("古紙", "古紙"),
     ]
-    found_months = set()
-    events = []
-    table_settings = {
-        "vertical_strategy": "lines",
-        "horizontal_strategy": "lines",
-        "snap_tolerance": 4,
-        "join_tolerance": 4,
-        "intersection_tolerance": 5,
-        "edge_min_length": 12,
-    }
+    expected_months = {(2026, m) for m in range(4, 13)} | {(2027, m) for m in range(1, 4)}
+    found_months, events = set(), []
+    weekdays = {"日", "月", "火", "水", "木", "金", "土"}
 
     with pdfplumber.open(asset["path"]) as pdf:
         for page_no, page in enumerate(pdf.pages, start=1):
+            words = page.extract_words(x_tolerance=1, y_tolerance=2, keep_blank_chars=False)
             headings = page.search(r"[0-9０-９]{1,2}月")
-            tables = page.find_tables(table_settings=table_settings)
-            # 小美玉市PDFは罫線が細く、通常のlines方式で表を検出できない場合がある。
-            # その場合は文字位置から列・行を推定するtext方式へフォールバックする。
-            if not tables:
-                text_table_settings = {
-                    "vertical_strategy": "text",
-                    "horizontal_strategy": "text",
-                    "min_words_vertical": 2,
-                    "min_words_horizontal": 1,
-                    "text_x_tolerance": 3,
-                    "text_y_tolerance": 3,
-                }
-                tables = page.find_tables(table_settings=text_table_settings)
-            month_tables = 0
-            for table in tables:
-                rows = table.extract()
-                if not rows or len(rows) < 2:
-                    continue
-                header = [unicodedata.normalize("NFKC", str(x or "")).strip() for x in rows[0]]
-                header_text = "".join(header)
-                if not all(day in header_text for day in ["日", "月", "火", "水", "木", "金", "土"]):
-                    continue
+            page_events = 0
 
-                x0, top, x1, bottom = table.bbox
-                nearby = [
-                    h for h in headings
-                    if h["bottom"] <= top + 1
-                    and 0 <= top - h["bottom"] <= 38
-                    and abs(h["x0"] - x0) <= 28
-                ]
-                if not nearby:
+            for heading in headings:
+                heading_text = unicodedata.normalize("NFKC", heading["text"])
+                mm = re.search(r"(\d{1,2})月", heading_text)
+                if not mm:
                     continue
-                heading = min(nearby, key=lambda h: top - h["bottom"])
-                month_text = unicodedata.normalize("NFKC", heading["text"])
-                month_match = re.search(r"(\d{1,2})月", month_text)
-                if not month_match:
-                    continue
-                month = int(month_match.group(1))
-                year = 2026 if month >= 4 else 2027
+                month = int(mm.group(1))
                 if month < 1 or month > 12:
                     continue
+                year = 2026 if month >= 4 else 2027
+                hx = float(heading["x0"])
+                hy = float(heading["bottom"])
+
+                # 月見出しの直下にある「日〜土」の7列見出しを座標で特定する。
+                header_candidates = {}
+                for w in words:
+                    txt = unicodedata.normalize("NFKC", w["text"]).strip()
+                    if txt not in weekdays or not (hy <= w["top"] <= hy + 65):
+                        continue
+                    cx = (float(w["x0"]) + float(w["x1"])) / 2
+                    if hx - 5 <= cx <= hx + 700:
+                        key = round(float(w["top"]) / 3) * 3
+                        header_candidates.setdefault(key, []).append((cx, txt, w))
+                valid_rows = []
+                for row_y, items in header_candidates.items():
+                    by_day = {}
+                    for cx, txt, w in items:
+                        by_day.setdefault(txt, []).append((cx, w))
+                    if all(day in by_day for day in weekdays):
+                        chosen = [min(by_day[day], key=lambda z: z[1]["top"])[0] for day in ["日","月","火","水","木","金","土"]]
+                        if len(chosen) == 7 and sorted(chosen) == chosen:
+                            valid_rows.append((row_y, chosen))
+                if not valid_rows:
+                    continue
+                header_y, centers = min(valid_rows, key=lambda z: abs(z[0] - (hy + 25)))
                 found_months.add((year, month))
-                month_tables += 1
 
-                for row in rows[1:]:
-                    for cell in row:
-                        if not cell:
-                            continue
-                        cell_text = unicodedata.normalize("NFKC", str(cell))
-                        date_match = re.search(r"(?<!\d)([1-9]|[12]\d|3[01])(?!\d)", cell_text)
-                        if not date_match:
-                            continue
-                        day = int(date_match.group(1))
-                        try:
-                            date_value = datetime(year, month, day).date().isoformat()
-                        except ValueError:
-                            continue
-                        for pattern, category in category_patterns:
-                            if pattern in cell_text:
-                                events.append({
-                                    "municipality": "小美玉市",
-                                    "district": district,
-                                    "type": category,
-                                    "date": date_value,
-                                    "note": "令和8年度公式PDFの同一カレンダーセルから抽出",
-                                    "source_page": page_url,
-                                    "source_asset": asset["url"],
-                                    "source_page_number": page_no,
-                                    "verification": "公式PDFセル抽出済み",
-                                    "engine": "pdfplumber-grid-cell-v1",
-                                    "confidence": 1.0,
-                                })
+                # その月見出しより下、同じ6列幅の範囲にある日付と品目を対応づける。
+                next_heading_y = min(
+                    [float(h["top"]) for h in headings
+                     if float(h["top"]) > hy + 5
+                     and abs(float(h["x0"]) - hx) < 35] or [header_y + 290]
+                )
+                grid_words = [
+                    w for w in words
+                    if header_y + 8 <= float(w["top"]) < min(next_heading_y, header_y + 300)
+                    and centers[0] - 35 <= (float(w["x0"]) + float(w["x1"])) / 2 <= centers[-1] + 35
+                ]
+                date_words = []
+                for w in grid_words:
+                    txt = unicodedata.normalize("NFKC", w["text"]).strip()
+                    if re.fullmatch(r"(?:[1-9]|[12][0-9]|3[01])", txt):
+                        date_words.append(w)
 
-            print("Omitama PDF:", district, "page", page_no, "tables", month_tables)
+                for dw in date_words:
+                    day = int(unicodedata.normalize("NFKC", dw["text"]))
+                    cx = (float(dw["x0"]) + float(dw["x1"])) / 2
+                    col = min(range(7), key=lambda i: abs(centers[i] - cx))
+                    # 日付数字の直下、同じ曜日列内にある品目文字だけを読む。
+                    cell_words = []
+                    for w in grid_words:
+                        if w is dw:
+                            continue
+                        wx = (float(w["x0"]) + float(w["x1"])) / 2
+                        if min(centers[col], centers[col+1]) <= wx < max(centers[col], centers[col+1]) if col < 6 else centers[6] - 5 <= wx <= centers[6] + 90:
+                            if float(dw["top"]) - 1 <= float(w["top"]) <= float(dw["top"]) + 29:
+                                cell_words.append(w)
+                    cell_text = unicodedata.normalize(
+                        "NFKC",
+                        "".join(x["text"] for x in sorted(cell_words, key=lambda z: (z["top"], z["x0"])))
+                    )
+                    try:
+                        date_value = datetime(year, month, day).date().isoformat()
+                    except ValueError:
+                        continue
+                    for pattern, category in category_patterns:
+                        if pattern in cell_text:
+                            events.append({
+                                "municipality": "小美玉市",
+                                "district": district,
+                                "type": category,
+                                "date": date_value,
+                                "note": "令和8年度公式PDFの文字座標から同一日セルを抽出",
+                                "source_page": page_url,
+                                "source_asset": asset["url"],
+                                "source_page_number": page_no,
+                                "verification": "公式PDFセル抽出済み",
+                                "engine": "pdfplumber-word-coordinate-v2",
+                                "confidence": 1.0,
+                            })
+                            page_events += 1
+            print("Omitama PDF:", district, "page", page_no, "events", page_events)
 
-    expected_months = {(y, m) for y, m in [(2026, m) for m in range(4, 13)] + [(2027, m) for m in range(1, 4)]}
     if found_months != expected_months:
         missing = sorted(expected_months - found_months)
         raise RuntimeError(f"{district}: 月別カレンダー12か月を抽出できませんでした。未検出={missing}")
+    unique = {}
+    for item in events:
+        unique[(item["date"], item["type"])] = item
+    events = list(unique.values())
     if len(events) < 70:
         raise RuntimeError(f"{district}: 抽出件数が少なすぎます ({len(events)}件)")
-    keys = [(x["date"], x["type"]) for x in events]
-    if len(keys) != len(set(keys)):
-        # 同じ日に同じ品目が重複した場合はセル内の重複として除去する。
-        unique = {}
-        for item in events:
-            unique[(item["date"], item["type"])] = item
-        events = list(unique.values())
     return events, []
 
 def main():
