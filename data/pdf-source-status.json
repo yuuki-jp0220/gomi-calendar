@@ -45,13 +45,14 @@
       "page_url": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
       "sha256": "618ccf95d430941ecc7885177284332ab18ffd5c2d285e5d693c2d9177822e66",
       "asset_count": 7,
-      "status": "needs_review",
-      "date_events": 0,
+      "status": "processed",
+      "date_events": 164,
       "rule_events": 0,
       "pending_date_events": 0,
       "pending_rule_events": 0,
-      "review_items": 2,
-      "processed_at": "2026-12-16T09:01:35.923632+00:00"
+      "review_items": 0,
+      "processed_at": "2026-12-16T09:01:35.923632+00:00",
+      "note": "既存の公式PDF照合済み164件を保持。抽出器更新による誤った確認待ち化を復旧。"
     },
     {
       "municipality": "龍ケ崎市",
