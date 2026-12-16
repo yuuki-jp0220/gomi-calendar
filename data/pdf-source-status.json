@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T09:02:55.543095+00:00",
+  "checked_at": "2026-12-16T12:22:35.247640+00:00",
   "pdfs": [
     {
       "municipality": "水戸市",
@@ -12,7 +12,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 1,
-      "processed_at": "2026-12-16T08:59:06.812764+00:00"
+      "processed_at": "2026-12-16T12:19:31.818186+00:00"
     },
     {
       "municipality": "日立市",
@@ -25,7 +25,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 8,
-      "processed_at": "2026-12-16T08:59:46.716355+00:00"
+      "processed_at": "2026-12-16T12:20:04.302987+00:00"
     },
     {
       "municipality": "土浦市",
@@ -38,21 +38,14 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-16T08:59:51.367686+00:00"
+      "processed_at": "2026-12-16T12:20:08.852327+00:00"
     },
     {
       "municipality": "取手市",
       "page_url": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
       "sha256": "618ccf95d430941ecc7885177284332ab18ffd5c2d285e5d693c2d9177822e66",
       "asset_count": 7,
-      "status": "processed",
-      "date_events": 164,
-      "rule_events": 0,
-      "pending_date_events": 0,
-      "pending_rule_events": 0,
-      "review_items": 0,
-      "processed_at": "2026-12-16T09:01:35.923632+00:00",
-      "note": "既存の公式PDF照合済み164件を保持。抽出器更新による誤った確認待ち化を復旧。"
+      "status": "processed_unchanged"
     },
     {
       "municipality": "龍ケ崎市",
@@ -65,7 +58,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-16T09:01:43.586720+00:00"
+      "processed_at": "2026-12-16T12:21:29.965659+00:00"
     },
     {
       "municipality": "牛久市",
@@ -78,7 +71,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-16T09:01:46.888919+00:00"
+      "processed_at": "2026-12-16T12:21:32.475322+00:00"
     },
     {
       "municipality": "つくば市",
@@ -91,7 +84,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-16T09:02:17.307517+00:00"
+      "processed_at": "2026-12-16T12:21:55.853060+00:00"
     },
     {
       "municipality": "鹿嶋市",
@@ -104,7 +97,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-16T09:02:32.558349+00:00"
+      "processed_at": "2026-12-16T12:22:09.953316+00:00"
     },
     {
       "municipality": "守谷市",
@@ -117,7 +110,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-16T09:02:41.821484+00:00"
+      "processed_at": "2026-12-16T12:22:16.603734+00:00"
     },
     {
       "municipality": "茨城町",
@@ -130,15 +123,20 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-16T09:02:48.122920+00:00"
+      "processed_at": "2026-12-16T12:22:24.373628+00:00"
     },
     {
       "municipality": "小美玉市",
       "page_url": "https://www.city.omitama.lg.jp/0013/info-0000012330-0.html",
       "sha256": "ab6a29d3232cf082006765acec8fc0c78d57bd0fb5557ef1c585720bd793b865",
       "asset_count": 8,
-      "status": "error",
-      "error": "小川A: 月別カレンダー12か月を抽出できませんでした。未検出=[(2026, 4), (2026, 5), (2026, 6), (2026, 7), (2026, 8), (2026, 9), (2026, 10), (2026, 11), (2026, 12), (2027, 1), (2027, 2), (2027, 3)]"
+      "status": "processed",
+      "date_events": 1318,
+      "rule_events": 0,
+      "pending_date_events": 0,
+      "pending_rule_events": 0,
+      "review_items": 0,
+      "processed_at": "2026-12-16T12:22:35.247312+00:00"
     }
   ]
 }
