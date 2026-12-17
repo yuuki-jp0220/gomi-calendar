@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T12:22:35.247640+00:00",
+  "checked_at": "2026-12-17T01:03:16.567965+00:00",
   "pdfs": [
     {
       "municipality": "水戸市",
@@ -12,7 +12,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 1,
-      "processed_at": "2026-12-16T12:19:31.818186+00:00"
+      "processed_at": "2026-12-17T01:00:31.595940+00:00"
     },
     {
       "municipality": "日立市",
@@ -25,7 +25,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 8,
-      "processed_at": "2026-12-16T12:20:04.302987+00:00"
+      "processed_at": "2026-12-17T01:01:04.695076+00:00"
     },
     {
       "municipality": "土浦市",
@@ -38,7 +38,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-16T12:20:08.852327+00:00"
+      "processed_at": "2026-12-17T01:01:08.399392+00:00"
     },
     {
       "municipality": "取手市",
@@ -50,7 +50,7 @@
     {
       "municipality": "龍ケ崎市",
       "page_url": "https://www.city.ryugasaki.ibaraki.jp/kurashi/kankyo/gomi/oshirase/gomisyuusyuukarennda.html",
-      "sha256": "a019484380ba7f684de100782d6677fc02d099efc7ede53011d75ec69e8ca406",
+      "sha256": "a2763254c58e638bb0eff485c01f51ac7cdec1d9909a114c6e77f4dfd94f3319",
       "asset_count": 8,
       "status": "needs_review",
       "date_events": 0,
@@ -58,7 +58,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-16T12:21:29.965659+00:00"
+      "processed_at": "2026-12-17T01:02:20.034296+00:00"
     },
     {
       "municipality": "牛久市",
@@ -71,7 +71,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-16T12:21:32.475322+00:00"
+      "processed_at": "2026-12-17T01:02:22.251287+00:00"
     },
     {
       "municipality": "つくば市",
@@ -84,7 +84,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-16T12:21:55.853060+00:00"
+      "processed_at": "2026-12-17T01:02:43.385381+00:00"
     },
     {
       "municipality": "鹿嶋市",
@@ -97,7 +97,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-16T12:22:09.953316+00:00"
+      "processed_at": "2026-12-17T01:02:56.497422+00:00"
     },
     {
       "municipality": "守谷市",
@@ -110,12 +110,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-16T12:22:16.603734+00:00"
+      "processed_at": "2026-12-17T01:03:02.715647+00:00"
     },
     {
       "municipality": "茨城町",
       "page_url": "https://www.town.ibaraki.lg.jp/gyousei/kurashitetuduki/gomirisaikle/gomi/003836.html",
-      "sha256": "2f4660cb44ba9a880e5db5269b40c9983963b03bd201dca1bfafd9ce1a9955f3",
+      "sha256": "9ce1781700e7d1ed81eb7de6f24db9fd658af09acbdf8d0808ef2d1741860a35",
       "asset_count": 8,
       "status": "needs_review",
       "date_events": 0,
@@ -123,20 +123,14 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-16T12:22:24.373628+00:00"
+      "processed_at": "2026-12-17T01:03:10.626533+00:00"
     },
     {
       "municipality": "小美玉市",
       "page_url": "https://www.city.omitama.lg.jp/0013/info-0000012330-0.html",
       "sha256": "ab6a29d3232cf082006765acec8fc0c78d57bd0fb5557ef1c585720bd793b865",
       "asset_count": 8,
-      "status": "processed",
-      "date_events": 1318,
-      "rule_events": 0,
-      "pending_date_events": 0,
-      "pending_rule_events": 0,
-      "review_items": 0,
-      "processed_at": "2026-12-16T12:22:35.247312+00:00"
+      "status": "processed_unchanged"
     }
   ]
 }
