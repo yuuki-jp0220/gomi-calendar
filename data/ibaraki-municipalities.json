@@ -114,10 +114,23 @@
     {
       "name": "日立市",
       "official_site": "https://www.city.hitachi.lg.jp/",
-      "calendar_status": "公式カレンダー掲載確認",
+      "calendar_status": "令和8年度豊浦学区の収集日データ登録（他学区は未登録）",
       "calendar_source": null,
       "calendar_page": "https://www.city.hitachi.lg.jp/kurashi_tetsuzuki/gomi_recycle/1002242/1009431.html",
-      "verified_on": "2026-11-20"
+      "verified_on": "2026-12-18",
+      "official_calendars": [
+        {
+          "district": "豊浦学区",
+          "label": "令和8年度 豊浦学区ごみカレンダー PDF",
+          "url": "https://www.city.hitachi.lg.jp/_res/projects/default_project/_page_/001/009/431/r8.01_toyoura.pdf"
+        }
+      ],
+      "district_areas": [
+        {
+          "district": "豊浦学区",
+          "towns": []
+        }
+      ]
     },
     {
       "name": "土浦市",
@@ -789,14 +802,18 @@
     {
       "name": "北茨城市",
       "official_site": "https://www.city.kitaibaraki.lg.jp/",
-      "calendar_status": "未確認",
-      "calendar_source": null
+      "calendar_status": "公式ごみ案内ページ確認（日付データ未登録）",
+      "calendar_source": null,
+      "calendar_page": "https://www.city.kitaibaraki.lg.jp/docs/2026012600029/",
+      "verified_on": "2026-12-18"
     },
     {
       "name": "笠間市",
       "official_site": "https://www.city.kasama.lg.jp/",
-      "calendar_status": "未確認",
-      "calendar_source": null
+      "calendar_status": "公式ごみ案内ページ確認（日付データ未登録）",
+      "calendar_source": null,
+      "calendar_page": "https://www.city.kasama.lg.jp/page/page009577.html",
+      "verified_on": "2026-12-18"
     },
     {
       "name": "取手市",
@@ -855,8 +872,10 @@
     {
       "name": "潮来市",
       "official_site": "https://www.city.itako.lg.jp/",
-      "calendar_status": "未確認",
-      "calendar_source": null
+      "calendar_status": "公式ごみ案内ページ確認（日付データ未登録）",
+      "calendar_source": null,
+      "calendar_page": "https://www.city.itako.lg.jp/page/page001332.html",
+      "verified_on": "2026-12-18"
     },
     {
       "name": "守谷市",
@@ -885,14 +904,18 @@
     {
       "name": "筑西市",
       "official_site": "https://www.city.chikusei.lg.jp/",
-      "calendar_status": "未確認",
-      "calendar_source": null
+      "calendar_status": "公式カレンダー案内確認（日付データ未登録）",
+      "calendar_source": null,
+      "calendar_page": "https://www.city.chikusei.lg.jp/kurashi-tetsuzuki/garbage-recycling/garbage/garbage-calendar/",
+      "verified_on": "2026-12-18"
     },
     {
       "name": "坂東市",
       "official_site": "https://www.city.bando.lg.jp/",
-      "calendar_status": "未確認",
-      "calendar_source": null
+      "calendar_status": "公式ごみ案内ページ確認（日付データ未登録）",
+      "calendar_source": null,
+      "calendar_page": "https://www.city.bando.lg.jp/page/page000257.html",
+      "verified_on": "2026-12-18"
     },
     {
       "name": "稲敷市",
@@ -921,10 +944,27 @@
     {
       "name": "神栖市",
       "official_site": "https://www.city.kamisu.ibaraki.jp/",
-      "calendar_status": "公式収集日・地区別カレンダー確認",
+      "calendar_status": "令和8年度 神栖地域・地区別6の収集日データ登録（他地区は未登録）",
       "calendar_source": null,
-      "calendar_page": "https://www.city.kamisu.ibaraki.jp/living/gomi/1000956/1000957/index.html",
-      "verified_on": "2026-12-12"
+      "calendar_page": "https://www.city.kamisu.ibaraki.jp/living/gomi/1000956/1000957/1000963.html",
+      "verified_on": "2026-12-18",
+      "official_calendars": [
+        {
+          "district": "神栖地域 地区別6",
+          "label": "2026年度 神栖地域・地区別6 ごみ収集カレンダー PDF",
+          "url": "https://www.city.kamisu.ibaraki.jp/_res/projects/default_project/_page_/001/000/963/r8k06.pdf"
+        }
+      ],
+      "district_areas": [
+        {
+          "district": "神栖地域 地区別6",
+          "towns": [
+            "神栖1・2丁目",
+            "平泉東1・2丁目",
+            "平泉東3丁目の一部"
+          ]
+        }
+      ]
     },
     {
       "name": "行方市",
@@ -937,8 +977,10 @@
     {
       "name": "鉾田市",
       "official_site": "https://www.city.hokota.lg.jp/",
-      "calendar_status": "未確認",
-      "calendar_source": null
+      "calendar_status": "公式ごみ案内ページ確認（日付データ未登録）",
+      "calendar_source": null,
+      "calendar_page": "https://www.city.hokota.lg.jp/page/page004091.html",
+      "verified_on": "2026-12-18"
     },
     {
       "name": "つくばみらい市",
@@ -1078,8 +1120,10 @@
     {
       "name": "大洗町",
       "official_site": "https://www.town.oarai.lg.jp/",
-      "calendar_status": "未確認",
-      "calendar_source": null
+      "calendar_status": "公式カレンダー案内確認（日付データ未登録）",
+      "calendar_source": null,
+      "calendar_page": "https://www.town.oarai.lg.jp/cat1/gomi-cat1/gomi/12473/",
+      "verified_on": "2026-12-18"
     },
     {
       "name": "城里町",
@@ -1124,8 +1168,10 @@
     {
       "name": "河内町",
       "official_site": "https://www.town.ibaraki-kawachi.lg.jp/",
-      "calendar_status": "未確認",
-      "calendar_source": null
+      "calendar_status": "公式広報資料確認（通年カレンダー・日付データ未登録）",
+      "calendar_source": null,
+      "calendar_page": "https://www.town.ibaraki-kawachi.lg.jp/data/doc/1756708938_doc_11_0.pdf",
+      "verified_on": "2026-12-18"
     },
     {
       "name": "八千代町",
@@ -1146,8 +1192,10 @@
     {
       "name": "境町",
       "official_site": "https://www.town.sakai.ibaraki.jp/",
-      "calendar_status": "未確認",
-      "calendar_source": null
+      "calendar_status": "公式カレンダー案内確認（日付データ未登録）",
+      "calendar_source": null,
+      "calendar_page": "https://www.town.ibaraki-sakai.lg.jp/page/page004194.html",
+      "verified_on": "2026-12-18"
     },
     {
       "name": "利根町",
