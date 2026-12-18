@@ -397,8 +397,7 @@ def extract_toride_grid_calendar(asset, municipality, page_url, ocr):
                     if hys[0] < grid_top - 2 or hys[-1] - hys[0] < 45:
                         continue
 
-                    year = fiscal_year + (1 if month <= 3 else 0)
-                    month_events = 0
+                    year = fiscal_year + (1 if month <= 3 else 0)                    month_events = 0
                     for row_index in range(1, len(hys) - 1):
                         y_top, y_bottom = hys[row_index], hys[row_index + 1]
                         for col in range(7):
@@ -797,8 +796,7 @@ def extract_mito_grid_calendar(asset, page_url):
         raise RuntimeError("水戸市カレンダーの地区番号を特定できません")
     district = "カレンダー" + district_ids[asset_id]
     expected = {(2026,m) for m in range(4,13)} | {(2027,m) for m in range(1,4)}
-    found, events = set(), []
-    weekdays = ["日","月","火","水","木","金","土"]
+    found, events = set(), []    weekdays = ["日","月","火","水","木","金","土"]
     norm = lambda x: unicodedata.normalize("NFKC", clean(x)).replace(" ", "")
     category_map = [
         (("燃える",), "燃えるごみ"),
@@ -811,17 +809,32 @@ def extract_mito_grid_calendar(asset, page_url):
     with pdfplumber.open(str(asset["path"])) as pdf:
         for page_no, page in enumerate(pdf.pages, start=1):
             words = page.extract_words(x_tolerance=1, y_tolerance=2, keep_blank_chars=False)
-            headings = page.search(r"(?:令和[８8]年)?\s*[0-9０-９]{1,2}\s*月")
-            # pdfplumberのsearchが見出しを拾えないPDF向けに、文字枠から「数字 + 月」を補完する。
+            # 水戸市PDFの見出しは「令和8年 4 月 April」のように年・月が分割される。
+            # 年号まで含む正規表現だとPDF内の文字分割状態によって一部の月しか拾えないため、
+            # 月数字＋「月」だけを検索し、座標は月見出し位置から取得する。
+            headings = page.search(r"([0-9０-９]{1,2})\\s*月")
+            # searchで拾えない場合は文字枠も確認する（「4月」が1つの文字枠の場合を含む）。
             if len(headings) < 12:
                 for month_word in words:
-                    if norm(month_word.get("text", "")) != "月":
+                    token = norm(month_word.get("text", ""))
+                    inline = re.search(r"(?:令和[0-9]{1,2}年)?([1-9]|1[0-2])月", token)
+                    if inline:
+                        month = int(inline.group(1))
+                        headings.append({
+                            "text": str(month) + "月",
+                            "x0": float(month_word["x0"]),
+                            "x1": float(month_word["x1"]),
+                            "top": float(month_word["top"]),
+                            "bottom": float(month_word["bottom"]),
+                        })
+                        continue
+                    if token != "月":
                         continue
                     nearby_numbers = [
                         w for w in words
                         if re.fullmatch(r"(?:[1-9]|1[0-2])", norm(w.get("text", "")))
-                        and abs(float(w["top"]) - float(month_word["top"])) <= 4
-                        and 0 <= float(month_word["x0"]) - float(w["x1"]) <= 24
+                        and abs(float(w["top"]) - float(month_word["top"])) <= 5
+                        and 0 <= float(month_word["x0"]) - float(w["x1"]) <= 40
                     ]
                     for number_word in nearby_numbers:
                         headings.append({
