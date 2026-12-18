@@ -182,6 +182,8 @@ $("loadFavorites").onclick=()=>{
    buttons=(a?'<button class="tab" type="button" data-fav-open="'+escapeHtml(f.name)+'" data-fav-district="A面地区">A面</button>':"")+(b?' <button class="tab" type="button" data-fav-open="'+escapeHtml(f.name)+'" data-fav-district="B面地区">B面</button>':"");
   }else if(f.pref==="茨城県"&&f.name==="小美玉市"&&municipality){
    buttons=(municipality.district_areas||[]).map(g=>'<button class="tab" type="button" data-fav-open="'+escapeHtml(f.name)+'" data-fav-district="'+escapeHtml(g.district)+'">'+escapeHtml(g.district)+'</button>').join(" ");
+  }else if(f.pref==="茨城県"&&f.name==="結城市"&&municipality){
+   buttons=(municipality.collection_groups||[]).map(g=>'<button class="tab" type="button" data-fav-open="'+escapeHtml(f.name)+'" data-fav-district="'+escapeHtml(g.name)+'">'+escapeHtml(g.name)+'</button>').join(" ");
   }else if(count||ruleCount){
    buttons='<button class="tab" type="button" data-fav-open="'+escapeHtml(f.name)+'">カレンダー表示</button>';
   }
