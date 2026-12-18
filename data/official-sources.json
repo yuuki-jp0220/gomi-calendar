@@ -152,5 +152,71 @@
     "type": "official_calendar_index",
     "url": "https://www.town.tone.ibaraki.jp/kurashi/seikastukankyou/gomi/page006848.html",
     "note": "2026年度ごみ収集カレンダー。地域別PDF複数あり、2026年4月16日訂正情報を反映して照合後に登録。"
+  },
+  {
+    "municipality": "古河市",
+    "type": "official_calendar_index",
+    "url": "https://www.city.ibaraki-koga.lg.jp/soshiki/kankyo/4/798.html",
+    "note": "令和8年4月～令和9年3月の古河地区ごみカレンダー（月水金・火木土）。他地区の公式資料は別途確認。"
+  },
+  {
+    "municipality": "結城市",
+    "type": "official_calendar_index",
+    "url": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
+    "note": "令和8年度かんきょうカレンダー。北東・北西・南東・南西・絹川上山川・山川江川の地区別PDF。"
+  },
+  {
+    "municipality": "高萩市",
+    "type": "official_calendar_index",
+    "url": "https://www.city.takahagi.ibaraki.jp/kurashi/gomi_recycle/page008062.html",
+    "note": "令和8年4月から使用する地区番号1～8の収集曜日表とPDF。"
+  },
+  {
+    "municipality": "つくばみらい市",
+    "type": "official_calendar_index",
+    "url": "https://www.city.tsukubamirai.lg.jp/jyumin/gomi-kankyou-doubutsu/rule-calendar/page000030.html",
+    "note": "令和8年度ごみ・資源物収集カレンダー。住所別地区PDF。"
+  },
+  {
+    "municipality": "神栖市",
+    "type": "official_calendar_index",
+    "url": "https://www.city.kamisu.ibaraki.jp/living/gomi/1000956/1000957/index.html",
+    "note": "神栖地域・波崎地域の公式地区別収集日案内。地区ごとに2026年度カレンダーあり。"
+  },
+  {
+    "municipality": "美浦村",
+    "type": "official_calendar_index",
+    "url": "https://www.vill.miho.lg.jp/kurashi-kankyou/kankyou-bika/gomisyori/gomi-calener/page015444.html",
+    "note": "令和8年度ごみの出し方カレンダー公式PDF。"
+  },
+  {
+    "municipality": "阿見町",
+    "type": "official_calendar_index",
+    "url": "https://www.town.ami.lg.jp/0000000324.html",
+    "note": "令和8年度ごみ収集カレンダー。朝日中・阿見中・竹来中学校区別PDF。"
+  },
+  {
+    "municipality": "城里町",
+    "type": "official_calendar_index",
+    "url": "https://www.town.shirosato.lg.jp/kurashi/kankyou-gomi-rycycle/gomi-rycycle/page004334.html",
+    "note": "令和8年度常北・桂・七会地区ごみ収集日程表PDF。"
+  },
+  {
+    "municipality": "五霞町",
+    "type": "official_calendar_index",
+    "url": "https://www.town.goka.lg.jp/kurashi-machi-shigoto/kurashi/kurashi-tetsuzuki/sumai-kankyou/gomi/page006298.html",
+    "note": "令和8年度版ごみ収集カレンダー（2026年4月～2027年3月）。"
+  },
+  {
+    "municipality": "那珂市",
+    "type": "official_calendar_index",
+    "url": "https://www.city.naka.lg.jp/page/page006206.html",
+    "note": "令和8年度資源物収集日程表は神崎・額田・菅谷福田・五台・戸多・芳野・木崎・瓜連地区別。可燃ごみは地区別曜日表。"
+  },
+  {
+    "municipality": "筑西市",
+    "type": "official_calendar_index",
+    "url": "https://www.city.chikusei.lg.jp/kurashi-tetsuzuki/garbage-recycling/garbage/garbage-calendar/",
+    "note": "地区別（下館・関城・明野・協和）の公式ごみ収集日程と令和8年度カレンダー。"
   }
 ]
