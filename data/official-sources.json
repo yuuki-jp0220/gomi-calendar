@@ -3,7 +3,27 @@
     "municipality": "水戸市",
     "type": "official_calendar_index",
     "url": "https://www.city.mito.lg.jp/site/gomi/120306.html",
-    "note": "自治体公式サイトのごみ収集カレンダー案内。毎日の更新検知対象。収集日データは自動抽出後、公式資料との照合が必要な項目を確認待ちに分離。"
+    "note": "水戸市公式令和8年度ごみ収集カレンダー18種類。町名別対応を登録済み。日付・品目のデータ化は各PDFとの照合後に行う。",
+    "assets": [
+      "https://www.city.mito.lg.jp/uploaded/attachment/64831.pdf",
+      "https://www.city.mito.lg.jp/uploaded/attachment/64833.pdf",
+      "https://www.city.mito.lg.jp/uploaded/attachment/64834.pdf",
+      "https://www.city.mito.lg.jp/uploaded/attachment/64835.pdf",
+      "https://www.city.mito.lg.jp/uploaded/attachment/64837.pdf",
+      "https://www.city.mito.lg.jp/uploaded/attachment/64838.pdf",
+      "https://www.city.mito.lg.jp/uploaded/attachment/64839.pdf",
+      "https://www.city.mito.lg.jp/uploaded/attachment/64840.pdf",
+      "https://www.city.mito.lg.jp/uploaded/attachment/64841.pdf",
+      "https://www.city.mito.lg.jp/uploaded/attachment/64842.pdf",
+      "https://www.city.mito.lg.jp/uploaded/attachment/64843.pdf",
+      "https://www.city.mito.lg.jp/uploaded/attachment/64844.pdf",
+      "https://www.city.mito.lg.jp/uploaded/attachment/64846.pdf",
+      "https://www.city.mito.lg.jp/uploaded/attachment/64847.pdf",
+      "https://www.city.mito.lg.jp/uploaded/attachment/64848.pdf",
+      "https://www.city.mito.lg.jp/uploaded/attachment/64849.pdf",
+      "https://www.city.mito.lg.jp/uploaded/attachment/64850.pdf",
+      "https://www.city.mito.lg.jp/uploaded/attachment/64851.pdf"
+    ]
   },
   {
     "municipality": "日立市",
