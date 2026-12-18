@@ -908,9 +908,13 @@ def main():
     mito_ids = ["64831","64833","64834","64835","64837","64838","64839","64840","64841","64842","64843","64844","64846","64847","64848","64849","64850","64851"]
     mito_start = (mito_batch - 1) * 3
     mito_selected = set(mito_ids[mito_start:mito_start + 3])
-    status_rows = [x for x in old_status.get("pdfs", []) if not (x.get("municipality") == "水戸市" and int(x.get("batch", 0) or 0) == mito_batch)]
-    if mito_batch == 1:
-        status_rows = [x for x in status_rows if not (x.get("municipality") == "水戸市" and not x.get("batch"))]
+    status_rows = [
+        x for x in old_status.get("pdfs", [])
+        if x.get("municipality") == "水戸市" and int(x.get("batch", 0) or 0) != mito_batch
+        and (x.get("batch") or mito_batch != 1)
+    ]
+    if mito_only:
+        status_rows.extend(x for x in old_status.get("pdfs", []) if x.get("municipality") != "水戸市")
     existing = read_json(OUTPUT, {"events": [], "rules": [], "review_items": []})
     events = list(existing.get("events", []))
     rules = list(existing.get("rules", []))
