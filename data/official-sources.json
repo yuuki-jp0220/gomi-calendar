@@ -74,5 +74,17 @@
       "https://www.city.omitama.lg.jp/manage/contents/upload/69a78b067165a.pdf"
     ],
     "note": "令和8年度公式カレンダー5地区（小川A・小川B・美野里A・美野里B・玉里）。PDFから自動抽出し、地区別候補を確認待ちへ登録。公式照合前の日付はカレンダーに公開しない。"
+  },
+  {
+    "municipality": "境町",
+    "type": "official_calendar_index",
+    "url": "https://www.town.ibaraki-sakai.lg.jp/page/page004194.html",
+    "note": "令和8年10月～令和9年3月の地区別家庭ごみ収集日程表。公式ページに地区別PDFと収集曜日表あり。日付データはPDF照合後に登録する。"
+  },
+  {
+    "municipality": "行方市",
+    "type": "official_calendar_index",
+    "url": "https://www.city.namegata.ibaraki.jp/purpose/ippan/gomi-recycling/page014097.html",
+    "note": "令和8年度ごみカレンダー。麻生・北浦・玉造の3地区別公式PDF。日付データはPDF照合後に登録する。"
   }
 ]
