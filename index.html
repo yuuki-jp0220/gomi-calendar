@@ -50,7 +50,6 @@ footer{max-width:980px;margin:0 auto;padding:0 14px 30px;color:var(--muted);font
 </section>
 <section id="calendar" class="hidden">
 <div class="row" style="justify-content:flex-end;margin:0 0 -6px"><button id="loadFavorites" class="small-action" type="button">★ お気に入り</button></div>
-<div class="card"><div class="row" style="justify-content:space-between;align-items:center"><div><b>茨城県一括カレンダー</b><small class="muted">公式照合済みの収集日を市町村横断で表示</small></div><button id="ibarakiAll" type="button">県内一括表示</button></div></div>
 <div id="favoritesPanel" class="card hidden"><h3>お気に入りの地域</h3><div id="calendarFavorites" class="results"></div></div>
 <div class="card">
 <div class="row" style="justify-content:space-between"><button id="prev">‹ 前月</button><b id="month"></b><button id="next">翌月 ›</button></div>
@@ -195,15 +194,6 @@ $("loadFavorites").onclick=()=>{
   panel.classList.add("hidden");
  });
 };
-function chooseIbarakiAll(){
- const selected=importedCollectionEvents.filter(e=>isOfficiallyVerified(e)&&e.municipality&&ibarakiMunicipalities.some(m=>m.name===e.municipality)&&/^\\d{4}-\\d{2}-\\d{2}$/.test(e.date||"")&&!!e.type);
- const cities=[...new Set(selected.map(e=>e.municipality))].sort((a,b)=>a.localeCompare(b,"ja"));
- active={pref:"茨城県",city:"茨城県一括",courseName:"県内全域"};
- events=selected.map(e=>({date:e.date,summary:e.type,description:"市町村："+e.municipality+(e.district?" ／ 地区："+e.district:"")+(e.note?" ／ "+e.note:""),source:e.source_asset||e.source_page,verification:e.verification,municipality:e.municipality,district:e.district}));
- $("selectedArea").textContent="茨城県一括 ／ 44市町村中 "+cities.length+"市町村に日付データあり ／ 公式照合済み "+selected.length+"件";
- $("importedRules").innerHTML='<span class="muted">県内一括表示では市町村ごとの定期ルールをまとめていません。地域別に選択すると確認できます。</span>';
- document.querySelector('[data-tab="calendar"]').click();month=new Date();month.setDate(1);picked=new Date();picked.setHours(0,0,0,0);drawCalendar();
-}
 function chooseImported(municipality,district=""){
  const cityData=ibarakiMunicipalities.find(x=>x.name===municipality)||null;
  const groupDef=cityData?.collection_groups?.find(g=>g.name===district);
@@ -288,7 +278,6 @@ function showUpcoming(){
  $("upcoming").innerHTML='<p class="muted">'+range+' の収集予定</p>'+(a.length?a.map(e=>'<div class="item"><span>'+new Date(e.date+"T00:00:00").toLocaleDateString("ja-JP",{month:"numeric",day:"numeric"})+'</span><span>'+wasteDot(e.summary)+'<b class="day-event-name">'+escapeHtml(displayWasteType(e.summary))+'</b>'+(e.municipality?'<small class="muted"><br>'+escapeHtml(e.municipality)+(e.district?" ／ "+escapeHtml(e.district):"")+"</small>":"")+"</span></div>").join(""):'<span class="muted">この期間に登録された収集予定はありません。</span>');
 }
 $("prev").onclick=()=>{month.setMonth(month.getMonth()-1);drawCalendar()};$("next").onclick=()=>{month.setMonth(month.getMonth()+1);drawCalendar()};
-$("ibarakiAll").onclick=chooseIbarakiAll;
 document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("on",x===b));["search","calendar","manual"].forEach(id=>$(id).classList.toggle("hidden",id!==b.dataset.tab));if(b.dataset.tab==="calendar")drawCalendar()});
 function saveManual(){localStorage.setItem("gomiManualV2",JSON.stringify(manual));renderManual();drawCalendar()}
 function renderManual(){$("manualList").innerHTML=manual.length?manual.slice().sort((a,b)=>a.date.localeCompare(b.date)).map((x,i)=>'<div class="item"><span>'+escapeHtml(x.date+"　"+x.name)+(x.memo?"<small class=muted><br>"+escapeHtml(x.memo)+"</small>":"")+'</span><button data-del="'+i+'" class="tab">削除</button></div>').join(""):'<p class="muted">手動予定はありません。</p>';$("manualList").querySelectorAll("[data-del]").forEach(b=>b.onclick=()=>{manual.splice(Number(b.dataset.del),1);saveManual()})}
