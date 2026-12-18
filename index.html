@@ -115,7 +115,7 @@ async function loadIbarakiMunicipalities(){
  }catch(e){$("loadState").textContent="データ読み込み失敗："+e.message+"（ページを再読み込みしてください）";console.warn("茨城県の自治体一覧を読み込めませんでした",e)}
 }
 function isOfficiallyVerified(item){
- return ["公式PDF照合済み","公式PDFセル抽出済み","結城市公式令和8年度カレンダーの黄色表示を照合","結城市公式令和8年度PDF照合済み"].includes(item?.verification);
+ return ["公式PDF照合済み","公式PDFセル抽出済み","公式PDF目視照合済み","結城市公式令和8年度カレンダーの黄色表示を照合","結城市公式令和8年度PDF照合済み"].includes(item?.verification);
 }
 function hasCalendarData(municipality,district=""){
  const hasDate=importedCollectionEvents.some(e=>isOfficiallyVerified(e)&&e.municipality===municipality&&(!district||e.district===district)&&/^\d{4}-\d{2}-\d{2}$/.test(e.date||"")&&!!e.type);
