@@ -9,7 +9,10 @@
     "municipality": "日立市",
     "type": "official_calendar_index",
     "url": "https://www.city.hitachi.lg.jp/kurashi_tetsuzuki/gomi_recycle/1002242/1009431.html",
-    "note": "自治体公式サイトのごみ収集カレンダー案内。毎日の更新検知対象。収集日データは自動抽出後、公式資料との照合が必要な項目を確認待ちに分離。"
+    "note": "自治体公式サイトのごみ収集カレンダー案内。毎日の更新検知対象。収集日データは自動抽出後、公式資料との照合が必要な項目を確認待ちに分離。",
+    "assets": [
+      "https://www.city.hitachi.lg.jp/_res/projects/default_project/_page_/001/009/431/r8.01_toyoura.pdf"
+    ]
   },
   {
     "municipality": "土浦市",
@@ -181,7 +184,10 @@
     "municipality": "神栖市",
     "type": "official_calendar_index",
     "url": "https://www.city.kamisu.ibaraki.jp/living/gomi/1000956/1000957/index.html",
-    "note": "神栖地域・波崎地域の公式地区別収集日案内。地区ごとに2026年度カレンダーあり。"
+    "note": "神栖地域・波崎地域の公式地区別収集日案内。地区ごとに2026年度カレンダーあり。",
+    "assets": [
+      "https://www.city.kamisu.ibaraki.jp/_res/projects/default_project/_page_/001/000/963/r8k06.pdf"
+    ]
   },
   {
     "municipality": "美浦村",
