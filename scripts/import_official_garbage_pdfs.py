@@ -851,7 +851,8 @@ def extract_mito_grid_calendar(asset, page_url):
                     cx = (float(w["x0"])+float(w["x1"]))/2
                     if hx - 20 <= cx <= hx + 620:
                         weekday_items.append((float(w["top"]), cx, wd))
-                # 行の文字枠はPDF内で数ポイントずれるため、固定3pt丸めではなく近接位置で束ねる。
+                # 左右2列の月間表が同じ高さに並ぶため、曜日行をY座標で束ねた後、
+                # 「日」が再登場する位置で左右それぞれ7曜日に分割する。
                 rows = []
                 for item in sorted(weekday_items, key=lambda z: z[0]):
                     target = next((r for r in rows if abs(item[0] - sum(x[0] for x in r)/len(r)) <= 4.5), None)
@@ -862,17 +863,30 @@ def extract_mito_grid_calendar(asset, page_url):
                 valid = []
                 for items in rows:
                     y = sum(x[0] for x in items) / len(items)
-                    centers=[]
-                    for d in weekdays:
-                        matches=[x for _,x,wd in items if wd==d]
-                        if not matches: break
-                        centers.append(sum(matches)/len(matches))
-                    if len(centers)==7 and centers==sorted(centers):
-                        valid.append((y,centers))
+                    ordered = sorted(items, key=lambda z: z[1])
+                    segments = []
+                    current = []
+                    seen_weekdays = set()
+                    for item in ordered:
+                        if item[2] in seen_weekdays:
+                            if len(current) == 7:
+                                segments.append(current)
+                            current = [item]
+                            seen_weekdays = {item[2]}
+                        else:
+                            current.append(item)
+                            seen_weekdays.add(item[2])
+                    if len(current) == 7:
+                        segments.append(current)
+                    for segment in segments:
+                        if [x[2] for x in segment] == weekdays:
+                            centers = [x[1] for x in segment]
+                            valid.append((y, centers))
                 print("Mito month row candidates:", asset_id, month, len(weekday_items), len(valid))
                 if not valid:
                     continue
-                header_y, centers=min(valid,key=lambda z:abs(z[0]-(hy+20)))
+                # 月見出しの左端に近い曜日列を選び、隣の月の曜日を混ぜない。
+                header_y, centers=min(valid,key=lambda z: (abs(z[0]-(hy+20)), abs(z[1][0]-hx)))
                 found.add((year,month))
                 spacing=(centers[-1]-centers[0])/6
                 bounds=[centers[0]-spacing/2]+[(centers[i]+centers[i+1])/2 for i in range(6)]+[centers[-1]+spacing/2]
