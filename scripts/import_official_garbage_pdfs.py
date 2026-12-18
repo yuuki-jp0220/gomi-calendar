@@ -1,5 +1,6 @@
 import hashlib
 import json
+import os
 import re
 import time
 from datetime import datetime, timezone
@@ -70,7 +71,7 @@ def read_json(path, default):
 def clean(value):
     return re.sub(r"\s+", " ", str(value or "")).strip()
 
-def fetch_page_assets(url, extra_asset_urls=None):
+def fetch_page_assets(url, extra_asset_urls=None, only_explicit=False):
     ASSET_DIR.mkdir(parents=True, exist_ok=True)
     session = requests.Session()
     session.headers.update(HEADERS)
@@ -102,7 +103,8 @@ def fetch_page_assets(url, extra_asset_urls=None):
     ordered_links = list(links.items())
     explicit = [(u, label) for u, label in ordered_links if u in {urljoin(url, x) for x in (extra_asset_urls or [])}]
     remaining = [(u, label) for u, label in ordered_links if u not in {x[0] for x in explicit}]
-    for asset_url, label in (explicit + remaining)[:MAX_ASSETS_PER_PAGE]:
+    candidates = explicit if only_explicit else (explicit + remaining)
+    for asset_url, label in candidates[:MAX_ASSETS_PER_PAGE]:
         try:
             r = session.get(asset_url, timeout=40)
             r.raise_for_status()
@@ -900,12 +902,19 @@ def extract_mito_grid_calendar(asset, page_url):
 def main():
     sources = read_json(SOURCES, [])
     old_status = read_json(STATUS, {"pdfs": []})
-    old_by_url = {x.get("page_url"): x for x in old_status.get("pdfs", [])}
+    old_by_url = {x.get("page_url"): x for x in old_status.get("pdfs", []) if not x.get("batch")}
+    mito_batch = max(1, min(6, int(os.getenv("MITO_BATCH", "1"))))
+    mito_only = os.getenv("MITO_ONLY", "0") == "1"
+    mito_ids = ["64831","64833","64834","64835","64837","64838","64839","64840","64841","64842","64843","64844","64846","64847","64848","64849","64850","64851"]
+    mito_start = (mito_batch - 1) * 3
+    mito_selected = set(mito_ids[mito_start:mito_start + 3])
+    status_rows = [x for x in old_status.get("pdfs", []) if not (x.get("municipality") == "水戸市" and int(x.get("batch", 0) or 0) == mito_batch)]
+    if mito_batch == 1:
+        status_rows = [x for x in status_rows if not (x.get("municipality") == "水戸市" and not x.get("batch"))]
     existing = read_json(OUTPUT, {"events": [], "rules": [], "review_items": []})
     events = list(existing.get("events", []))
     rules = list(existing.get("rules", []))
     review_items = list(existing.get("review_items", []))
-    status_rows = []
     ocr = RapidOCR()
     ai = GarbageBuiltInAI()
 
@@ -914,10 +923,16 @@ def main():
         page_url = source.get("url", "")
         if not municipality or not page_url:
             continue
+        if mito_only and municipality != "水戸市":
+            continue
         row = {"municipality": municipality, "page_url": page_url}
         assets = []
         try:
-            page_text, assets = fetch_page_assets(page_url, source.get("assets", []))
+            source_assets = source.get("assets", [])
+            if municipality == "水戸市":
+                source_assets = [u for u in source_assets if Path(urlparse(u).path).stem in mito_selected]
+                row["batch"] = mito_batch
+            page_text, assets = fetch_page_assets(page_url, source_assets, only_explicit=(municipality == "水戸市"))
             linked_calendar_text = fetch_linked_calendar_text(page_url)
             if linked_calendar_text:
                 page_text = page_text + "\n" + linked_calendar_text
@@ -928,10 +943,10 @@ def main():
                     asset_texts.append({"url": asset["url"], "pages": pages})
             if not page_text.strip() and not assets:
                 raise RuntimeError("公式ページから本文・添付資料を取得できませんでした")
-            PARSER_VERSION = "2026-12-18-mito-grid-cell-v1"
-            digest = hashlib.sha256((PARSER_VERSION + page_text + "".join(a["sha256"] for a in assets)).encode("utf-8")).hexdigest()
+            PARSER_VERSION = "2026-12-19-mito-batch-v2"
+            digest = hashlib.sha256((PARSER_VERSION + str(mito_batch if municipality == "水戸市" else "all") + page_text + "".join(a["sha256"] for a in assets)).encode("utf-8")).hexdigest()
             row.update({"sha256": digest, "asset_count": len(assets)})
-            old = old_by_url.get(page_url, {})
+            old = next((x for x in old_status.get("pdfs", []) if x.get("page_url") == page_url and (x.get("batch") == mito_batch if municipality == "水戸市" else not x.get("batch"))), {})
             if old.get("sha256") == digest and old.get("status") in ("processed", "processed_unchanged"):
                 row["status"] = "processed_unchanged"
                 status_rows.append(row)
@@ -957,9 +972,9 @@ def main():
                         new_events.extend(grid_events)
                         new_review.extend(grid_review)
                         districts_found.add(grid_events[0]["district"] if grid_events else "")
-                expected_districts = {"カレンダー" + str(i) for i in range(1, 19)}
+                expected_districts = {"カレンダー" + str(i) for i in range(mito_start + 1, mito_start + 4)}
                 if districts_found != expected_districts:
-                    raise RuntimeError(f"水戸市の18地区PDFが揃っていません: {sorted(districts_found)}")
+                    raise RuntimeError(f"水戸市バッチ{mito_batch}のPDFが揃っていません: {sorted(districts_found)}")
             elif municipality == "小美玉市":
                 # 小美玉市は5地区それぞれの公式PDFを、月・曜日・日付の表セル単位で抽出する。
                 new_events, new_rules, new_review = [], [], []
@@ -987,11 +1002,19 @@ def main():
                 {**x, "reason": x.get("reason") or "自動抽出結果のため、公式資料との目視照合が必要"}
                 for x in new_rules if x.get("verification") != "公式PDF照合済み"
             ]
-            review_items = [x for x in review_items if x.get("source_page") != page_url] + new_review + pending_events + pending_rules
+            if municipality == "水戸市":
+                batch_districts = {"カレンダー" + str(i) for i in range(mito_start + 1, mito_start + 4)}
+                review_items = [x for x in review_items if not (x.get("source_page") == page_url and x.get("district") in batch_districts)] + new_review + pending_events + pending_rules
+            else:
+                review_items = [x for x in review_items if x.get("source_page") != page_url] + new_review + pending_events + pending_rules
 
             if approved_events or approved_rules:
-                events = [x for x in events if x.get("source_page") != page_url or x.get("verification") in ("公式PDF目視照合済み", "公式テキスト版照合済み")] + approved_events
-                rules = [x for x in rules if x.get("source_page") != page_url or x.get("verification") in ("公式PDF目視照合済み", "公式テキスト版照合済み")] + approved_rules
+                if municipality == "水戸市":
+                    events = [x for x in events if not (x.get("source_page") == page_url and x.get("district") in batch_districts)] + approved_events
+                    rules = [x for x in rules if not (x.get("source_page") == page_url and x.get("district") in batch_districts)] + approved_rules
+                else:
+                    events = [x for x in events if x.get("source_page") != page_url or x.get("verification") in ("公式PDF目視照合済み", "公式テキスト版照合済み")] + approved_events
+                    rules = [x for x in rules if x.get("source_page") != page_url or x.get("verification") in ("公式PDF目視照合済み", "公式テキスト版照合済み")] + approved_rules
                 row_status = "processed"
             else:
                 # 変更後の資料から確定日を得られない場合、古い日付を公開し続けない。
