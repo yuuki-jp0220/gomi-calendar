@@ -880,10 +880,28 @@
     {
       "name": "守谷市",
       "official_site": "https://www.city.moriya.ibaraki.jp/",
-      "calendar_status": "公式カレンダー掲載確認",
+      "calendar_status": "令和8年度公式月別テキスト版の日付を登録（粗大ごみは予約制のため通常日付データから除外）",
       "calendar_source": null,
-      "calendar_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060.html",
-      "verified_on": "2026-11-20"
+      "calendar_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/index.html",
+      "verified_on": "2026-12-18",
+      "official_calendars": [
+        {
+          "district": "公式テキスト版",
+          "label": "2026年度 もりやクリーンカレンダー（PDF）",
+          "url": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf"
+        },
+        {
+          "district": "公式テキスト版",
+          "label": "2026年度 月別テキスト版",
+          "url": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/index.html"
+        }
+      ],
+      "district_areas": [
+        {
+          "district": "公式テキスト版",
+          "towns": []
+        }
+      ]
     },
     {
       "name": "常陸大宮市",
