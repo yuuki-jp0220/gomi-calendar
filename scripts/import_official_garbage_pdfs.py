@@ -813,7 +813,7 @@ def extract_mito_grid_calendar(asset, page_url):
             words = page.extract_words(x_tolerance=1, y_tolerance=2, keep_blank_chars=False)
             headings = page.search(r"(?:令和[８8]年)?\s*[0-9０-９]{1,2}\s*月")
             # pdfplumberのsearchが見出しを拾えないPDF向けに、文字枠から「数字 + 月」を補完する。
-            if not headings:
+            if len(headings) < 12:
                 for month_word in words:
                     if norm(month_word.get("text", "")) != "月":
                         continue
@@ -1092,7 +1092,7 @@ def main():
         "review_count": len(review_items),
         "review_items": review_items,
     }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print("Imported events:", len(events), "rules:", len(rules), "review:", len(review_items))
+    print("Mito-only importer finished. Imported events:", len(events), "rules:", len(rules), "review:", len(review_items))
 
 if __name__ == "__main__":
     main()
