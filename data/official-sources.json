@@ -218,5 +218,17 @@
     "type": "official_calendar_index",
     "url": "https://www.city.chikusei.lg.jp/kurashi-tetsuzuki/garbage-recycling/garbage/garbage-calendar/",
     "note": "地区別（下館・関城・明野・協和）の公式ごみ収集日程と令和8年度カレンダー。"
+  },
+  {
+    "municipality": "常総市",
+    "type": "official_calendar_index",
+    "url": "https://www.city.joso.lg.jp/kurashi_gyousei/kurashi/gomi_kankyou/recycle/homegomi/mitsukaido/mitsukaido_calendar.html",
+    "note": "令和8年度水海道地区ごみ・資源物収集カレンダー。市公式の地区区分表から石下地区等の別カレンダーも確認する。"
+  },
+  {
+    "municipality": "大子町",
+    "type": "official_calendar_index",
+    "url": "https://www.town.daigo.ibaraki.jp/data/doc/1772602314_doc_39_0.pdf",
+    "note": "令和8年度ごみ分別収集日割り表（町公式PDF）。地域別の収集曜日と祝日収集日を掲載。"
   }
 ]
