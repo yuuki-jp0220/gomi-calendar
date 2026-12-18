@@ -224,14 +224,14 @@ function drawCalendar(){
  let html=jpDays.map(d=>'<div class="weekday">'+d+'</div>').join("");
  const all=allEvents();
  for(let i=0;i<42;i++){const d=new Date(start);d.setDate(start.getDate()+i);const key=dateKey(d),items=all.filter(e=>e.date===key);
- html+='<div class="day '+(d.getMonth()!==month.getMonth()?"out ":"")+(key===dateKey(new Date())?"today":"")+'" data-date="'+key+'"><span class="num">'+d.getDate()+'</span>'+items.slice(0,3).map(e=>'<span class="event">'+escapeHtml(displayWasteType(e.summary))+'</span>').join("")+(items.length>3?'<span class="event">+'+(items.length-3)+'</span>':"")+'</div>';
+ html+='<div class="day '+(d.getMonth()!==month.getMonth()?"out ":"")+(key===dateKey(new Date())?"today":"")+'" data-date="'+key+'"><span class="num">'+d.getDate()+'</span>'+items.slice(0,3).map(e=>'<span class="event">'+escapeHtml(e.municipality?(e.municipality.replace(/[市町村]$/,"")+" "+displayWasteType(e.summary)):displayWasteType(e.summary))+'</span>').join("")+(items.length>3?'<span class="event">+'+(items.length-3)+'</span>':"")+'</div>';
  }
  $("calGrid").innerHTML=html;$("calGrid").querySelectorAll("[data-date]").forEach(el=>el.onclick=()=>{picked=new Date(el.dataset.date+"T00:00:00");showDay()});showDay();showNextTwoDays();showUpcoming();
 }
 function showDay(){
  const key=dateKey(picked),items=allEvents().filter(e=>e.date===key);
  $("dayTitle").textContent=formatLongDate(picked);
- $("dayEvents").innerHTML=items.length?items.map(e=>'<div class="item"><span>'+wasteDot(e.summary)+'<b class="day-event-name">'+escapeHtml(displayWasteType(e.summary))+'</b>'+(e.source?'<br><a href="'+escapeHtml(e.source)+'" target="_blank" rel="noopener">出典PDF</a>':"")+(e.verification?'<br><span class="type-note">※念のためPDFをご確認ください</span>':"")+'</span>'+(e.manual?'<span class="pill">手動</span>':"")+'</div>').join(""):'<span class="muted">登録された収集予定はありません（未収録・不明期間の場合もあります）。</span>';
+ $("dayEvents").innerHTML=items.length?items.map(e=>'<div class="item"><span>'+wasteDot(e.summary)+'<b class="day-event-name">'+escapeHtml(displayWasteType(e.summary))+'</b>'+(e.municipality?'<small class="muted"><br>'+escapeHtml(e.municipality)+(e.district?" ／ "+escapeHtml(e.district):"")+"</small>":"")+(e.source?'<br><a href="'+escapeHtml(e.source)+'" target="_blank" rel="noopener">出典PDF</a>':"")+(e.verification?'<br><span class="type-note">※念のためPDFをご確認ください</span>':"")+'</span>'+(e.manual?'<span class="pill">手動</span>':"")+'</div>').join(""):'<span class="muted">登録された収集予定はありません（未収録・不明期間の場合もあります）。</span>';
 }
 function japaneseHolidaySet(year){
  const set=new Set(),add=(m,d)=>set.add(dateKey(new Date(year,m-1,d)));
@@ -265,7 +265,7 @@ function showNextTwoDays(){
   if(!items.length)continue;
   const label=offset===1?"明日のゴミ":"明後日のゴミ";
   const dateLabel=d.toLocaleDateString("ja-JP",{month:"numeric",day:"numeric",weekday:"short"});
-  blocks.push('<div class="nearby-card"><h4>'+label+'（'+dateLabel+'）</h4>'+items.map(e=>'<div class="nearby-event">'+wasteDot(e.summary)+escapeHtml(displayWasteType(e.summary))+'</div>').join("")+'</div>');
+  blocks.push('<div class="nearby-card"><h4>'+label+'（'+dateLabel+'）</h4>'+items.map(e=>'<div class="nearby-event">'+wasteDot(e.summary)+(e.municipality?escapeHtml(e.municipality.replace(/[市町村]$/,"")+" "):"")+escapeHtml(displayWasteType(e.summary))+'</div>').join("")+'</div>');
  }
  $("nearbyDays").innerHTML=blocks.join("");
 }
@@ -285,7 +285,7 @@ function showUpcoming(){
  end=new Date(start);end.setDate(start.getDate()+(shiftToNextWeek?4:5-weekday));
  const a=allEvents().filter(e=>{const d=new Date(e.date+"T00:00:00");return d>=start&&d<=end}).sort((x,y)=>x.date.localeCompare(y.date));
  const range=start.toLocaleDateString("ja-JP",{month:"numeric",day:"numeric"})+"〜"+end.toLocaleDateString("ja-JP",{month:"numeric",day:"numeric"});
- $("upcoming").innerHTML='<p class="muted">'+range+' の収集予定</p>'+(a.length?a.map(e=>'<div class="item"><span>'+new Date(e.date+"T00:00:00").toLocaleDateString("ja-JP",{month:"numeric",day:"numeric"})+'</span><span>'+wasteDot(e.summary)+'<b class="day-event-name">'+escapeHtml(displayWasteType(e.summary))+'</b></span></div>').join(""):'<span class="muted">この期間に登録された収集予定はありません。</span>');
+ $("upcoming").innerHTML='<p class="muted">'+range+' の収集予定</p>'+(a.length?a.map(e=>'<div class="item"><span>'+new Date(e.date+"T00:00:00").toLocaleDateString("ja-JP",{month:"numeric",day:"numeric"})+'</span><span>'+wasteDot(e.summary)+'<b class="day-event-name">'+escapeHtml(displayWasteType(e.summary))+'</b>'+(e.municipality?'<small class="muted"><br>'+escapeHtml(e.municipality)+(e.district?" ／ "+escapeHtml(e.district):"")+"</small>":"")+"</span></div>").join(""):'<span class="muted">この期間に登録された収集予定はありません。</span>');
 }
 $("prev").onclick=()=>{month.setMonth(month.getMonth()-1);drawCalendar()};$("next").onclick=()=>{month.setMonth(month.getMonth()+1);drawCalendar()};
 $("ibarakiAll").onclick=chooseIbarakiAll;
