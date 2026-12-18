@@ -1018,14 +1018,24 @@ def main():
                 row_status = "processed"
             else:
                 # 変更後の資料から確定日を得られない場合、古い日付を公開し続けない。
-                events = [
-                    ({**x, "verification": "更新確認待ち"} if x.get("source_page") == page_url and x.get("verification") not in ("公式PDF目視照合済み", "公式テキスト版照合済み") else x)
-                    for x in events
-                ]
-                rules = [
-                    ({**x, "verification": "更新確認待ち"} if x.get("source_page") == page_url else x)
-                    for x in rules
-                ]
+                if municipality == "水戸市":
+                    events = [
+                        ({**x, "verification": "更新確認待ち"} if x.get("source_page") == page_url and x.get("district") in batch_districts and x.get("verification") not in ("公式PDF目視照合済み", "公式テキスト版照合済み") else x)
+                        for x in events
+                    ]
+                    rules = [
+                        ({**x, "verification": "更新確認待ち"} if x.get("source_page") == page_url and x.get("district") in batch_districts else x)
+                        for x in rules
+                    ]
+                else:
+                    events = [
+                        ({**x, "verification": "更新確認待ち"} if x.get("source_page") == page_url and x.get("verification") not in ("公式PDF目視照合済み", "公式テキスト版照合済み") else x)
+                        for x in events
+                    ]
+                    rules = [
+                        ({**x, "verification": "更新確認待ち"} if x.get("source_page") == page_url else x)
+                        for x in rules
+                    ]
                 row_status = "needs_review"
 
             row.update({
