@@ -1,6 +1,6 @@
 {
   "updated_at": "2026-12-18T00:00:00+09:00",
-  "count": 2713,
+  "count": 3007,
   "events": [
     {
       "municipality": "取手市",
@@ -31835,6 +31835,2946 @@
       "source_asset": "https://www.city.kamisu.ibaraki.jp/_res/projects/default_project/_page_/001/000/963/r8k06.pdf",
       "verification": "公式PDF目視照合済み",
       "note": "公式ページの収集曜日表と令和8年度地区別6公式PDFを照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-04-01",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008309.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-04-03",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008309.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-04-06",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008309.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-04-07",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008309.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-04-08",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008309.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-04-10",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008309.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-04-13",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008309.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-04-14",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008309.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-04-15",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008309.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-04-17",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008309.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-04-20",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008309.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-04-21",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008309.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-04-22",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008309.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-04-24",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008309.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-04-27",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008309.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-04-28",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008309.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-04-29",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008309.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-05-01",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008347.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-05-04",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008347.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-05-05",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008347.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-05-06",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008347.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-05-08",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008347.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-05-11",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008347.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-05-12",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008347.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-05-13",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008347.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-05-15",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008347.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-05-18",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008347.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-05-19",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008347.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-05-20",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008347.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-05-22",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008347.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-05-25",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008347.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-05-26",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008347.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-05-27",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008347.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-05-29",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008347.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-06-01",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008466.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-06-02",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008466.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-06-03",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008466.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-06-05",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008466.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-06-08",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008466.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-06-09",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008466.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-06-10",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008466.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-06-12",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008466.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-06-15",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008466.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-06-16",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008466.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-06-17",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008466.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-06-19",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008466.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-06-22",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008466.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-06-23",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008466.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-06-24",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008466.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-06-26",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008466.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-06-29",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008466.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-06-30",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008466.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-07-01",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008467.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-07-03",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008467.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-07-06",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008467.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-07-07",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008467.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-07-08",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008467.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-07-10",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008467.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-07-13",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008467.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-07-14",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008467.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-07-15",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008467.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-07-17",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008467.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-07-20",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008467.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-07-21",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008467.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-07-22",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008467.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-07-24",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008467.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-07-27",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008467.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-07-28",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008467.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-07-29",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008467.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-07-31",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008467.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-08-03",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008468.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-08-04",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008468.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-08-05",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008468.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-08-07",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008468.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-08-10",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008468.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-08-11",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008468.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-08-12",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008468.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-08-14",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008468.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-08-17",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008468.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-08-18",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008468.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-08-19",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008468.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-08-21",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008468.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-08-24",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008468.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-08-25",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008468.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-08-26",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008468.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-08-28",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008468.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-08-31",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008468.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-09-01",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008469.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-09-02",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008469.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-09-04",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008469.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-09-07",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008469.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-09-08",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008469.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-09-09",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008469.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-09-11",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008469.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-09-14",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008469.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-09-15",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008469.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-09-16",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008469.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-09-18",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008469.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-09-21",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008469.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-09-22",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008469.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-09-23",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008469.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-09-25",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008469.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-09-28",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008469.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-09-29",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008469.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-09-30",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008469.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-10-02",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008470.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-10-05",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008470.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-10-06",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008470.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-10-07",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008470.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-10-09",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008470.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-10-12",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008470.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-10-13",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008470.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-10-14",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008470.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-10-16",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008470.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-10-19",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008470.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-10-20",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008470.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-10-21",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008470.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-10-23",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008470.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-10-26",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008470.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-10-27",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008470.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-10-28",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008470.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-10-30",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008470.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-11-02",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008471.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-11-03",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008471.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-11-04",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008471.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-11-06",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008471.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-11-09",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008471.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-11-10",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008471.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-11-11",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008471.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-11-13",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008471.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-11-16",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008471.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-11-17",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008471.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-11-18",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008471.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-11-20",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008471.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-11-23",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008471.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-11-24",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008471.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-11-25",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008471.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-11-27",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008471.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-11-30",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008471.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-12-01",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008472.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-12-02",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008472.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-12-04",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008472.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-12-07",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008472.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-12-08",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008472.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-12-09",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008472.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-12-11",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008472.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-12-14",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008472.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-12-15",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008472.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-12-16",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008472.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-12-18",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008472.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-12-21",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008472.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-12-22",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008472.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-12-23",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008472.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-12-25",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008472.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-12-28",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008472.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-12-29",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008472.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-01-04",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008473.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-01-05",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008473.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-01-06",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008473.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-01-08",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008473.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-01-11",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008473.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-01-12",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008473.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-01-13",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008473.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-01-15",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008473.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-01-18",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008473.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-01-19",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008473.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-01-20",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008473.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-01-22",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008473.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-01-25",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008473.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-01-26",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008473.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-01-27",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008473.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-01-29",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008473.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-02-01",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008475.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-02-02",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008475.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-02-03",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008475.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-02-05",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008475.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-02-08",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008475.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-02-09",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008475.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-02-10",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008475.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-02-12",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008475.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-02-15",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008475.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-02-16",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008475.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-02-17",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008475.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-02-19",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008475.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-02-22",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008475.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-02-23",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008475.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-02-24",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008475.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-02-26",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008475.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-03-01",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008476.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-03-02",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008476.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-03-03",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008476.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-03-05",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008476.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-03-08",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008476.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-03-09",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008476.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-03-10",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008476.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-03-12",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008476.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-03-15",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008476.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-03-16",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008476.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-03-17",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008476.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-03-19",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008476.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-03-22",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008476.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-03-23",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008476.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-03-24",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008476.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-03-26",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008476.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-03-29",
+      "type": "不燃ごみ（プラスチック類）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008476.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-03-30",
+      "type": "可燃ごみ",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008476.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-03-31",
+      "type": "プラスチック製容器包装",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008476.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-04-08",
+      "type": "缶",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008309.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-04-22",
+      "type": "缶",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008309.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-05-06",
+      "type": "缶",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008347.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-05-20",
+      "type": "缶",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008347.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-06-03",
+      "type": "缶",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008466.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-06-17",
+      "type": "缶",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008466.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-07-08",
+      "type": "缶",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008467.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-07-22",
+      "type": "缶",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008467.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-08-05",
+      "type": "缶",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008468.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-08-19",
+      "type": "缶",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008468.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-09-02",
+      "type": "缶",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008469.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-09-16",
+      "type": "缶",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008469.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-10-07",
+      "type": "缶",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008470.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-10-21",
+      "type": "缶",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008470.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-11-04",
+      "type": "缶",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008471.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-11-18",
+      "type": "缶",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008471.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-12-02",
+      "type": "缶",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008472.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-12-16",
+      "type": "缶",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008472.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-01-13",
+      "type": "缶",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008473.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-01-27",
+      "type": "缶",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008473.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-02-10",
+      "type": "缶",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008475.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-02-24",
+      "type": "缶",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008475.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-03-10",
+      "type": "缶",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008476.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-03-24",
+      "type": "缶",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008476.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-04-09",
+      "type": "紙・布類",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008309.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-04-23",
+      "type": "紙・布類",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008309.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-04-02",
+      "type": "ビン",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008309.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-04-16",
+      "type": "ビン",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008309.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-04-30",
+      "type": "ペットボトル",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008309.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-05-07",
+      "type": "紙・布類",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008347.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-05-21",
+      "type": "紙・布類",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008347.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-05-14",
+      "type": "ビン",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008347.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-05-28",
+      "type": "ビン",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008347.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-06-04",
+      "type": "紙・布類",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008466.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-06-18",
+      "type": "紙・布類",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008466.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-06-11",
+      "type": "ビン",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008466.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-06-25",
+      "type": "ビン",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008466.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-07-09",
+      "type": "紙・布類",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008467.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-07-23",
+      "type": "紙・布類",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008467.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-07-02",
+      "type": "ビン",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008467.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-07-16",
+      "type": "ビン",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008467.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-07-30",
+      "type": "ペットボトル",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008467.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-08-06",
+      "type": "紙・布類",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008468.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-08-20",
+      "type": "紙・布類",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008468.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-08-13",
+      "type": "ビン",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008468.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-08-27",
+      "type": "ビン",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008468.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-09-03",
+      "type": "紙・布類",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008469.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-09-17",
+      "type": "紙・布類",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008469.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-09-10",
+      "type": "ビン",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008469.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-09-24",
+      "type": "ビン",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008469.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-10-08",
+      "type": "紙・布類",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008470.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-10-22",
+      "type": "紙・布類",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008470.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-10-01",
+      "type": "ビン",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008470.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-10-15",
+      "type": "ビン",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008470.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-10-29",
+      "type": "ペットボトル",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008470.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-11-05",
+      "type": "紙・布類",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008471.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-11-19",
+      "type": "紙・布類",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008471.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-11-12",
+      "type": "ビン",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008471.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-11-26",
+      "type": "ビン",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008471.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-12-03",
+      "type": "紙・布類",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008472.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-12-17",
+      "type": "紙・布類",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008472.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-12-10",
+      "type": "ビン",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008472.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-12-24",
+      "type": "ビン",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008472.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-01-14",
+      "type": "紙・布類",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008473.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-01-28",
+      "type": "紙・布類",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008473.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-01-07",
+      "type": "ビン",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008473.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-01-21",
+      "type": "ビン",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008473.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-02-11",
+      "type": "紙・布類",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008475.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-02-25",
+      "type": "紙・布類",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008475.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-02-04",
+      "type": "ビン",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008475.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-02-18",
+      "type": "ビン",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008475.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-03-11",
+      "type": "紙・布類",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008476.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-03-25",
+      "type": "紙・布類",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008476.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-03-04",
+      "type": "ビン",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008476.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-03-18",
+      "type": "ビン",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008476.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版に明記された収集日。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-04-20",
+      "type": "不燃ごみ（金属類・割れ物）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008309.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の第3月曜日の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-05-18",
+      "type": "不燃ごみ（金属類・割れ物）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008347.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の第3月曜日の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-06-15",
+      "type": "不燃ごみ（金属類・割れ物）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008466.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の第3月曜日の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-07-20",
+      "type": "不燃ごみ（金属類・割れ物）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008467.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の第3月曜日の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-08-17",
+      "type": "不燃ごみ（金属類・割れ物）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008468.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の第3月曜日の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-09-21",
+      "type": "不燃ごみ（金属類・割れ物）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008469.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の第3月曜日の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-10-19",
+      "type": "不燃ごみ（金属類・割れ物）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008470.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の第3月曜日の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-11-16",
+      "type": "不燃ごみ（金属類・割れ物）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008471.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の第3月曜日の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-12-21",
+      "type": "不燃ごみ（金属類・割れ物）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008472.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の第3月曜日の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-01-18",
+      "type": "不燃ごみ（金属類・割れ物）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008473.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の第3月曜日の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-02-15",
+      "type": "不燃ごみ（金属類・割れ物）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008475.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の第3月曜日の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-03-15",
+      "type": "不燃ごみ（金属類・割れ物）",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008476.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "守谷市公式2026年度月別テキスト版の第3月曜日の日付を照合。"
     }
   ],
   "rules_count": 0,
