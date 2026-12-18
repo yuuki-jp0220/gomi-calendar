@@ -781,6 +781,122 @@ def extract_omitama_grid_calendar(asset, page_url):
         raise RuntimeError(f"{district}: 抽出件数が少なすぎます ({len(events)}件)")
     return events, []
 
+
+def extract_mito_grid_calendar(asset, page_url):
+    """水戸市の年間カレンダーを、各月の曜日列・日付・同一セルの品目表示から抽出する。"""
+    import unicodedata
+    asset_id = Path(urlparse(asset["url"]).path).stem
+    district_ids = {
+        "64831":"1","64833":"2","64834":"3","64835":"4","64837":"5","64838":"6",
+        "64839":"7","64840":"8","64841":"9","64842":"10","64843":"11","64844":"12",
+        "64846":"13","64847":"14","64848":"15","64849":"16","64850":"17","64851":"18",
+    }
+    if asset_id not in district_ids:
+        raise RuntimeError("水戸市カレンダーの地区番号を特定できません")
+    district = "カレンダー" + district_ids[asset_id]
+    expected = {(2026,m) for m in range(4,13)} | {(2027,m) for m in range(1,4)}
+    found, events = set(), []
+    weekdays = ["日","月","火","水","木","金","土"]
+    norm = lambda x: unicodedata.normalize("NFKC", clean(x)).replace(" ", "")
+    category_map = [
+        (("燃える",), "燃えるごみ"),
+        (("燃えない",), "燃えないごみ"),
+        (("資A","資Ａ"), "資源A（紙類・布類・びん・缶類）"),
+        (("資B","資Ｂ"), "資源B（ペットボトル・白色トレイ）"),
+        (("プラ",), "プラスチック製容器包装"),
+        (("有害",), "有害ごみ"),
+    ]
+    with pdfplumber.open(str(asset["path"])) as pdf:
+        for page_no, page in enumerate(pdf.pages, start=1):
+            words = page.extract_words(x_tolerance=1, y_tolerance=2, keep_blank_chars=False)
+            headings = page.search(r"(?:令和[８8]年)?\s*[0-9０-９]{1,2}\s*月")
+            for h in headings:
+                hm = re.search(r"([0-9０-９]{1,2})\s*月", norm(h.get("text","")))
+                if not hm: 
+                    continue
+                month = int(hm.group(1))
+                if month < 1 or month > 12: 
+                    continue
+                year = 2026 if month >= 4 else 2027
+                hx, hy = float(h["x0"]), float(h["bottom"])
+                # 月見出し直下の曜日行。PDFでは「日Sun」等の英語併記もある。
+                rows = {}
+                for w in words:
+                    t = norm(w.get("text",""))
+                    wd = next((d for d in weekdays if t.startswith(d)), None)
+                    if not wd or not (hy <= float(w["top"]) <= hy + 55):
+                        continue
+                    cx = (float(w["x0"])+float(w["x1"]))/2
+                    if hx - 20 <= cx <= hx + 620:
+                        key = round(float(w["top"])/3)*3
+                        rows.setdefault(key, []).append((cx,wd))
+                valid = []
+                for y, items in rows.items():
+                    centers=[]
+                    for d in weekdays:
+                        matches=[x for x,wd in items if wd==d]
+                        if not matches: break
+                        centers.append(sum(matches)/len(matches))
+                    if len(centers)==7 and centers==sorted(centers):
+                        valid.append((y,centers))
+                if not valid:
+                    continue
+                header_y, centers=min(valid,key=lambda z:abs(z[0]-(hy+20)))
+                found.add((year,month))
+                spacing=(centers[-1]-centers[0])/6
+                bounds=[centers[0]-spacing/2]+[(centers[i]+centers[i+1])/2 for i in range(6)]+[centers[-1]+spacing/2]
+                # 月表の範囲内にある日付数字を曜日列で確定する。
+                next_heads=[float(x["top"]) for x in headings if float(x["top"])>hy+8 and abs(float(x["x0"])-hx)<40]
+                bottom=min(next_heads or [header_y+210])
+                grid=[w for w in words if header_y+5 <= float(w["top"]) < bottom and bounds[0] <= (float(w["x0"])+float(w["x1"]))/2 <= bounds[-1]]
+                for dw in grid:
+                    token=norm(dw.get("text",""))
+                    if not re.fullmatch(r"(?:[1-9]|[12][0-9]|3[01])",token):
+                        continue
+                    day=int(token)
+                    cx=(float(dw["x0"])+float(dw["x1"]))/2
+                    col=min(range(7),key=lambda i:abs(centers[i]-cx))
+                    try:
+                        dt=datetime(year,month,day)
+                    except ValueError:
+                        continue
+                    if dt.weekday()!=((col+6)%7):
+                        continue
+                    # 同じ曜日セル・同じ日付行にあるバッジ文字のみを品目として読む。
+                    dy=(float(dw["top"])+float(dw["bottom"]))/2
+                    cell=[]
+                    for w in grid:
+                        if w is dw: 
+                            continue
+                        wx=(float(w["x0"])+float(w["x1"]))/2
+                        wy=(float(w["top"])+float(w["bottom"]))/2
+                        if bounds[col] <= wx < bounds[col+1] and abs(wy-dy)<=11:
+                            cell.append(norm(w.get("text","")))
+                    label="".join(cell)
+                    cats=[]
+                    for variants, category in category_map:
+                        if any(v in label for v in variants):
+                            cats.append(category)
+                    # 年末年始の収集休みはカレンダー上の明示表示だけを登録。
+                    if "収集休み" in label:
+                        cats=["収集休み"]
+                    for category in cats:
+                        events.append({
+                            "municipality":"水戸市","district":district,"type":category,
+                            "date":dt.strftime("%Y-%m-%d"),
+                            "note":f"令和8年度水戸市公式カレンダー {district} / {month}月 / {day}日",
+                            "source_page":page_url,"source_asset":asset["url"],
+                            "source_page_number":page_no,"verification":"公式PDFセル抽出済み",
+                            "engine":"mito-pdf-cell-coordinate-v1","confidence":1.0
+                        })
+    if found != expected:
+        raise RuntimeError(f"{district}: 12か月のカレンダーを確認できません。未検出={sorted(expected-found)}")
+    unique={(x["date"],x["type"]):x for x in events}
+    events=list(unique.values())
+    if len(events)<100:
+        raise RuntimeError(f"{district}: 抽出件数が少なすぎます ({len(events)}件)")
+    return events, []
+
 def main():
     sources = read_json(SOURCES, [])
     old_status = read_json(STATUS, {"pdfs": []})
@@ -812,7 +928,7 @@ def main():
                     asset_texts.append({"url": asset["url"], "pages": pages})
             if not page_text.strip() and not assets:
                 raise RuntimeError("公式ページから本文・添付資料を取得できませんでした")
-            PARSER_VERSION = "2026-12-18-mito-all-calendars-v1"
+            PARSER_VERSION = "2026-12-18-mito-grid-cell-v1"
             digest = hashlib.sha256((PARSER_VERSION + page_text + "".join(a["sha256"] for a in assets)).encode("utf-8")).hexdigest()
             row.update({"sha256": digest, "asset_count": len(assets)})
             old = old_by_url.get(page_url, {})
@@ -831,6 +947,19 @@ def main():
                         grid_events, grid_review = extract_toride_grid_calendar(asset, municipality, page_url, ocr)
                         new_events.extend(grid_events)
                         new_review.extend(grid_review)
+            elif municipality == "水戸市":
+                # 水戸市は18種類の年間PDFをそれぞれ地区番号と月間セルの座標で解析する。
+                new_events, new_rules, new_review = [], [], []
+                districts_found = set()
+                for asset in assets:
+                    if asset["url"].lower().endswith(".pdf"):
+                        grid_events, grid_review = extract_mito_grid_calendar(asset, page_url)
+                        new_events.extend(grid_events)
+                        new_review.extend(grid_review)
+                        districts_found.add(grid_events[0]["district"] if grid_events else "")
+                expected_districts = {"カレンダー" + str(i) for i in range(1, 19)}
+                if districts_found != expected_districts:
+                    raise RuntimeError(f"水戸市の18地区PDFが揃っていません: {sorted(districts_found)}")
             elif municipality == "小美玉市":
                 # 小美玉市は5地区それぞれの公式PDFを、月・曜日・日付の表セル単位で抽出する。
                 new_events, new_rules, new_review = [], [], []
