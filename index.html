@@ -155,7 +155,11 @@ function renderResults(){
   }else if(m.pref==="茨城県"&&m.name==="結城市"&&x){
    const groupList=(x.collection_groups||[]).filter(g=>(!matchedDistrict||g.district===matchedDistrict.district)&&(!q||!!matchedDistrict||"結城市".includes(q)||g.towns.some(t=>t.toLocaleLowerCase("ja").includes(q))||g.name.toLocaleLowerCase("ja").includes(q)));
    calButtons=groupList.map(g=>'<button class="tab" data-import="'+escapeHtml(m.name)+'" data-district="'+escapeHtml(g.name)+'">'+escapeHtml(g.name)+'</button>').join(" ");
+  }else if(x&&x.district_areas?.length){
+   calButtons=x.district_areas.map(g=>'<button class="tab" data-import="'+escapeHtml(m.name)+'" data-district="'+escapeHtml(g.district)+'">'+escapeHtml(g.district)+'</button>').join(" ");
   }else if(hasData){
+   calButtons='<button class="tab" data-import="'+escapeHtml(m.name)+'">カレンダー表示</button>';
+  }else if(m.pref==="茨城県"&&x){
    calButtons='<button class="tab" data-import="'+escapeHtml(m.name)+'">カレンダー表示</button>';
   }
   const status=matchedDistrict?("該当地区："+escapeHtml(matchedDistrict.district)+" ／ 公式PDFを表示できます"):hasData?("日付 "+count+" 件・収集ルール "+ruleCount+" 件"):(x?escapeHtml(x.calendar_status||"収集日データ未登録"):"収集日データ未登録");
@@ -184,7 +188,9 @@ $("loadFavorites").onclick=()=>{
    buttons=(municipality.district_areas||[]).map(g=>'<button class="tab" type="button" data-fav-open="'+escapeHtml(f.name)+'" data-fav-district="'+escapeHtml(g.district)+'">'+escapeHtml(g.district)+'</button>').join(" ");
   }else if(f.pref==="茨城県"&&f.name==="結城市"&&municipality){
    buttons=(municipality.collection_groups||[]).map(g=>'<button class="tab" type="button" data-fav-open="'+escapeHtml(f.name)+'" data-fav-district="'+escapeHtml(g.name)+'">'+escapeHtml(g.name)+'</button>').join(" ");
-  }else if(count||ruleCount){
+  }else if(municipality?.district_areas?.length){
+   buttons=municipality.district_areas.map(g=>'<button class="tab" type="button" data-fav-open="'+escapeHtml(f.name)+'" data-fav-district="'+escapeHtml(g.district)+'">'+escapeHtml(g.district)+'</button>').join(" ");
+  }else if(municipality){
    buttons='<button class="tab" type="button" data-fav-open="'+escapeHtml(f.name)+'">カレンダー表示</button>';
   }
   return '<div class="result"><b>'+escapeHtml(f.pref)+'　'+escapeHtml(f.name)+'</b><small>'+(f.name==="小美玉市"?'令和8年度公式PDF 5地区対応（日付データ登録作業中）':(count||ruleCount?'日付 '+count+' 件・収集ルール '+ruleCount+' 件':'収集日データ未登録'))+'</small>'+(buttons?'<div style="margin-top:8px">'+buttons+'</div>':'')+'</div>';
@@ -196,14 +202,18 @@ $("loadFavorites").onclick=()=>{
 };
 function chooseImported(municipality,district=""){
  const cityData=ibarakiMunicipalities.find(x=>x.name===municipality)||null;
- const groupDef=cityData?.collection_groups?.find(g=>g.name===district);
+ const groupDef=cityData?.collection_groups?.find(g=>g.name===district)||cityData?.district_areas?.find(g=>g.district===district);
  const selected=importedCollectionEvents.filter(e=>isOfficiallyVerified(e)&&e.municipality===municipality&&(!district||e.district===district||(groupDef&&e.district===groupDef.district&&(!e.group||e.group===district))));
- const selectedRules=importedCollectionRules.filter(e=>isOfficiallyVerified(e)&&e.municipality===municipality);
+ const selectedRules=importedCollectionRules.filter(e=>isOfficiallyVerified(e)&&e.municipality===municipality&&(!district||e.district===district||(groupDef&&e.district===groupDef.district&&(!e.group||e.group===district))));
  active={pref:"茨城県",city:municipality,courseName:district||"公式資料抽出データ"};
  events=selected.map(e=>({date:e.date,summary:e.type,description:(e.district&&e.district!=="不明"?"地区："+e.district+" ／ ":"地区未特定 ／ ")+(e.note?e.note+" ／ ":""),source:e.source_asset||e.source_page,verification:e.verification}));
- $("selectedArea").textContent="茨城県 / "+municipality+(district?" / "+district:"")+" / "+(selected.length||selectedRules.length?"公式資料から登録："+selected.length+"件":(municipality==="小美玉市"?"公式PDF対応済み・日付データ登録作業中":"収集日データ未登録。公式PDFも確認できます。"));
- const omitamaPdf=municipality==="小美玉市"?(cityData?.official_calendars||[]).find(c=>c.district===district):null;
- $("importedRules").innerHTML=selectedRules.length?selectedRules.map(e=>'<div class="item"><span><b>'+escapeHtml(displayWasteType(e.type))+'</b><br>'+escapeHtml(e.rule)+'<small class="muted"><br>'+escapeHtml(e.district||"地区不明")+(e.note?" ／ "+escapeHtml(e.note):"")+'</small><br><a href="'+escapeHtml(e.source_asset||e.source_page)+'" target="_blank" rel="noopener">出典</a></span><span class="type-note">※念のため出典をご確認ください</span></div>').join(""):(omitamaPdf?'<p class="muted">公式収集日PDFを確認できます。カレンダーへの日付登録は作業中です。</p><a class="official-pdf" href="'+escapeHtml(omitamaPdf.url)+'" target="_blank" rel="noopener">'+escapeHtml(omitamaPdf.label)+'</a>':'<span class="muted">定期ルール未設定です。</span>');
+ $("selectedArea").textContent="茨城県 / "+municipality+(district?" / "+district:"")+" / "+(selected.length||selectedRules.length?"公式資料から登録："+selected.length+"件":"収集日データ未登録。下の公式資料リンクから最新日程を確認できます。");
+ const sourcePage=cityData?.calendar_page||cityData?.official_site||"";
+ const sourceDistrict=groupDef?.district||district;
+ const sourcePdfs=(cityData?.official_calendars||[]).filter(c=>district&&(c.district===district||c.district===sourceDistrict));
+ const officialLinks=(sourcePage?'<a href="'+escapeHtml(sourcePage)+'" target="_blank" rel="noopener">公式ごみ案内ページ</a>':"")+(sourcePdfs.length?'<br>'+sourcePdfs.map(c=>'<a class="official-pdf" href="'+escapeHtml(c.url)+'" target="_blank" rel="noopener">'+escapeHtml(c.label||c.district+" PDF")+'</a>').join(" "):"");
+ const officialBlock=officialLinks?'<div class="official-calendars"><b>公式資料</b><br>'+officialLinks+'</div>':"";
+ $("importedRules").innerHTML=(selectedRules.length?selectedRules.map(e=>'<div class="item"><span><b>'+escapeHtml(displayWasteType(e.type))+'</b><br>'+escapeHtml(e.rule)+'<small class="muted"><br>'+escapeHtml(e.district||"地区不明")+(e.note?" ／ "+escapeHtml(e.note):"")+'</small><br><a href="'+escapeHtml(e.source_asset||e.source_page)+'" target="_blank" rel="noopener">出典</a></span><span class="type-note">※念のため出典をご確認ください</span></div>').join(""):'<span class="muted">この地区の定期ルール・日付データは未登録です。</span>')+officialBlock;
  document.querySelector('[data-tab="calendar"]').click();month=new Date();month.setDate(1);picked=new Date();picked.setHours(0,0,0,0);drawCalendar();
 }
 function dateKey(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
