@@ -133,7 +133,7 @@ function renderResults(){
  const q=$("query").value.trim().toLocaleLowerCase("ja"),p=$("pref").value;
  if(!p&&!q&&!showFavoritesOnly){$("results").innerHTML="";$("loadState").textContent="市町村名を入力するか、お気に入りを読み込んでください。";return;}
  $("loadState").textContent="";
- const local=showFavoritesOnly?favorites.map(f=>nationalMunicipalities.find(x=>x.pref===f.pref&&x.name===f.name)).filter(Boolean):nationalMunicipalities.filter(x=>{if(p&&x.pref!==p)return false;if(!q)return true;const base=(x.pref+" "+x.name+" "+(x.kana||"")).toLocaleLowerCase("ja");if(base.includes(q))return true;if(x.pref==="茨城県"&&x.name==="結城市"){const y=ibarakiMunicipalities.find(v=>v.name==="結城市");return (y?.district_areas||[]).some(g=>g.district.toLocaleLowerCase("ja").includes(q)||g.towns.some(t=>t.toLocaleLowerCase("ja").includes(q)));}return false;});
+ const local=showFavoritesOnly?favorites.map(f=>nationalMunicipalities.find(x=>x.pref===f.pref&&x.name===f.name)).filter(Boolean):nationalMunicipalities.filter(x=>{if(p&&x.pref!==p)return false;if(!q)return true;const base=(x.pref+" "+x.name+" "+(x.kana||"")).toLocaleLowerCase("ja");if(base.includes(q))return true;if(x.pref==="茨城県"&&(x.name==="結城市"||x.name==="水戸市")){const y=ibarakiMunicipalities.find(v=>v.name===x.name);return (y?.district_areas||[]).some(g=>g.district.toLocaleLowerCase("ja").includes(q)||g.towns.some(t=>t.toLocaleLowerCase("ja").includes(q)));}return false;});
  if(!local.length){
   $("results").innerHTML='<p class="muted">'+(showFavoritesOnly?'お気に入りはまだありません。地域カードの☆を押して登録してください。':(nationalMunicipalities.length?'該当する市区町村が見つかりません。':'市区町村一覧を読み込めませんでした。'))+'</p>';
   return;
