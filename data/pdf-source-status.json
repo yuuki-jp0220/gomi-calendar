@@ -1,15 +1,6 @@
 {
-  "checked_at": "2026-12-18T15:45:15.004236+00:00",
+  "checked_at": "2026-12-18T16:16:20.169753+00:00",
   "pdfs": [
-    {
-      "municipality": "水戸市",
-      "page_url": "https://www.city.mito.lg.jp/site/gomi/120306.html",
-      "batch": 1,
-      "sha256": "a4e224771165b08fe5351e2698b5de6945c1df26f60baecdb6eba48789edde51",
-      "asset_count": 3,
-      "status": "error",
-      "error": "カレンダー1: 12か月のカレンダーを確認できません。未検出=[(2026, 4), (2026, 5), (2026, 6), (2026, 7), (2026, 8), (2026, 9), (2026, 10), (2026, 11), (2026, 12), (2027, 1), (2027, 2), (2027, 3)]"
-    },
     {
       "municipality": "日立市",
       "page_url": "https://www.city.hitachi.lg.jp/kurashi_tetsuzuki/gomi_recycle/1002242/1009431.html",
@@ -556,6 +547,15 @@
       "page_url": "https://www.town.ibaraki-kawachi.lg.jp/data/doc/1756708938_doc_11_0.pdf",
       "status": "error",
       "error": "公式ページから本文・添付資料を取得できませんでした"
+    },
+    {
+      "municipality": "水戸市",
+      "page_url": "https://www.city.mito.lg.jp/site/gomi/120306.html",
+      "batch": 1,
+      "sha256": "9d8af8cb610c92ba08804e97f9e33839fae21afb19f4c77a5d575a8afd77b8e4",
+      "asset_count": 3,
+      "status": "error",
+      "error": "カレンダー1: 12か月のカレンダーを確認できません。未検出=[(2026, 4), (2026, 5), (2026, 6), (2026, 7), (2026, 8), (2026, 9), (2026, 10), (2026, 11), (2026, 12), (2027, 1), (2027, 2), (2027, 3)]"
     }
   ]
 }
