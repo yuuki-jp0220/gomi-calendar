@@ -796,7 +796,8 @@ def extract_mito_grid_calendar(asset, page_url):
         raise RuntimeError("水戸市カレンダーの地区番号を特定できません")
     district = "カレンダー" + district_ids[asset_id]
     expected = {(2026,m) for m in range(4,13)} | {(2027,m) for m in range(1,4)}
-    found, events = set(), []    weekdays = ["日","月","火","水","木","金","土"]
+    found, events = set(), []
+    weekdays = ["日","月","火","水","木","金","土"]
     norm = lambda x: unicodedata.normalize("NFKC", clean(x)).replace(" ", "")
     category_map = [
         (("燃える",), "燃えるごみ"),
@@ -812,7 +813,7 @@ def extract_mito_grid_calendar(asset, page_url):
             # 水戸市PDFの見出しは「令和8年 4 月 April」のように年・月が分割される。
             # 年号まで含む正規表現だとPDF内の文字分割状態によって一部の月しか拾えないため、
             # 月数字＋「月」だけを検索し、座標は月見出し位置から取得する。
-            headings = page.search(r"([0-9０-９]{1,2})\\s*月")
+            headings = page.search(r"([0-9０-９]{1,2})\s*月")
             # searchで拾えない場合は文字枠も確認する（「4月」が1つの文字枠の場合を含む）。
             if len(headings) < 12:
                 for month_word in words:
