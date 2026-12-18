@@ -86,5 +86,71 @@
     "type": "official_calendar_index",
     "url": "https://www.city.namegata.ibaraki.jp/purpose/ippan/gomi-recycling/page014097.html",
     "note": "令和8年度ごみカレンダー。麻生・北浦・玉造の3地区別公式PDF。日付データはPDF照合後に登録する。"
+  },
+  {
+    "municipality": "稲敷市",
+    "type": "official_calendar_index",
+    "url": "https://www.city.inashiki.lg.jp/page/page006576.html",
+    "note": "令和8年度公式ごみ収集カレンダー。江戸崎・新利根/桜川・東の3地区別PDF。日付は公式PDF照合後に登録。"
+  },
+  {
+    "municipality": "かすみがうら市",
+    "type": "official_calendar_index",
+    "url": "https://www.city.kasumigaura.lg.jp/page/page010047.html",
+    "note": "市公式ごみ収集カレンダー。A/C地区・B/D地区別の令和8年度日程を掲載。日付は公式資料照合後に登録。"
+  },
+  {
+    "municipality": "常陸大宮市",
+    "type": "official_calendar_index",
+    "url": "https://www.city.hitachiomiya.lg.jp/page/page000080.html",
+    "note": "令和8年度ごみ収集日程表。大宮・山方など地域別PDF。日付は公式PDF照合後に登録。"
+  },
+  {
+    "municipality": "石岡市",
+    "type": "official_calendar_index",
+    "url": "https://www.city.ishioka.lg.jp/kurashi_tetsuzuki/gomi_recycle/gomi/page012606.html",
+    "note": "令和8年度ごみ収集日カレンダー。石岡地区のコース別など地域別PDF。日付は公式資料照合後に登録。"
+  },
+  {
+    "municipality": "下妻市",
+    "type": "official_calendar_index",
+    "url": "https://www.city.shimotsuma.lg.jp/kurashi-tetsuzuki/gomi-recycle/trashpickup/page000710.html",
+    "note": "令和8年度ごみ収集カレンダー。自治区・地区別PDFと訂正情報を掲載。日付は訂正を含め公式PDF照合後に登録。"
+  },
+  {
+    "municipality": "大洗町",
+    "type": "official_calendar_index",
+    "url": "https://www.town.oarai.lg.jp/cat1/gomi-cat1/gomi/12473/",
+    "note": "令和8年度版家庭ごみ収集カレンダー公式PDF。日付はPDF照合後に登録。"
+  },
+  {
+    "municipality": "ひたちなか市",
+    "type": "official_calendar_index",
+    "url": "https://www.city.hitachinaka.lg.jp/kurashi/gomi/1002983/1002984.html",
+    "note": "令和8年度ごみ収集・資源回収日程表。燃やせる・燃やせない・資源回収のPDF。日付は地区対応を確認してから登録。"
+  },
+  {
+    "municipality": "東海村",
+    "type": "official_calendar_index",
+    "url": "https://www.vill.tokai.ibaraki.jp/common_pages/gomi_kensaku/index.html",
+    "note": "令和8年度資源物・ごみ収集日割表と地域別収集日検索。地区対応を公式資料で確認後に登録。"
+  },
+  {
+    "municipality": "常陸太田市",
+    "type": "official_calendar_index",
+    "url": "https://www.city.hitachiota.ibaraki.jp/kurashi/gomi-kankyo/gomi-recycle/page000375.html",
+    "note": "公式収集日案内。地区・町名ごとの収集曜日を掲載。カレンダー登録前に対象年度・地区区分を確認。"
+  },
+  {
+    "municipality": "八千代町",
+    "type": "official_calendar_index",
+    "url": "https://www.town.ibaraki-yachiyo.lg.jp/sp/page/page008312.html",
+    "note": "令和8年度ごみ収集予定カレンダー。地区別・集合住宅用PDF。日付は公式PDF照合後に登録。"
+  },
+  {
+    "municipality": "利根町",
+    "type": "official_calendar_index",
+    "url": "https://www.town.tone.ibaraki.jp/kurashi/seikastukankyou/gomi/page006848.html",
+    "note": "2026年度ごみ収集カレンダー。地域別PDF複数あり、2026年4月16日訂正情報を反映して照合後に登録。"
   }
 ]
