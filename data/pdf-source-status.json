@@ -1,23 +1,18 @@
 {
-  "checked_at": "2026-12-18T10:04:52.127935+00:00",
+  "checked_at": "2026-12-18T15:07:04.969448+00:00",
   "pdfs": [
     {
       "municipality": "水戸市",
       "page_url": "https://www.city.mito.lg.jp/site/gomi/120306.html",
-      "sha256": "5ef5840fd22905c61e60272d11a371b95020fca9beef504766e919182573f851",
+      "sha256": "17ce6e73858b33d8e14678f87a9892e63f0898044f12d74c3c6a003929e0b515",
       "asset_count": 24,
-      "status": "needs_review",
-      "date_events": 0,
-      "rule_events": 0,
-      "pending_date_events": 0,
-      "pending_rule_events": 0,
-      "review_items": 1,
-      "processed_at": "2026-12-18T09:32:29.134799+00:00"
+      "status": "error",
+      "error": "カレンダー1: 12か月のカレンダーを確認できません。未検出=[(2026, 4), (2026, 5), (2026, 6), (2026, 7), (2026, 8), (2026, 9), (2026, 10), (2026, 11), (2026, 12), (2027, 1), (2027, 2), (2027, 3)]"
     },
     {
       "municipality": "日立市",
       "page_url": "https://www.city.hitachi.lg.jp/kurashi_tetsuzuki/gomi_recycle/1002242/1009431.html",
-      "sha256": "0b306ca9963f87fb7d9198eb85804b1001361d7bda2837d10bb7cfce68b694f5",
+      "sha256": "e5783b03521f703c27e1450ee7aeb938b92d876aef21c636d93ee1fdf51c3ca3",
       "asset_count": 24,
       "status": "needs_review",
       "date_events": 0,
@@ -25,12 +20,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 24,
-      "processed_at": "2026-12-18T09:33:54.633117+00:00"
+      "processed_at": "2026-12-18T14:34:34.935818+00:00"
     },
     {
       "municipality": "土浦市",
       "page_url": "https://www.city.tsuchiura.lg.jp/kurashi-tetsuzuki/gomi-recycle/wakekata-dashikata/shushubi/page005681.html",
-      "sha256": "2ac546292c19a8b268d76547c28f831cc2e4a967f88f64d66cfd40c5ebcf8ad6",
+      "sha256": "f0b2e29a1bdea6769a043c89d114c8500c7ca6800dd430e34e51b69de46ff6ef",
       "asset_count": 1,
       "status": "needs_review",
       "date_events": 0,
@@ -38,12 +33,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-18T09:33:58.132150+00:00"
+      "processed_at": "2026-12-18T14:34:38.421123+00:00"
     },
     {
       "municipality": "取手市",
       "page_url": "https://www.city.toride.ibaraki.jp/kankyo/kurashi/gomi/kategomi/g-calendar.html",
-      "sha256": "d506abd5cd5400872a99700c9581cf6c5167549c295db43ced9afa01d77eb0f2",
+      "sha256": "284fc812a51bd67a69f9aec8d9e9e9d6e8d10901198f4f2153c5306568fc78d3",
       "asset_count": 7,
       "status": "needs_review",
       "date_events": 0,
@@ -51,12 +46,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 2,
-      "processed_at": "2026-12-18T09:35:24.981899+00:00"
+      "processed_at": "2026-12-18T14:36:17.821721+00:00"
     },
     {
       "municipality": "龍ケ崎市",
       "page_url": "https://www.city.ryugasaki.ibaraki.jp/kurashi/kankyo/gomi/oshirase/gomisyuusyuukarennda.html",
-      "sha256": "cb5050511af934e13e897b77e477589a1fca29cbad3e4fc87c1779d22948a6db",
+      "sha256": "ad9c46acfaa849d0f6e90ace262e6bfdfef25b4a45895facdf03f8330d907647",
       "asset_count": 24,
       "status": "needs_review",
       "date_events": 0,
@@ -64,12 +59,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-18T09:35:43.466463+00:00"
+      "processed_at": "2026-12-18T14:36:35.830748+00:00"
     },
     {
       "municipality": "牛久市",
       "page_url": "https://www.city.ushiku.lg.jp/garbage.php?mode=area",
-      "sha256": "a8640c240e358f9292c264399f2cdf1e25f9d5434aba82ea539fcef522c95e43",
+      "sha256": "ef9ce4853500d504c092fa32943ca82e16dac97a324be5e069f6d01d5be7ed42",
       "asset_count": 0,
       "status": "needs_review",
       "date_events": 0,
@@ -77,12 +72,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-18T09:35:47.139105+00:00"
+      "processed_at": "2026-12-18T14:36:37.860523+00:00"
     },
     {
       "municipality": "つくば市",
       "page_url": "https://www.city.tsukuba.lg.jp/kurashi/recycle/1000820.html",
-      "sha256": "0bd984352116b40cfd105ec1934423a2063c8aa8458e8ce55b3c98a8064e1bff",
+      "sha256": "ff4ca171333895326d3526ee5c86dda2af756ee4aa56fff80e8dd2a560623fd7",
       "asset_count": 14,
       "status": "needs_review",
       "date_events": 0,
@@ -90,12 +85,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-18T09:36:30.146020+00:00"
+      "processed_at": "2026-12-18T14:37:18.578917+00:00"
     },
     {
       "municipality": "鹿嶋市",
       "page_url": "https://www.city.kashima.ibaraki.jp/site/shinsei/83368.html",
-      "sha256": "c311a6cf7e0b876123e53343b491dcbc12527943f0ecffb6d127700a81639742",
+      "sha256": "0f315c1530388e894be4a1cfe90aa4e3c3724d3dc9542834fb85d2f412dec2d3",
       "asset_count": 24,
       "status": "needs_review",
       "date_events": 0,
@@ -103,12 +98,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-18T09:37:03.525604+00:00"
+      "processed_at": "2026-12-18T14:37:51.681261+00:00"
     },
     {
       "municipality": "守谷市",
       "page_url": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/index.html",
-      "sha256": "95210c13a0639d2e369a6dc552e091f61a21e59746d1ea1e1e3b9c76bad8f09e",
+      "sha256": "4351d0845628a76b80166f5b4f4b86823b7fa0be2281bf23c7fcfca231c0cdd3",
       "asset_count": 1,
       "status": "needs_review",
       "date_events": 0,
@@ -116,12 +111,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-18T09:37:10.649524+00:00"
+      "processed_at": "2026-12-18T14:37:58.678750+00:00"
     },
     {
       "municipality": "茨城町",
       "page_url": "https://www.town.ibaraki.lg.jp/gyousei/kurashitetuduki/gomirisaikle/gomi/003836.html",
-      "sha256": "9b9d0327432437328e6d633aa04fc4ef01fe0907ea5f28255d68776f5872333e",
+      "sha256": "9165afdf9086d955359aa02831aa3f3dcf61c3af594cde9175a80d1cf3d2c929",
       "asset_count": 24,
       "status": "needs_review",
       "date_events": 0,
@@ -129,12 +124,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-18T09:37:35.258685+00:00"
+      "processed_at": "2026-12-18T14:38:23.397743+00:00"
     },
     {
       "municipality": "小美玉市",
       "page_url": "https://www.city.omitama.lg.jp/0013/info-0000012330-0.html",
-      "sha256": "07eb6aabf9aaf231d50ba0304f56395b4898fbcd7f16ba09839e23dd972b7d53",
+      "sha256": "f0a6fde43c5003f652503d6cb138e4ca79e40972010b3ae8e14f1e158c414e3e",
       "asset_count": 24,
       "status": "error",
       "error": "小美玉市の地区をPDF名から特定できません"
@@ -142,7 +137,7 @@
     {
       "municipality": "境町",
       "page_url": "https://www.town.ibaraki-sakai.lg.jp/page/page004194.html",
-      "sha256": "bbcf4ff6ef7d1d525804ddc22996231354969032470d0ecf0f0545ffc48ed72f",
+      "sha256": "596ed8fb5a03ba8010b5302de4c4064593d251e5a9325a190abb52fe3bc90f8b",
       "asset_count": 6,
       "status": "needs_review",
       "date_events": 0,
@@ -150,12 +145,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-18T09:38:00.915462+00:00"
+      "processed_at": "2026-12-18T14:38:47.344499+00:00"
     },
     {
       "municipality": "行方市",
       "page_url": "https://www.city.namegata.ibaraki.jp/purpose/ippan/gomi-recycling/page014097.html",
-      "sha256": "8c4b19f76fd33184434f161aae7ae580d0fc537cbee6d5a924329b208311682e",
+      "sha256": "246abd9790897d37af0ee8e0beee616d8bc8bff3a61705b25bd49184a77c8304",
       "asset_count": 7,
       "status": "needs_review",
       "date_events": 0,
@@ -163,12 +158,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 3,
-      "processed_at": "2026-12-18T09:40:27.845028+00:00"
+      "processed_at": "2026-12-18T14:41:21.415670+00:00"
     },
     {
       "municipality": "稲敷市",
       "page_url": "https://www.city.inashiki.lg.jp/page/page006576.html",
-      "sha256": "f9f6c7211345aeae0ddecdad9c4d5ad9c151e885398c456e9be989efd7d6bc7e",
+      "sha256": "1db10bee3899c02814b5605396c32c8ce0fbe1fbfead8a7fd9269a9d6caafe36",
       "asset_count": 22,
       "status": "needs_review",
       "date_events": 0,
@@ -176,12 +171,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-18T09:41:19.522749+00:00"
+      "processed_at": "2026-12-18T14:42:11.896087+00:00"
     },
     {
       "municipality": "かすみがうら市",
       "page_url": "https://www.city.kasumigaura.lg.jp/page/page010047.html",
-      "sha256": "afdf9df868315f301e2659d1854f6da579c8c0bb46f57fb9a42ea37e859f693f",
+      "sha256": "263d5bf07766ba2ad0a1b897c5eefb9b7903d98413251f1623fa047bfb497d9d",
       "asset_count": 24,
       "status": "needs_review",
       "date_events": 0,
@@ -189,12 +184,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-18T09:46:28.810826+00:00"
+      "processed_at": "2026-12-18T14:47:33.032348+00:00"
     },
     {
       "municipality": "常陸大宮市",
       "page_url": "https://www.city.hitachiomiya.lg.jp/page/page000080.html",
-      "sha256": "50039c6e723125577d1f6c829f9159b74d06770b772b826ef964856c0b54c09a",
+      "sha256": "d83323a2dcc8f1aedbf4a4a3de33f3f21c167322e0efd450f4e46946030cde86",
       "asset_count": 0,
       "status": "needs_review",
       "date_events": 0,
@@ -202,12 +197,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 1,
-      "processed_at": "2026-12-18T09:46:32.977446+00:00"
+      "processed_at": "2026-12-18T14:47:37.899095+00:00"
     },
     {
       "municipality": "石岡市",
       "page_url": "https://www.city.ishioka.lg.jp/kurashi_tetsuzuki/gomi_recycle/gomi/page012606.html",
-      "sha256": "90f039abfc17bfbfbf3f364d16193b65bcf4125b6b4f34063a97105257ebda00",
+      "sha256": "d9f26711e28455acf7be023c06997e06684677bbf70782c9e47368b0cfa48403",
       "asset_count": 14,
       "status": "needs_review",
       "date_events": 0,
@@ -215,12 +210,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-18T09:46:46.330882+00:00"
+      "processed_at": "2026-12-18T14:47:52.765871+00:00"
     },
     {
       "municipality": "下妻市",
       "page_url": "https://www.city.shimotsuma.lg.jp/kurashi-tetsuzuki/gomi-recycle/trashpickup/page000710.html",
-      "sha256": "eb53ddc5219694992e001a619ffc7cf46f65f839df663bd11e7645dcdbf13e90",
+      "sha256": "c18f48fc684adc70ec25e9ff69fecb0b39729c1499287f72a9e1c252f8695508",
       "asset_count": 24,
       "status": "needs_review",
       "date_events": 0,
@@ -228,12 +223,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 1,
-      "processed_at": "2026-12-18T09:50:12.422640+00:00"
+      "processed_at": "2026-12-18T14:51:44.587528+00:00"
     },
     {
       "municipality": "大洗町",
       "page_url": "https://www.town.oarai.lg.jp/cat1/gomi-cat1/gomi/12473/",
-      "sha256": "20dbac593f9c39d658752b994b6e617f7e64a7fcc53f12e0a487cefc7ec8a80c",
+      "sha256": "4c49c033d55754c3b8482fab58276d08c3968ddf5a1af74465a079aada372c4b",
       "asset_count": 4,
       "status": "needs_review",
       "date_events": 0,
@@ -241,12 +236,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-18T09:50:24.355557+00:00"
+      "processed_at": "2026-12-18T14:51:58.286900+00:00"
     },
     {
       "municipality": "ひたちなか市",
       "page_url": "https://www.city.hitachinaka.lg.jp/kurashi/gomi/1002983/1002984.html",
-      "sha256": "dbe8dff05007a926e0b37884c1a15a31f731880dbd9822cae55ad68d13660535",
+      "sha256": "416df03361b1616535a4521193aa11209b3ed53f7c805d1347a741e3ed285329",
       "asset_count": 15,
       "status": "needs_review",
       "date_events": 0,
@@ -254,12 +249,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 6,
-      "processed_at": "2026-12-18T09:50:49.368821+00:00"
+      "processed_at": "2026-12-18T14:52:25.450278+00:00"
     },
     {
       "municipality": "東海村",
       "page_url": "https://www.vill.tokai.ibaraki.jp/common_pages/gomi_kensaku/index.html",
-      "sha256": "624cd4c24e7b4afd0f217b703868cf7847a7d4efa4ce958ef963c27134e6c3e0",
+      "sha256": "94a2f155d4d7e5b9ca707ee3fcb6308e201671cf3acf78086e3e4ccc81551c16",
       "asset_count": 3,
       "status": "needs_review",
       "date_events": 0,
@@ -267,12 +262,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 1,
-      "processed_at": "2026-12-18T09:51:07.290973+00:00"
+      "processed_at": "2026-12-18T14:52:44.664472+00:00"
     },
     {
       "municipality": "常陸太田市",
       "page_url": "https://www.city.hitachiota.ibaraki.jp/kurashi/gomi-kankyo/gomi-recycle/page000375.html",
-      "sha256": "68d59ca6ffa7fae90d639f7077ba3956605206c0ac991414f1ce7c5ad8e48a39",
+      "sha256": "626ef9a174869f851a77b1b47a20d274b27eb076865e36616b0ef769fea927a0",
       "asset_count": 0,
       "status": "needs_review",
       "date_events": 0,
@@ -280,12 +275,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-18T09:51:09.727710+00:00"
+      "processed_at": "2026-12-18T14:52:47.039851+00:00"
     },
     {
       "municipality": "八千代町",
       "page_url": "https://www.town.ibaraki-yachiyo.lg.jp/sp/page/page008312.html",
-      "sha256": "86cccf1ba88f51a53738b63d9f9c4f705fb9d161a8f3b07d2d87a742ed6e7c94",
+      "sha256": "f611b8094d54e78f3e2aae1d7e908dfd86335eac8a6ac4777350886cdae51887",
       "asset_count": 2,
       "status": "needs_review",
       "date_events": 0,
@@ -293,12 +288,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-18T09:51:13.625447+00:00"
+      "processed_at": "2026-12-18T14:52:50.772260+00:00"
     },
     {
       "municipality": "利根町",
       "page_url": "https://www.town.tone.ibaraki.jp/kurashi/seikastukankyou/gomi/page006848.html",
-      "sha256": "8a99637d43a325271f53cfa5ebd485241e075245aca3f5671c8f6757517c2059",
+      "sha256": "e39eab248c98748d33885f25e4cb485d8c3db19bd81abd83e2b340cf774e354f",
       "asset_count": 9,
       "status": "needs_review",
       "date_events": 0,
@@ -306,12 +301,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-18T09:51:23.608426+00:00"
+      "processed_at": "2026-12-18T14:53:00.119273+00:00"
     },
     {
       "municipality": "古河市",
       "page_url": "https://www.city.ibaraki-koga.lg.jp/soshiki/kankyo/4/798.html",
-      "sha256": "4a1a4f47d8e227fce21634436e84c89279395f101b7569a0a2b88389ade2be00",
+      "sha256": "f186aa71769fdea6d4bf2ae26a747566a4a73ff9637d5365d9cfc6de8ad45fc4",
       "asset_count": 13,
       "status": "needs_review",
       "date_events": 0,
@@ -319,12 +314,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 3,
-      "processed_at": "2026-12-18T09:54:03.941382+00:00"
+      "processed_at": "2026-12-18T14:55:41.809952+00:00"
     },
     {
       "municipality": "結城市",
       "page_url": "https://www.city.yuki.lg.jp/kurashi-tetsuzuki/gomi-recycle/gomi/page009854.html",
-      "sha256": "8ad7c514c97767319f023a2fa1c2700237c144d549a6f283172e8323c83dc72e",
+      "sha256": "eb52c640ec8e2ded4796c2684b7d5a75c69afdbc7c44191ad720fe472041bcf5",
       "asset_count": 9,
       "status": "needs_review",
       "date_events": 0,
@@ -332,12 +327,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-18T09:54:18.044706+00:00"
+      "processed_at": "2026-12-18T14:55:55.039817+00:00"
     },
     {
       "municipality": "高萩市",
       "page_url": "https://www.city.takahagi.ibaraki.jp/kurashi/gomi_recycle/page008062.html",
-      "sha256": "76de3a8c40d21bc817da67aa375b294b70aae865e296ced1b69ba2d601eec730",
+      "sha256": "b35268ac178c8040ec6c7bee6e86ffa29b190b305714bd1ff2e10d6b309808f3",
       "asset_count": 11,
       "status": "needs_review",
       "date_events": 0,
@@ -345,12 +340,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-18T09:54:30.323863+00:00"
+      "processed_at": "2026-12-18T14:56:07.016806+00:00"
     },
     {
       "municipality": "つくばみらい市",
       "page_url": "https://www.city.tsukubamirai.lg.jp/jyumin/gomi-kankyou-doubutsu/rule-calendar/page000030.html",
-      "sha256": "4fb043f51d38c6541f93b8fadac5a59c1e5cd7537e9cac243d75b74c5672547e",
+      "sha256": "4d033da4ce69728085996150da93cf8e85201fe486017a1d5b91a13ae1629c64",
       "asset_count": 8,
       "status": "needs_review",
       "date_events": 0,
@@ -358,12 +353,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-18T09:54:43.375523+00:00"
+      "processed_at": "2026-12-18T14:56:20.636834+00:00"
     },
     {
       "municipality": "神栖市",
       "page_url": "https://www.city.kamisu.ibaraki.jp/living/gomi/1000956/1000957/index.html",
-      "sha256": "89f3da9368df2b4d9d4900e684ee0cf018672e40eee953675eaa9f2058cfa9d2",
+      "sha256": "c7964521dcbb036d8ea28549fe58838b4bd513883dfdbe4ea7be62e38f0b5685",
       "asset_count": 3,
       "status": "needs_review",
       "date_events": 0,
@@ -371,12 +366,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-18T09:55:07.205948+00:00"
+      "processed_at": "2026-12-18T14:56:46.351831+00:00"
     },
     {
       "municipality": "美浦村",
       "page_url": "https://www.vill.miho.lg.jp/kurashi-kankyou/kankyou-bika/gomisyori/gomi-calener/page015444.html",
-      "sha256": "634c206774214cd90f252f8631db3fd6386700de23aa50c7845d595ca7016ad2",
+      "sha256": "2cc4085e98edafc5866ac37a6bdd8a200af8c1d9f3500a4edcd682f68e765667",
       "asset_count": 8,
       "status": "needs_review",
       "date_events": 0,
@@ -384,12 +379,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-18T09:55:26.433538+00:00"
+      "processed_at": "2026-12-18T14:57:04.654606+00:00"
     },
     {
       "municipality": "阿見町",
       "page_url": "https://www.town.ami.lg.jp/0000000324.html",
-      "sha256": "6cb19aa4e29b22084e4b2d02afce64c9a6510d8e652d1a20a9427565b8fc3913",
+      "sha256": "fd98e28bf34ffc7d6a8f6f20c9b449eb88beb53d471de2e59c6456d15c4dffcd",
       "asset_count": 4,
       "status": "needs_review",
       "date_events": 0,
@@ -397,12 +392,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 2,
-      "processed_at": "2026-12-18T09:55:40.893073+00:00"
+      "processed_at": "2026-12-18T14:57:18.505262+00:00"
     },
     {
       "municipality": "城里町",
       "page_url": "https://www.town.shirosato.lg.jp/kurashi/kankyou-gomi-rycycle/gomi-rycycle/page004334.html",
-      "sha256": "791bd3f9ec57485025bf4b401df31b65ba18363824dbc8a67612508195bbfe67",
+      "sha256": "e5b06e0ae6b8aa26f2eed48282ca09c82cbd8c23f260aa8c198012035723776c",
       "asset_count": 5,
       "status": "needs_review",
       "date_events": 0,
@@ -410,12 +405,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-18T09:55:49.448524+00:00"
+      "processed_at": "2026-12-18T14:57:29.324257+00:00"
     },
     {
       "municipality": "五霞町",
       "page_url": "https://www.town.goka.lg.jp/kurashi-machi-shigoto/kurashi/kurashi-tetsuzuki/sumai-kankyou/gomi/page006298.html",
-      "sha256": "539b3ebe4ebe5e282a192e687da12a227a06ab501ed1a11d1c3ab999bf73a2d0",
+      "sha256": "d6da6c8beb6ea9568bc8a2707439d0aa7072bb2e274a71eb1aa40d02793de1a8",
       "asset_count": 9,
       "status": "needs_review",
       "date_events": 0,
@@ -423,12 +418,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 14,
-      "processed_at": "2026-12-18T09:58:17.229142+00:00"
+      "processed_at": "2026-12-18T15:00:09.749212+00:00"
     },
     {
       "municipality": "那珂市",
       "page_url": "https://www.city.naka.lg.jp/page/page006206.html",
-      "sha256": "1afe51402c46eaed5f43df5552f91d46b8053a5d722202539a4d7554fa6d780e",
+      "sha256": "f1950630719a514bf5f96b03ce3e8f923e3e63d2887aca0704b8db6549c7f7e7",
       "asset_count": 0,
       "status": "needs_review",
       "date_events": 0,
@@ -436,12 +431,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 2,
-      "processed_at": "2026-12-18T09:58:21.319450+00:00"
+      "processed_at": "2026-12-18T15:00:13.799876+00:00"
     },
     {
       "municipality": "筑西市",
       "page_url": "https://www.city.chikusei.lg.jp/kurashi-tetsuzuki/garbage-recycling/garbage/garbage-calendar/",
-      "sha256": "5e21927edeeb3bae13311219a08084a8b0c40c0b8b367a415e5b41a26e0b5e59",
+      "sha256": "349905d1bc6f38b2ae2445b9f0451812d5fd4f472c2c6040ed9ddaf83abada61",
       "asset_count": 0,
       "status": "needs_review",
       "date_events": 0,
@@ -449,12 +444,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-18T09:58:23.715467+00:00"
+      "processed_at": "2026-12-18T15:00:15.948426+00:00"
     },
     {
       "municipality": "常総市",
       "page_url": "https://www.city.joso.lg.jp/kurashi_gyousei/kurashi/gomi_kankyou/recycle/homegomi/mitsukaido/mitsukaido_calendar.html",
-      "sha256": "2a672f3809a7421c05c4d879d782fa216360a17cc0309f9d2d0c628431dac0f9",
+      "sha256": "bff05e14de81a84f6e12c361f965bcb87b88f842b5be74bc52f12df16c66ea5f",
       "asset_count": 3,
       "status": "needs_review",
       "date_events": 0,
@@ -462,12 +457,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 4,
-      "processed_at": "2026-12-18T09:58:44.364311+00:00"
+      "processed_at": "2026-12-18T15:00:36.199863+00:00"
     },
     {
       "municipality": "大子町",
       "page_url": "https://www.town.daigo.ibaraki.jp/data/doc/1772602314_doc_39_0.pdf",
-      "sha256": "8841bf19c34f9ad0164299a5499cb75520c47f6eb010fc78c06101354236650c",
+      "sha256": "4aee391078df00f6d896fe3e52eab7e58f37beaecde96c0b0144b0bc94d11917",
       "asset_count": 0,
       "status": "needs_review",
       "date_events": 0,
@@ -475,12 +470,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-18T09:58:48.460109+00:00"
+      "processed_at": "2026-12-18T15:00:40.859546+00:00"
     },
     {
       "municipality": "北茨城市",
       "page_url": "https://www.city.kitaibaraki.lg.jp/docs/2026012600029/",
-      "sha256": "9081ff32449e4c90ea78dcd2114d8e3af94fd056ba22cbaa7aec02d5dfd7d694",
+      "sha256": "14f91e21c999b8a544134cbed3b3f9a7a5dae07e29937840f40746f8decf9fdb",
       "asset_count": 2,
       "status": "needs_review",
       "date_events": 0,
@@ -488,12 +483,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-18T09:58:52.065469+00:00"
+      "processed_at": "2026-12-18T15:00:45.555152+00:00"
     },
     {
       "municipality": "笠間市",
       "page_url": "https://www.city.kasama.lg.jp/page/page009577.html",
-      "sha256": "4274e254723b1bd2fe0a685eb21fc2642fab52e5f9b6e71e8776770bf3a94274",
+      "sha256": "267a7cf566009f1dd92e8b118cd6fba2c651246aca5e64bc82d8147a145685ee",
       "asset_count": 10,
       "status": "needs_review",
       "date_events": 0,
@@ -501,12 +496,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 21,
-      "processed_at": "2026-12-18T10:01:06.124926+00:00"
+      "processed_at": "2026-12-18T15:03:11.510063+00:00"
     },
     {
       "municipality": "潮来市",
       "page_url": "https://www.city.itako.lg.jp/page/page001332.html",
-      "sha256": "709ed8b5ff79758bf4e371901148c0b561bb6c6e63893b48df588dfcf4b2151b",
+      "sha256": "58cd407d0eef3c3f1c2b1b1031467a2a1ce7705a4629b2706aee98b4b4fd4e87",
       "asset_count": 0,
       "status": "needs_review",
       "date_events": 0,
@@ -514,12 +509,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 1,
-      "processed_at": "2026-12-18T10:01:10.238742+00:00"
+      "processed_at": "2026-12-18T15:03:15.221684+00:00"
     },
     {
       "municipality": "坂東市",
       "page_url": "https://www.city.bando.lg.jp/page/page000257.html",
-      "sha256": "938e8b3377fcbd009518b601a8ad5c9bc529eb70e501529547c71dc370d971e2",
+      "sha256": "0b12d6681f2783bf523256d417dd8502679e6a6873834aa9883a9b562d267130",
       "asset_count": 10,
       "status": "needs_review",
       "date_events": 0,
@@ -527,12 +522,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-18T10:03:22.464649+00:00"
+      "processed_at": "2026-12-18T15:05:36.270193+00:00"
     },
     {
       "municipality": "桜川市",
       "page_url": "https://www.city.sakuragawa.lg.jp/kurashi/seikatsu_kankyou/garbage/page000649.html",
-      "sha256": "16c674888d0cb7b96da875a581278da77beffa581d2cfe8f1cf7425884d26961",
+      "sha256": "366ed1db849659128b83c7ce6242a0e04b244498495fc0a62aaa8048e2aa4b43",
       "asset_count": 9,
       "status": "needs_review",
       "date_events": 0,
@@ -540,12 +535,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 2,
-      "processed_at": "2026-12-18T10:03:36.789069+00:00"
+      "processed_at": "2026-12-18T15:05:50.551295+00:00"
     },
     {
       "municipality": "鉾田市",
       "page_url": "https://www.city.hokota.lg.jp/page/page004091.html",
-      "sha256": "39d1bd50abfa3b95dffd162234b040ec4769c80cc3ae90720b01975fd5604cb1",
+      "sha256": "d0bf006be12718aa9a45ef73e2ff9cefe5e4a57c45b692ad77b490e7f2d7721e",
       "asset_count": 12,
       "status": "needs_review",
       "date_events": 0,
@@ -553,7 +548,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 134,
-      "processed_at": "2026-12-18T10:04:50.348091+00:00"
+      "processed_at": "2026-12-18T15:07:03.653222+00:00"
     },
     {
       "municipality": "河内町",
