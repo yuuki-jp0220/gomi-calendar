@@ -1,6 +1,6 @@
 {
   "updated_at": "2026-12-18T00:00:00+09:00",
-  "count": 3007,
+  "count": 3031,
   "events": [
     {
       "municipality": "取手市",
@@ -34775,6 +34775,246 @@
       "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
       "verification": "公式テキスト版照合済み",
       "note": "守谷市公式2026年度月別テキスト版の第3月曜日の日付を照合。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-01-07",
+      "type": "ペットボトル",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008473.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "公式月別テキスト版の「ビン、ペットボトル」表記から、ペットボトルを個別項目として登録。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-01-21",
+      "type": "ペットボトル",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008473.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "公式月別テキスト版の「ビン、ペットボトル」表記から、ペットボトルを個別項目として登録。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-02-04",
+      "type": "ペットボトル",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008475.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "公式月別テキスト版の「ビン、ペットボトル」表記から、ペットボトルを個別項目として登録。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-02-18",
+      "type": "ペットボトル",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008475.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "公式月別テキスト版の「ビン、ペットボトル」表記から、ペットボトルを個別項目として登録。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-03-04",
+      "type": "ペットボトル",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008476.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "公式月別テキスト版の「ビン、ペットボトル」表記から、ペットボトルを個別項目として登録。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2027-03-18",
+      "type": "ペットボトル",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008476.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "公式月別テキスト版の「ビン、ペットボトル」表記から、ペットボトルを個別項目として登録。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-04-02",
+      "type": "ペットボトル",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008309.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "公式月別テキスト版の「ビン、ペットボトル」表記から、ペットボトルを個別項目として登録。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-04-16",
+      "type": "ペットボトル",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008309.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "公式月別テキスト版の「ビン、ペットボトル」表記から、ペットボトルを個別項目として登録。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-05-14",
+      "type": "ペットボトル",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008347.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "公式月別テキスト版の「ビン、ペットボトル」表記から、ペットボトルを個別項目として登録。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-05-28",
+      "type": "ペットボトル",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008347.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "公式月別テキスト版の「ビン、ペットボトル」表記から、ペットボトルを個別項目として登録。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-06-11",
+      "type": "ペットボトル",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008466.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "公式月別テキスト版の「ビン、ペットボトル」表記から、ペットボトルを個別項目として登録。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-06-25",
+      "type": "ペットボトル",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008466.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "公式月別テキスト版の「ビン、ペットボトル」表記から、ペットボトルを個別項目として登録。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-07-02",
+      "type": "ペットボトル",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008467.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "公式月別テキスト版の「ビン、ペットボトル」表記から、ペットボトルを個別項目として登録。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-07-16",
+      "type": "ペットボトル",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008467.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "公式月別テキスト版の「ビン、ペットボトル」表記から、ペットボトルを個別項目として登録。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-08-13",
+      "type": "ペットボトル",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008468.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "公式月別テキスト版の「ビン、ペットボトル」表記から、ペットボトルを個別項目として登録。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-08-27",
+      "type": "ペットボトル",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008468.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "公式月別テキスト版の「ビン、ペットボトル」表記から、ペットボトルを個別項目として登録。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-09-10",
+      "type": "ペットボトル",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008469.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "公式月別テキスト版の「ビン、ペットボトル」表記から、ペットボトルを個別項目として登録。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-09-24",
+      "type": "ペットボトル",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008469.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "公式月別テキスト版の「ビン、ペットボトル」表記から、ペットボトルを個別項目として登録。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-10-01",
+      "type": "ペットボトル",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008470.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "公式月別テキスト版の「ビン、ペットボトル」表記から、ペットボトルを個別項目として登録。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-10-15",
+      "type": "ペットボトル",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008470.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "公式月別テキスト版の「ビン、ペットボトル」表記から、ペットボトルを個別項目として登録。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-11-12",
+      "type": "ペットボトル",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008471.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "公式月別テキスト版の「ビン、ペットボトル」表記から、ペットボトルを個別項目として登録。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-11-26",
+      "type": "ペットボトル",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008471.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "公式月別テキスト版の「ビン、ペットボトル」表記から、ペットボトルを個別項目として登録。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-12-10",
+      "type": "ペットボトル",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008472.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "公式月別テキスト版の「ビン、ペットボトル」表記から、ペットボトルを個別項目として登録。"
+    },
+    {
+      "municipality": "守谷市",
+      "district": "公式テキスト版",
+      "date": "2026-12-24",
+      "type": "ペットボトル",
+      "source_page": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/1008472.html",
+      "source_asset": "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf",
+      "verification": "公式テキスト版照合済み",
+      "note": "公式月別テキスト版の「ビン、ペットボトル」表記から、ペットボトルを個別項目として登録。"
     }
   ],
   "rules_count": 0,
