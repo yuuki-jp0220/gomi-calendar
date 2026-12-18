@@ -230,5 +230,47 @@
     "type": "official_calendar_index",
     "url": "https://www.town.daigo.ibaraki.jp/data/doc/1772602314_doc_39_0.pdf",
     "note": "令和8年度ごみ分別収集日割り表（町公式PDF）。地域別の収集曜日と祝日収集日を掲載。"
+  },
+  {
+    "municipality": "北茨城市",
+    "type": "official_calendar_index",
+    "url": "https://www.city.kitaibaraki.lg.jp/docs/2026012600029/",
+    "note": "市公式LINEのごみ機能案内。収集地区ごとのカレンダーをLINE内で確認可能。現行の地区別日程表PDFは別途取得・照合が必要。"
+  },
+  {
+    "municipality": "笠間市",
+    "type": "official_calendar_index",
+    "url": "https://www.city.kasama.lg.jp/page/page009577.html",
+    "note": "市公式のごみの出し方案内。収集日・ごみ種別はごみ処理ハンドブックを参照。地区別の曜日表は笠間・友部/岩間の公式ページで確認。"
+  },
+  {
+    "municipality": "潮来市",
+    "type": "official_calendar_index",
+    "url": "https://www.city.itako.lg.jp/page/page001332.html",
+    "note": "市公式の集積場案内。収集日・分別方法は各集積所の公式ポスターで確認する必要あり。"
+  },
+  {
+    "municipality": "坂東市",
+    "type": "official_calendar_index",
+    "url": "https://www.city.bando.lg.jp/page/page000257.html",
+    "note": "市公式のごみの分け方・出し方案内。収集日程は地域別ポスターを照合する必要あり。"
+  },
+  {
+    "municipality": "桜川市",
+    "type": "official_calendar_index",
+    "url": "https://www.city.sakuragawa.lg.jp/kurashi/seikatsu_kankyou/garbage/page000649.html",
+    "note": "市公式のごみ収集日程ページ。分別収集案内PDFを掲載。地区別の日付データはPDF照合が必要。"
+  },
+  {
+    "municipality": "鉾田市",
+    "type": "official_calendar_index",
+    "url": "https://www.city.hokota.lg.jp/page/page004091.html",
+    "note": "市公式のごみ処理案内。旭地区と鉾田・大洋地区のごみ出しガイドブックを掲載。収集日程は地区別冊子の確認が必要。"
+  },
+  {
+    "municipality": "河内町",
+    "type": "official_calendar_index",
+    "url": "https://www.town.ibaraki-kawachi.lg.jp/data/doc/1756708938_doc_11_0.pdf",
+    "note": "町公式広報PDFに地区別の資源・燃えないごみ日程と全地区の可燃ごみ曜日を掲載。これは月別広報資料であり、令和8年度通年カレンダーは別途確認が必要。"
   }
 ]
