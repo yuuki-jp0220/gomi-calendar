@@ -26,7 +26,7 @@ ASSET_DIR = ROOT / "temp_assets"
 HEADERS = {"User-Agent": "IbarakiGarbageCalendar/1.0 (official municipal calendar importer)"}
 EXTENSIONS = (".pdf", ".png", ".jpg", ".jpeg", ".webp")
 MAX_ASSET_BYTES = 20 * 1024 * 1024
-MAX_ASSETS_PER_PAGE = 8
+MAX_ASSETS_PER_PAGE = 24
 
 # 小規模な文字分類モデル。日程の抽出自体は原文の行・表記を優先する。
 TRAINING = [
@@ -812,7 +812,7 @@ def main():
                     asset_texts.append({"url": asset["url"], "pages": pages})
             if not page_text.strip() and not assets:
                 raise RuntimeError("公式ページから本文・添付資料を取得できませんでした")
-            PARSER_VERSION = "2026-12-15-omitama-text-grid-v1"
+            PARSER_VERSION = "2026-12-18-mito-all-calendars-v1"
             digest = hashlib.sha256((PARSER_VERSION + page_text + "".join(a["sha256"] for a in assets)).encode("utf-8")).hexdigest()
             row.update({"sha256": digest, "asset_count": len(assets)})
             old = old_by_url.get(page_url, {})
