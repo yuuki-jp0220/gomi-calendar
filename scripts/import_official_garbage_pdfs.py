@@ -842,25 +842,34 @@ def extract_mito_grid_calendar(asset, page_url):
                 year = 2026 if month >= 4 else 2027
                 hx, hy = float(h["x0"]), float(h["bottom"])
                 # 月見出し直下の曜日行。PDFでは「日Sun」等の英語併記もある。
-                rows = {}
+                weekday_items = []
                 for w in words:
                     t = norm(w.get("text",""))
                     wd = next((d for d in weekdays if t.startswith(d)), None)
-                    if not wd or not (hy <= float(w["top"]) <= hy + 55):
+                    if not wd or not (hy <= float(w["top"]) <= hy + 65):
                         continue
                     cx = (float(w["x0"])+float(w["x1"]))/2
                     if hx - 20 <= cx <= hx + 620:
-                        key = round(float(w["top"])/3)*3
-                        rows.setdefault(key, []).append((cx,wd))
+                        weekday_items.append((float(w["top"]), cx, wd))
+                # 行の文字枠はPDF内で数ポイントずれるため、固定3pt丸めではなく近接位置で束ねる。
+                rows = []
+                for item in sorted(weekday_items, key=lambda z: z[0]):
+                    target = next((r for r in rows if abs(item[0] - sum(x[0] for x in r)/len(r)) <= 4.5), None)
+                    if target is None:
+                        rows.append([item])
+                    else:
+                        target.append(item)
                 valid = []
-                for y, items in rows.items():
+                for items in rows:
+                    y = sum(x[0] for x in items) / len(items)
                     centers=[]
                     for d in weekdays:
-                        matches=[x for x,wd in items if wd==d]
+                        matches=[x for _,x,wd in items if wd==d]
                         if not matches: break
                         centers.append(sum(matches)/len(matches))
                     if len(centers)==7 and centers==sorted(centers):
                         valid.append((y,centers))
+                print("Mito month row candidates:", asset_id, month, len(weekday_items), len(valid))
                 if not valid:
                     continue
                 header_y, centers=min(valid,key=lambda z:abs(z[0]-(hy+20)))
@@ -967,7 +976,7 @@ def main():
                     asset_texts.append({"url": asset["url"], "pages": pages})
             if not page_text.strip() and not assets:
                 raise RuntimeError("公式ページから本文・添付資料を取得できませんでした")
-            PARSER_VERSION = "2026-12-19-mito-batch-v3"
+            PARSER_VERSION = "2026-12-19-mito-batch-v4"
             digest = hashlib.sha256((PARSER_VERSION + str(mito_batch if municipality == "水戸市" else "all") + page_text + "".join(a["sha256"] for a in assets)).encode("utf-8")).hexdigest()
             row.update({"sha256": digest, "asset_count": len(assets)})
             old = next((x for x in old_status.get("pdfs", []) if x.get("page_url") == page_url and (x.get("batch") == mito_batch if municipality == "水戸市" else not x.get("batch"))), {})
