@@ -812,6 +812,26 @@ def extract_mito_grid_calendar(asset, page_url):
         for page_no, page in enumerate(pdf.pages, start=1):
             words = page.extract_words(x_tolerance=1, y_tolerance=2, keep_blank_chars=False)
             headings = page.search(r"(?:令和[８8]年)?\s*[0-9０-９]{1,2}\s*月")
+            # pdfplumberのsearchが見出しを拾えないPDF向けに、文字枠から「数字 + 月」を補完する。
+            if not headings:
+                for month_word in words:
+                    if norm(month_word.get("text", "")) != "月":
+                        continue
+                    nearby_numbers = [
+                        w for w in words
+                        if re.fullmatch(r"(?:[1-9]|1[0-2])", norm(w.get("text", "")))
+                        and abs(float(w["top"]) - float(month_word["top"])) <= 4
+                        and 0 <= float(month_word["x0"]) - float(w["x1"]) <= 24
+                    ]
+                    for number_word in nearby_numbers:
+                        headings.append({
+                            "text": norm(number_word["text"]) + "月",
+                            "x0": float(number_word["x0"]),
+                            "x1": float(month_word["x1"]),
+                            "top": min(float(number_word["top"]), float(month_word["top"])),
+                            "bottom": max(float(number_word["bottom"]), float(month_word["bottom"])),
+                        })
+            print("Mito PDF page:", asset_id, page_no, "month headings:", len(headings), "word boxes:", len(words))
             for h in headings:
                 hm = re.search(r"([0-9０-９]{1,2})\s*月", norm(h.get("text","")))
                 if not hm: 
@@ -937,17 +957,17 @@ def main():
                 source_assets = [u for u in source_assets if Path(urlparse(u).path).stem in mito_selected]
                 row["batch"] = mito_batch
             page_text, assets = fetch_page_assets(page_url, source_assets, only_explicit=(municipality == "水戸市"))
-            linked_calendar_text = fetch_linked_calendar_text(page_url)
+            linked_calendar_text = "" if municipality == "水戸市" else fetch_linked_calendar_text(page_url)
             if linked_calendar_text:
                 page_text = page_text + "\n" + linked_calendar_text
             asset_texts = []
-            if municipality != "小美玉市":
+            if municipality not in ("小美玉市", "水戸市"):
                 for asset in assets:
                     pages = extract_asset_text(asset, ocr)
                     asset_texts.append({"url": asset["url"], "pages": pages})
             if not page_text.strip() and not assets:
                 raise RuntimeError("公式ページから本文・添付資料を取得できませんでした")
-            PARSER_VERSION = "2026-12-19-mito-batch-v2"
+            PARSER_VERSION = "2026-12-19-mito-batch-v3"
             digest = hashlib.sha256((PARSER_VERSION + str(mito_batch if municipality == "水戸市" else "all") + page_text + "".join(a["sha256"] for a in assets)).encode("utf-8")).hexdigest()
             row.update({"sha256": digest, "asset_count": len(assets)})
             old = next((x for x in old_status.get("pdfs", []) if x.get("page_url") == page_url and (x.get("batch") == mito_batch if municipality == "水戸市" else not x.get("batch"))), {})
