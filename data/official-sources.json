@@ -57,7 +57,11 @@
     "municipality": "守谷市",
     "type": "official_calendar_index",
     "url": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/index.html",
-    "note": "守谷市公式の2026年度もりやクリーンカレンダー。PDFと月別テキスト版へのリンクを含む。"
+    "note": "令和8年度公式PDFと月別テキスト版（4月～翌3月）を照合して日付登録。粗大ごみは予約制日程のため通常収集日データには含めない。",
+    "assets": [
+      "https://www.city.moriya.ibaraki.jp/_res/projects/default_project/_page_/001/008/307/carender2026.pdf"
+    ],
+    "text_calendar": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/1008308/index.html"
   },
   {
     "municipality": "茨城町",
