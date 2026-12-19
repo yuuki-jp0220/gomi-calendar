@@ -963,13 +963,15 @@ def main():
     old_by_url = {x.get("page_url"): x for x in old_status.get("pdfs", []) if not x.get("batch")}
     mito_batch = max(1, min(6, int(os.getenv("MITO_BATCH", "1"))))
     mito_only = os.getenv("MITO_ONLY", "0") == "1"
+    skip_mito = os.getenv("SKIP_MITO", "0") == "1"
     mito_ids = ["64831","64833","64834","64835","64837","64838","64839","64840","64841","64842","64843","64844","64846","64847","64848","64849","64850","64851"]
     mito_start = (mito_batch - 1) * 3
     mito_selected = set(mito_ids[mito_start:mito_start + 3])
     status_rows = [
         x for x in old_status.get("pdfs", [])
-        if x.get("municipality") == "水戸市" and int(x.get("batch", 0) or 0) != mito_batch
-        and (x.get("batch") or mito_batch != 1)
+        if x.get("municipality") == "水戸市" and (
+            skip_mito or (int(x.get("batch", 0) or 0) != mito_batch and (x.get("batch") or mito_batch != 1))
+        )
     ]
     if mito_only:
         status_rows.extend(x for x in old_status.get("pdfs", []) if x.get("municipality") != "水戸市")
@@ -986,6 +988,8 @@ def main():
         if not municipality or not page_url:
             continue
         if mito_only and municipality != "水戸市":
+            continue
+        if skip_mito and municipality == "水戸市":
             continue
         row = {"municipality": municipality, "page_url": page_url}
         assets = []
