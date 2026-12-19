@@ -46,7 +46,8 @@ jobs:
       - name: Fetch official pages and import selected Mito PDF batch
         env:
           MITO_BATCH: ${{ inputs.batch || '1' }}
-          MITO_ONLY: '1'
+          MITO_ONLY: ${{ github.event_name == 'schedule' && '0' || '1' }}
+          SKIP_MITO: ${{ github.event_name == 'schedule' && '1' || '0' }}
         run: python scripts/import_official_garbage_pdfs.py
       - name: Commit imported data
         run: |
