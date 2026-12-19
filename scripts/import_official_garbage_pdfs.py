@@ -397,7 +397,8 @@ def extract_toride_grid_calendar(asset, municipality, page_url, ocr):
                     if hys[0] < grid_top - 2 or hys[-1] - hys[0] < 45:
                         continue
 
-                    year = fiscal_year + (1 if month <= 3 else 0)                    month_events = 0
+                    year = fiscal_year + (1 if month <= 3 else 0)
+                    month_events = 0
                     for row_index in range(1, len(hys) - 1):
                         y_top, y_bottom = hys[row_index], hys[row_index + 1]
                         for col in range(7):
