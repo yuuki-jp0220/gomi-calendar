@@ -860,11 +860,14 @@ def extract_mito_grid_calendar(asset, page_url):
                 weekday_items = []
                 for w in words:
                     t = norm(w.get("text",""))
-                    wd = next((d for d in weekdays if t.startswith(d)), None)
+                    # 見出し文字は「■日Sun」のように先頭に記号が付く場合がある。
+                    # 月間表は左右2列なので、見出し位置から約480ptの範囲に限定する。
+                    match = re.search(r"(日|月|火|水|木|金|土)(?:Sun|Mon|Tue|Wed|Thu|Fri|Sat)?", t)
+                    wd = match.group(1) if match else None
                     if not wd or not (hy <= float(w["top"]) <= hy + 65):
                         continue
                     cx = (float(w["x0"])+float(w["x1"]))/2
-                    if hx - 20 <= cx <= hx + 620:
+                    if hx - 20 <= cx <= hx + 480:
                         weekday_items.append((float(w["top"]), cx, wd))
                 # 左右2列の月間表が同じ高さに並ぶため、曜日行をY座標で束ねた後、
                 # 「日」が再登場する位置で左右それぞれ7曜日に分割する。
