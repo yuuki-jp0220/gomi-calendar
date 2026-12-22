@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-20T22:12:28.739136+00:00",
+  "checked_at": "2026-12-22T01:15:13.378402+00:00",
   "sources": [
     {
       "municipality": "水戸市",
@@ -29,12 +29,12 @@
       "status": 200,
       "final_url": "https://www.city.mito.lg.jp/site/gomi/120306.html",
       "content_type": "text/html; charset=UTF-8",
-      "last_modified": "Sun, 20 Dec 2026 22:02:34 GMT",
+      "last_modified": "Tue, 22 Dec 2026 01:02:34 GMT",
       "etag": null,
       "sha256": "9466fb8f4709aa17c2de816289b64d4e1a677fe70ea198b3b9ecb686d912bee2",
       "bytes": 35776,
       "check": "ok",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "日立市",
@@ -47,12 +47,12 @@
       "status": 200,
       "final_url": "https://www.city.hitachi.lg.jp/kurashi_tetsuzuki/gomi_recycle/1002242/1009431.html",
       "content_type": "text/html",
-      "last_modified": "Sun, 20 Dec 2026 21:01:13 GMT",
-      "etag": "\"e602-663170aa042b4\"",
+      "last_modified": "Tue, 22 Dec 2026 01:01:16 GMT",
+      "etag": "\"e602-6632e82e65f51\"",
       "sha256": "fad25d7dcb2201c7c8c80905fe7489b41ddf6db7ceb1fb62891f06304daaf3c6",
       "bytes": 58882,
       "check": "ok",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "土浦市",
@@ -67,7 +67,7 @@
       "sha256": "9cb4226b19b8265f0b148067cb99b3be4dd3fd45d146edc40e936b9dc4be3ece",
       "bytes": 24883,
       "check": "ok",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "取手市",
@@ -85,7 +85,7 @@
       "sha256": "e664cd17b5465ee95d5a38a1d7ad5841f3b21d971478d2749f686c51850d1277",
       "bytes": 26409,
       "check": "ok",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "龍ケ崎市",
@@ -95,12 +95,12 @@
       "status": 200,
       "final_url": "https://www.city.ryugasaki.ibaraki.jp/kurashi/kankyo/gomi/oshirase/gomisyuusyuukarennda.html",
       "content_type": "text/html",
-      "last_modified": "Sun, 20 Dec 2026 15:00:42 GMT",
+      "last_modified": "Mon, 21 Dec 2026 15:00:43 GMT",
       "etag": null,
-      "sha256": "24991795cff78e6d451ba925231b27713b751565997f89341282e28874f65368",
-      "bytes": 32871,
+      "sha256": "30fd440a08942a185f3556664de06c3c3fdf2c81ba95bb4a58868203e36f996e",
+      "bytes": 32899,
       "check": "changed",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "牛久市",
@@ -115,7 +115,7 @@
       "sha256": "0d6bc09d8897c81ab991c3ed3803d6a6b0ee860230c803c84940fd606c6c6593",
       "bytes": 11649,
       "check": "ok",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "つくば市",
@@ -130,7 +130,7 @@
       "sha256": "1e2ceba4370f81b351aad8c04e8ac257b4503bc50db63410094385f0f316efd7",
       "bytes": 70098,
       "check": "ok",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "鹿嶋市",
@@ -140,12 +140,12 @@
       "status": 200,
       "final_url": "https://www.city.kashima.ibaraki.jp/site/shinsei/83368.html",
       "content_type": "text/html",
-      "last_modified": "Sun, 20 Dec 2026 22:01:03 GMT",
+      "last_modified": "Tue, 22 Dec 2026 01:01:06 GMT",
       "etag": null,
       "sha256": "f11de1e66b8812b0a328070bae438044f05c1d636434a5c5e7b2f664ccce5374",
       "bytes": 25206,
       "check": "ok",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "守谷市",
@@ -159,12 +159,12 @@
       "status": 200,
       "final_url": "https://www.city.moriya.ibaraki.jp/kurashi_tetsuzuki/kankyo_gomi/1002052/1002060/1008307/index.html",
       "content_type": "text/html",
-      "last_modified": "Sun, 20 Dec 2026 15:05:35 GMT",
-      "etag": "\"6946-6631212c71540\"",
-      "sha256": "70e41cfdba0878d947cfd237973f5698ba5166ca963bb5eac1fe771a0dd9cb58",
+      "last_modified": "Tue, 22 Dec 2026 01:00:36 GMT",
+      "etag": "\"6946-6632e808f5a40\"",
+      "sha256": "8199fe4e2f34f83194dc53a141b6b24adf062bb871a3ac92454c070d04a944ba",
       "bytes": 26950,
-      "check": "ok",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "check": "changed",
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "茨城町",
@@ -179,7 +179,7 @@
       "sha256": "34ae7ee0a05a63923a81d089330675d2bd78a12765acb22110676e10253e63d1",
       "bytes": 75482,
       "check": "ok",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "小美玉市",
@@ -198,10 +198,10 @@
       "content_type": "text/html",
       "last_modified": null,
       "etag": null,
-      "sha256": "53b201bca5da06a718f54f6473ece49aab1c1006ac1681e1694d124daa005e36",
-      "bytes": 103594,
-      "check": "ok",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "sha256": "e827eb5f517a8917dfedee8b99ff6b6d3359ac99469e9db96fe126deebdc890a",
+      "bytes": 103579,
+      "check": "changed",
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "境町",
@@ -216,7 +216,7 @@
       "sha256": "b5f7a79b5110b629b0d18a9aa6988e8fd5f34b93ba799958125a1bd30142d1e4",
       "bytes": 25474,
       "check": "ok",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "行方市",
@@ -231,7 +231,7 @@
       "sha256": "2a4729beba9db4848c8afa8e2c89e6608899bbc14bf589f8a37ca074c76d24ab",
       "bytes": 21625,
       "check": "ok",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "稲敷市",
@@ -246,7 +246,7 @@
       "sha256": "440fdeea83eb582b6f289da2e3459a623bc6ecb0b76551668b62cf5a2f7039c4",
       "bytes": 21668,
       "check": "ok",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "かすみがうら市",
@@ -261,7 +261,7 @@
       "sha256": "cc28e5562ac8a8069ebdd25c0162109a7f5f6a801f7d3e2d1ed1303cd1a3bedd",
       "bytes": 33668,
       "check": "ok",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "常陸大宮市",
@@ -276,7 +276,7 @@
       "sha256": "3f77f0a9bfad200cc00023d1e3ed4e3f212f30034255afb0a3df5f20c6d75fc6",
       "bytes": 409,
       "check": "ok",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "石岡市",
@@ -291,7 +291,7 @@
       "sha256": "a2f9dc909e9d8a9269ecba236d51eaee3994db5994a975fa64c32c66234b3a5d",
       "bytes": 32976,
       "check": "ok",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "下妻市",
@@ -306,7 +306,7 @@
       "sha256": "324e5cfdc5ebc0c2bb2e356c7447cf0a2ba47b87330446751899e47eba214d5c",
       "bytes": 31470,
       "check": "ok",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "大洗町",
@@ -316,12 +316,12 @@
       "status": 200,
       "final_url": "https://www.town.oarai.lg.jp/cat1/gomi-cat1/gomi/12473/",
       "content_type": "text/html; charset=UTF-8",
-      "last_modified": "Sun, 20 Dec 2026 15:14:09 GMT",
+      "last_modified": "Mon, 21 Dec 2026 21:06:15 GMT",
       "etag": null,
-      "sha256": "ca0d6254b861ab7490ac9b4d20848c49e0618fc6c2dddc3d64b8ba37ad938942",
-      "bytes": 76479,
+      "sha256": "c26e0a359e2a8b2f1c922f6d2b1114f65fdf99132c6b360263a6bdef1c1a484e",
+      "bytes": 76478,
       "check": "changed",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "ひたちなか市",
@@ -331,12 +331,12 @@
       "status": 200,
       "final_url": "https://www.city.hitachinaka.lg.jp/kurashi/gomi/1002983/1002984.html",
       "content_type": "text/html",
-      "last_modified": "Sun, 20 Dec 2026 22:01:30 GMT",
-      "etag": "\"aafb-66317e229e2a7\"",
+      "last_modified": "Tue, 22 Dec 2026 01:01:33 GMT",
+      "etag": "\"aafb-6632e83f25cb0\"",
       "sha256": "a7c6194dac557c4d962f7806a41166b6141a01dc3779862fd6a42c2a39dd09e8",
       "bytes": 43771,
-      "check": "changed",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "check": "ok",
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "東海村",
@@ -351,7 +351,7 @@
       "sha256": "e0f02e777edfe8cfa2f8c28f37df07649f7eeae07eb62c4b09c2dc05f837006f",
       "bytes": 61229,
       "check": "ok",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "常陸太田市",
@@ -366,7 +366,7 @@
       "sha256": "a3f3160034a45a9b16acca8ba64fb3333993d60bd642d37f51adce8a75c80f91",
       "bytes": 30362,
       "check": "ok",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "八千代町",
@@ -381,7 +381,7 @@
       "sha256": "42225551faf02ba1fb6917634042b129f90df6e2fa0a36af1fcae5c5758b42ff",
       "bytes": 15477,
       "check": "ok",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "利根町",
@@ -396,7 +396,7 @@
       "sha256": "a19211b683ec411d6c1305f493443e92348b0b093f927961d46aaac0d61f759e",
       "bytes": 33019,
       "check": "ok",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "古河市",
@@ -411,7 +411,7 @@
       "sha256": "8186b36d832c9b1ad3fade170744a87da4c6b955de73d9384b154bbf1f459345",
       "bytes": 47963,
       "check": "ok",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "結城市",
@@ -426,7 +426,7 @@
       "sha256": "322c66810562775dab182d06ee98f892967fabdf85d2d2441fc6d77ae348d80e",
       "bytes": 23628,
       "check": "ok",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "高萩市",
@@ -441,7 +441,7 @@
       "sha256": "6fe0bbb69efc35d848ebfbf1e363be1386a4a80c5190966867467ed0d9b37b1d",
       "bytes": 26163,
       "check": "ok",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "つくばみらい市",
@@ -456,7 +456,7 @@
       "sha256": "1254df0143bdddb3b56bf22edb0cae0a1d67289f1a489b65641becd667f2cc5e",
       "bytes": 18961,
       "check": "ok",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "神栖市",
@@ -469,12 +469,12 @@
       "status": 200,
       "final_url": "https://www.city.kamisu.ibaraki.jp/living/gomi/1000956/1000957/index.html",
       "content_type": "text/html",
-      "last_modified": "Sun, 20 Dec 2026 15:05:57 GMT",
-      "etag": "\"3ff1-66312140c65fc\"",
+      "last_modified": "Tue, 22 Dec 2026 01:00:58 GMT",
+      "etag": "\"3ff1-6632e81e19412\"",
       "sha256": "ac70cf0d41f5524114f13e920ce28e27ceaf66a0ab7c3959a3437335fb512c94",
       "bytes": 16369,
       "check": "ok",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "美浦村",
@@ -489,7 +489,7 @@
       "sha256": "d59e4c4798e17323eb5480251d78e4765e56f2c273b0cc3535b29ccecb6fd3b2",
       "bytes": 12276,
       "check": "ok",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "阿見町",
@@ -499,12 +499,12 @@
       "status": 200,
       "final_url": "https://www.town.ami.lg.jp/0000000324.html",
       "content_type": "text/html",
-      "last_modified": "Sun, 20 Dec 2026 15:02:05 GMT",
+      "last_modified": "Mon, 21 Dec 2026 15:02:04 GMT",
       "etag": null,
       "sha256": "9e5300643b477bd602af2bf2becc68c22d5a6a79f70408d519ded0eb6e92cf4a",
       "bytes": 22850,
       "check": "ok",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "城里町",
@@ -519,7 +519,7 @@
       "sha256": "b87a5e4acaa61ab4c1fb0aa41fac9d50ea3f89fbf211fe8954e25db95a0528c9",
       "bytes": 16332,
       "check": "ok",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "五霞町",
@@ -531,10 +531,10 @@
       "content_type": "text/html",
       "last_modified": null,
       "etag": null,
-      "sha256": "551bd65db063a092878239ba65e57d53123354ca5fc0820c5c66562c476be033",
-      "bytes": 19414,
-      "check": "ok",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "sha256": "c457d023ea5876405030294b63ef2be0b15ca2aac943f4343c865b34da9b5f2a",
+      "bytes": 19196,
+      "check": "changed",
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "那珂市",
@@ -549,7 +549,7 @@
       "sha256": "07ec8819aac3112aa6190db81020a9315f245f529a773dab64f0da64d522c1f8",
       "bytes": 388,
       "check": "ok",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "筑西市",
@@ -564,7 +564,7 @@
       "sha256": "45dd298624f432839fd3de6ebbab4cc2b13ab7e87ac09a098bacadff29c7079f",
       "bytes": 16489,
       "check": "ok",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "常総市",
@@ -579,7 +579,7 @@
       "sha256": "0d7f6d6b2bc9c3db4f7bfa571e1990809e6f72ae5cd5757ed0a900837c00b555",
       "bytes": 20658,
       "check": "ok",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "大子町",
@@ -594,7 +594,7 @@
       "sha256": "e33ad66f3d4c27fce44c3a0677e22ca093d7c5190109efac8560905b4a8612ae",
       "bytes": 2191690,
       "check": "ok",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "北茨城市",
@@ -609,7 +609,7 @@
       "sha256": "9005f20c4829ccbba502c7682af893019d13cbbb3ae1200728abb8d2819ace36",
       "bytes": 12691,
       "check": "ok",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "笠間市",
@@ -624,7 +624,7 @@
       "sha256": "2f5d736c885a244aa08cc0bf107d6c7b9d36b6a347201165db5a6a23f24cb65f",
       "bytes": 28059,
       "check": "ok",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "潮来市",
@@ -639,7 +639,7 @@
       "sha256": "acb29a52525bdfead71b38e610e7abc72fdfab95f5505ad6f12840420968933b",
       "bytes": 386,
       "check": "ok",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "坂東市",
@@ -651,10 +651,10 @@
       "content_type": "text/html",
       "last_modified": null,
       "etag": null,
-      "sha256": "b3f63db8b3ab4ba3a7f7442279aec82efeb8722b85ffcbaae29bb420c43c4808",
-      "bytes": 33513,
-      "check": "ok",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "sha256": "89c0082658e1cc9c6f44a40aa514a6338ce855e470b56227e9b8326c841837b2",
+      "bytes": 33595,
+      "check": "changed",
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "桜川市",
@@ -669,7 +669,7 @@
       "sha256": "1d3d737ea1692833850eebafeb2c729bb012bbfd1e1113d02dfa15b8e63e226b",
       "bytes": 24834,
       "check": "ok",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "鉾田市",
@@ -684,22 +684,22 @@
       "sha256": "db7bd7c4971f0ca66d43e8abd86654d412a6b32f248c1e737d29075d5fbb1314",
       "bytes": 36017,
       "check": "ok",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     },
     {
       "municipality": "河内町",
       "type": "official_calendar_index",
       "url": "https://www.town.ibaraki-kawachi.lg.jp/data/doc/1756708938_doc_11_0.pdf",
       "note": "町公式広報PDFに地区別の資源・燃えないごみ日程と全地区の可燃ごみ曜日を掲載。これは月別広報資料であり、令和8年度通年カレンダーは別途確認が必要。",
-      "status": 200,
+      "status": 202,
       "final_url": "https://www.town.ibaraki-kawachi.lg.jp/data/doc/1756708938_doc_11_0.pdf",
-      "content_type": "application/pdf",
-      "last_modified": "Mon, 01 Sep 2025 08:54:38 GMT",
-      "etag": "\"13e9559-63db9858a7640\"",
-      "sha256": "a54fdb06246a6ca4edee5cef42cf6ae5cd91bc0ac1ac5c60bbc8c4ee99c5d6a8",
-      "bytes": 20878681,
-      "check": "ok",
-      "checked_at": "2026-12-20T22:12:28.739136+00:00"
+      "content_type": "text/html; charset=UTF-8",
+      "last_modified": null,
+      "etag": null,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "check": "changed",
+      "checked_at": "2026-12-22T01:15:13.378402+00:00"
     }
   ]
 }
