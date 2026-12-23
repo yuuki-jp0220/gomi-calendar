@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T02:24:00.493744+00:00",
+  "updated_at": "2026-12-23T00:20:32.431218+00:00",
   "count": 3031,
   "events": [
     {
@@ -35974,13 +35974,13 @@
       "municipality": "那珂市",
       "district": "地区不明",
       "type": "品目未判定",
-      "note": "【ID】P-6206 【更新日】2026年4月1日 【アクセス数】148189",
+      "note": "【ID】P-6206 【更新日】2026年4月1日 【アクセス数】",
       "source_page": "https://www.city.naka.lg.jp/page/page006206.html",
       "source_asset": "",
       "source_page_number": null,
       "verification": "要確認",
       "engine": "BuiltIn-Lightweight-AI (v1.0)",
-      "raw_text": "【ID】P-6206 【更新日】2026年4月1日 【アクセス数】148189",
+      "raw_text": "【ID】P-6206 【更新日】2026年4月1日 【アクセス数】",
       "candidate_dates": [
         "2026-04-01"
       ],
