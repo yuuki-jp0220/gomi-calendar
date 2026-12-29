@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T23:30:15.977449+00:00",
+  "checked_at": "2026-12-29T03:12:40.853043+00:00",
   "pdfs": [
     {
       "municipality": "水戸市",
@@ -21,7 +21,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 24,
-      "processed_at": "2026-12-27T23:08:57.750140+00:00"
+      "processed_at": "2026-12-29T02:35:46.615681+00:00"
     },
     {
       "municipality": "土浦市",
@@ -34,7 +34,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-27T23:09:00.474146+00:00"
+      "processed_at": "2026-12-29T02:35:49.738188+00:00"
     },
     {
       "municipality": "取手市",
@@ -47,12 +47,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 2,
-      "processed_at": "2026-12-27T23:09:49.426207+00:00"
+      "processed_at": "2026-12-29T02:37:28.583423+00:00"
     },
     {
       "municipality": "龍ケ崎市",
       "page_url": "https://www.city.ryugasaki.ibaraki.jp/kurashi/kankyo/gomi/oshirase/gomisyuusyuukarennda.html",
-      "sha256": "c88519cc933cfd2045dd9b3a8339171282b97d54d9befc8259ee0f2fe660a6fc",
+      "sha256": "81236401cfcced2d0e292c56f7545b0c9981aa3613b70a5a9481d71331abb935",
       "asset_count": 24,
       "status": "needs_review",
       "date_events": 0,
@@ -60,7 +60,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-27T23:10:03.181672+00:00"
+      "processed_at": "2026-12-29T02:37:45.942699+00:00"
     },
     {
       "municipality": "牛久市",
@@ -73,7 +73,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-27T23:10:04.880302+00:00"
+      "processed_at": "2026-12-29T02:37:47.936075+00:00"
     },
     {
       "municipality": "つくば市",
@@ -86,7 +86,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-27T23:10:37.924844+00:00"
+      "processed_at": "2026-12-29T02:38:40.727499+00:00"
     },
     {
       "municipality": "鹿嶋市",
@@ -99,7 +99,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-27T23:11:04.546485+00:00"
+      "processed_at": "2026-12-29T02:39:21.279241+00:00"
     },
     {
       "municipality": "守谷市",
@@ -112,7 +112,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-27T23:11:09.754771+00:00"
+      "processed_at": "2026-12-29T02:39:29.754072+00:00"
     },
     {
       "municipality": "茨城町",
@@ -125,7 +125,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-27T23:11:28.358143+00:00"
+      "processed_at": "2026-12-29T02:39:54.700462+00:00"
     },
     {
       "municipality": "小美玉市",
@@ -146,7 +146,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-27T23:11:46.695460+00:00"
+      "processed_at": "2026-12-29T02:40:15.369302+00:00"
     },
     {
       "municipality": "行方市",
@@ -159,7 +159,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 3,
-      "processed_at": "2026-12-27T23:13:25.922974+00:00"
+      "processed_at": "2026-12-29T02:43:19.201483+00:00"
     },
     {
       "municipality": "稲敷市",
@@ -172,7 +172,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-27T23:14:06.670053+00:00"
+      "processed_at": "2026-12-29T02:44:24.677142+00:00"
     },
     {
       "municipality": "かすみがうら市",
@@ -185,7 +185,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-27T23:17:43.914186+00:00"
+      "processed_at": "2026-12-29T02:50:55.809032+00:00"
     },
     {
       "municipality": "常陸大宮市",
@@ -198,7 +198,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 1,
-      "processed_at": "2026-12-27T23:17:47.065461+00:00"
+      "processed_at": "2026-12-29T02:50:59.731288+00:00"
     },
     {
       "municipality": "石岡市",
@@ -211,7 +211,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-27T23:17:58.185329+00:00"
+      "processed_at": "2026-12-29T02:51:14.965618+00:00"
     },
     {
       "municipality": "下妻市",
@@ -224,12 +224,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 1,
-      "processed_at": "2026-12-27T23:20:00.177426+00:00"
+      "processed_at": "2026-12-29T02:55:19.410334+00:00"
     },
     {
       "municipality": "大洗町",
       "page_url": "https://www.town.oarai.lg.jp/cat1/gomi-cat1/gomi/12473/",
-      "sha256": "41f7c8bc334db30285dcf3f172777c0aa580a4c7495582dc03509fee0e856871",
+      "sha256": "9c9844e1bda6cd7e0e6dd908b2edba26b3b33261d93a8470aa7eb6c55fa59c3f",
       "asset_count": 4,
       "status": "needs_review",
       "date_events": 0,
@@ -237,7 +237,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-27T23:20:08.439021+00:00"
+      "processed_at": "2026-12-29T02:55:33.243287+00:00"
     },
     {
       "municipality": "ひたちなか市",
@@ -250,7 +250,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 6,
-      "processed_at": "2026-12-27T23:20:26.613178+00:00"
+      "processed_at": "2026-12-29T02:55:54.219658+00:00"
     },
     {
       "municipality": "東海村",
@@ -263,7 +263,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 1,
-      "processed_at": "2026-12-27T23:20:42.451520+00:00"
+      "processed_at": "2026-12-29T02:56:13.460043+00:00"
     },
     {
       "municipality": "常陸太田市",
@@ -276,7 +276,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-27T23:20:44.120474+00:00"
+      "processed_at": "2026-12-29T02:56:14.952369+00:00"
     },
     {
       "municipality": "八千代町",
@@ -289,7 +289,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-27T23:20:46.773499+00:00"
+      "processed_at": "2026-12-29T02:56:18.297429+00:00"
     },
     {
       "municipality": "利根町",
@@ -302,7 +302,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-27T23:20:54.441347+00:00"
+      "processed_at": "2026-12-29T02:56:27.871306+00:00"
     },
     {
       "municipality": "古河市",
@@ -315,7 +315,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 3,
-      "processed_at": "2026-12-27T23:22:39.771711+00:00"
+      "processed_at": "2026-12-29T02:59:38.706738+00:00"
     },
     {
       "municipality": "結城市",
@@ -328,7 +328,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-27T23:22:50.244384+00:00"
+      "processed_at": "2026-12-29T02:59:53.281598+00:00"
     },
     {
       "municipality": "高萩市",
@@ -341,7 +341,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-27T23:23:00.363258+00:00"
+      "processed_at": "2026-12-29T03:00:06.466353+00:00"
     },
     {
       "municipality": "つくばみらい市",
@@ -354,7 +354,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-27T23:23:10.881188+00:00"
+      "processed_at": "2026-12-29T03:00:21.173208+00:00"
     },
     {
       "municipality": "神栖市",
@@ -367,7 +367,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-27T23:23:26.040759+00:00"
+      "processed_at": "2026-12-29T03:00:49.176668+00:00"
     },
     {
       "municipality": "美浦村",
@@ -380,7 +380,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-27T23:23:42.177011+00:00"
+      "processed_at": "2026-12-29T03:01:13.009618+00:00"
     },
     {
       "municipality": "阿見町",
@@ -393,7 +393,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 2,
-      "processed_at": "2026-12-27T23:23:53.185687+00:00"
+      "processed_at": "2026-12-29T03:01:30.334883+00:00"
     },
     {
       "municipality": "城里町",
@@ -406,12 +406,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-27T23:23:59.866462+00:00"
+      "processed_at": "2026-12-29T03:01:39.479188+00:00"
     },
     {
       "municipality": "五霞町",
       "page_url": "https://www.town.goka.lg.jp/kurashi-machi-shigoto/kurashi/kurashi-tetsuzuki/sumai-kankyou/gomi/page006298.html",
-      "sha256": "69661bc00f42e092535b79bf93f084e3987747315731af7b27a2c1a956810ba3",
+      "sha256": "9d6fa654026e9764286b1368df8c3bf16f12e75e64af4d1e60b134a3d3aa7dc7",
       "asset_count": 9,
       "status": "needs_review",
       "date_events": 0,
@@ -419,12 +419,12 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 14,
-      "processed_at": "2026-12-27T23:25:40.879256+00:00"
+      "processed_at": "2026-12-29T03:04:46.229384+00:00"
     },
     {
       "municipality": "那珂市",
       "page_url": "https://www.city.naka.lg.jp/page/page006206.html",
-      "sha256": "4cea0060d02609c4f6e7a397028639eb6884161597ce7eed1ff384afc74bac69",
+      "sha256": "eb800abfd14b859941099ee8af31c5063fb8f8e0c7f6c1e850e3b1aaefc9c28e",
       "asset_count": 0,
       "status": "needs_review",
       "date_events": 0,
@@ -432,7 +432,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 2,
-      "processed_at": "2026-12-27T23:25:44.713835+00:00"
+      "processed_at": "2026-12-29T03:04:49.594105+00:00"
     },
     {
       "municipality": "筑西市",
@@ -445,7 +445,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-27T23:25:46.320145+00:00"
+      "processed_at": "2026-12-29T03:04:51.318329+00:00"
     },
     {
       "municipality": "常総市",
@@ -458,7 +458,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 4,
-      "processed_at": "2026-12-27T23:25:58.172684+00:00"
+      "processed_at": "2026-12-29T03:05:11.980951+00:00"
     },
     {
       "municipality": "大子町",
@@ -471,7 +471,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-27T23:26:02.236849+00:00"
+      "processed_at": "2026-12-29T03:05:15.183955+00:00"
     },
     {
       "municipality": "北茨城市",
@@ -484,7 +484,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-27T23:26:06.275187+00:00"
+      "processed_at": "2026-12-29T03:05:18.351859+00:00"
     },
     {
       "municipality": "笠間市",
@@ -497,7 +497,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 21,
-      "processed_at": "2026-12-27T23:27:34.353041+00:00"
+      "processed_at": "2026-12-29T03:08:06.230843+00:00"
     },
     {
       "municipality": "潮来市",
@@ -510,7 +510,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 1,
-      "processed_at": "2026-12-27T23:27:37.858899+00:00"
+      "processed_at": "2026-12-29T03:08:09.678607+00:00"
     },
     {
       "municipality": "坂東市",
@@ -523,7 +523,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 0,
-      "processed_at": "2026-12-27T23:29:08.173515+00:00"
+      "processed_at": "2026-12-29T03:10:53.960478+00:00"
     },
     {
       "municipality": "桜川市",
@@ -536,7 +536,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 2,
-      "processed_at": "2026-12-27T23:29:20.024183+00:00"
+      "processed_at": "2026-12-29T03:11:09.525830+00:00"
     },
     {
       "municipality": "鉾田市",
@@ -549,7 +549,7 @@
       "pending_date_events": 0,
       "pending_rule_events": 0,
       "review_items": 134,
-      "processed_at": "2026-12-27T23:30:15.001571+00:00"
+      "processed_at": "2026-12-29T03:12:39.919869+00:00"
     },
     {
       "municipality": "河内町",
